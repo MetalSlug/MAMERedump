@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Sony - PlayStation 2</name>
+		<description>MAME Redump - Sony - PlayStation 2 - Datfile (11824) (2026-08-05 22-54-53)</description>
+		<version>0.289</version>
+		<date>2026-11-20</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Kickstart Release 3-2001 (Europe) (Disc 1)" type="">
+		<category>Applications</category>
+		<description>Kickstart Release 3-2001 (Europe) (Disc 1)</description>
+		<rom name="Kickstart Release 3-2001 (Europe) (Disc 1).cue" size="108" crc="685da587" md5="3124fa24dcf85732945e3ca338f19e69" sha1="145f582a623c9b6eaba66bf84ae4ad7d67f0891a"/>
+		<rom name="Kickstart Release 3-2001 (Europe) (Disc 1).bin" size="516661488" crc="13373c61" md5="390c1e1ca60abc2f1377b4c35b795490" sha1="1636e0a9e68ffcef29c2095aa7a316643a6924e8"/>
+	</game>
+	<game name="Showdown - Legends of Wrestling (Korea)" type="">
+		<category>Games</category>
+		<description>Showdown - Legends of Wrestling (Korea)</description>
+		<rom name="Showdown - Legends of Wrestling (Korea).iso" size="3099426816" crc="c0c49f6d" md5="d9cdf92342efc9222a3b09c6e317f17e" sha1="98a04e3df2eeb109e94b718ee70aa0df5ab3449d"/>
+	</game>
+</datafile>

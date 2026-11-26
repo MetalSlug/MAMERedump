@@ -1,4 +1,4 @@
-# MAME Redump 0.289
+# MAME Redump 0.290 (WIP)
 
 The aim of the MAME-Redump project is to convert Redump datasets into space-efficient formats, such as the CHD format. GameCube and Wii datasets have been converted into the NKit2-RVZ format (using zstd-19-128k compression).
 All CHDs from the MAME software lists, as well as the majority of the TOSEC collection, are integrated or included. MAME CHDs that do not align with the latest version of CHDMAN must be recompressed, as MAME utilizes outdated hash values.
@@ -112,7 +112,7 @@ Arcade - Sega - Lindbergh|2026-07-03|69|2|184 GB|175 GB|155 GB (10)
 Arcade - Sega - RingEdge 2|2026-07-07|34|11|153 GB|153 GB|
 Arcade - Sega - RingEdge|2026-07-08|27|27|124 GB|124 GB|
 **Arcade - TAB-Austria - Quizard**|2026-07-27|10|0|3 GB|1 GB|
-Atari - Jaguar CD Interactive Multimedia System|2026-07-03|34|4|9 GB|5 GB|5 GB (6)
+Atari - Jaguar CD Interactive Multimedia System|2026-07-03|35|3|10 GB|6 GB|6 GB (6)
 Bandai - Playdia Quick Interactive System|2026-07-03|37|1|24 GB|18 GB|
 Commodore - Amiga CD|2026-08-02|601|2|348 GB|210 GB|209 GB (3)
 **Commodore - Amiga CD32**|2026-08-02|207|0|47 GB|24 GB|24 GB (5)
@@ -141,7 +141,7 @@ Sega - Dreamcast|2026-08-05|1517|1|1,59 TB|613 GB|560 GB (224)
 Sega - Saturn|2026-08-05|2446|18|1 TB|613 GB|
 Sharp - X68000|2026-07-03|29|3|12 GB|6 GB|
 **SNK - Neo Geo CD**|2026-07-24|111|0|60 GB|31 GB|27 GB (9)
-Sony - PlayStation 2|2026-08-05|11735|89|25,42 TB|15,34 TB|9,71 TB (4863)
+Sony - PlayStation 2|2026-08-05|11822|2|25,59 TB|15,44 TB|9,81 TB (4863)
 *Sony - PlayStation 3 (Decrypted)*|2026-03-16|298|4183|2,29 TB|1,97 TB|1,09 TB (183)
 Sony - PlayStation Portable|2026-08-06|3510|16|3,07 TB|2,08 TB|1,45 TB (1626)
 Sony - PlayStation|2026-08-06|10896|66|4,58 TB|2,55 TB|
@@ -149,7 +149,7 @@ Sony - PlayStation|2026-08-06|10896|66|4,58 TB|2,55 TB|
 VM Labs - NUON|2026-07-03|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-07-03|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-07-03|17|0|53 GB|50 GB|
-Total||98534|17909|125,89 TB|89,59 TB|82,25 TB (7397)
+Total||98622|17821|126,06 TB|89,68 TB|82,34 TB (7397)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
