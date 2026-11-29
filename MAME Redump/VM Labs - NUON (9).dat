@@ -2,68 +2,68 @@
 <!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
 <datafile>
 	<header>
-		<name>VM Labs - NUON</name>
-		<description>MAME Redump - VM Labs - NUON - Datfile (11) (2026-07-03 10-14-43)</description>
-		<version>0.289</version>
-		<date>2026-11-20</date>
+		<name>VM Labs - Nuon</name>
+		<description>MAME Redump - VM Labs - Nuon - Datfile (11) (2026-10-23 10-16-55)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-	<machine name="Ballistic (USA, Europe)">
+	<machine name="Ballistic (USA, Europe)" id="53358">
 		<category>Games</category>
 		<description>Ballistic (USA, Europe)</description>
 		<year>2000</year>
 		<manufacturer>VM Labs, Inc.</manufacturer>
 		<disk name="Ballistic (USA, Europe).chd" sha1="5371a3abfb92bc1841d3416938bc07b2619024f0" />
 	</machine>
-	<machine name="Freefall 3050 A.D. (USA, Europe)">
+	<machine name="Freefall 3050 A.D. (USA, Europe)" id="59883">
 		<category>Games</category>
 		<description>Freefall 3050 A.D. (USA, Europe)</description>
 		<year>2000</year>
 		<manufacturer>VM Labs, Inc.</manufacturer>
 		<disk name="Freefall 3050 A.D. (USA, Europe).chd" sha1="5bbff6c8576a97a6cb5deabce59de4280157df5a" />
 	</machine>
-	<machine name="Interactive Sampler (USA)">
+	<machine name="Interactive Sampler (USA)" id="121263">
 		<category>Demos</category>
 		<description>Interactive Sampler (USA)</description>
 		<disk name="Interactive Sampler (USA).chd" sha1="20ec2232f7d0710ac8ee8c1d573932a449ef3579" />
 	</machine>
-	<machine name="Iron Soldier 3 (USA)">
+	<machine name="Iron Soldier 3 (USA)" id="59885">
 		<category>Games</category>
 		<description>Iron Soldier 3 (USA)</description>
 		<year>2001</year>
 		<manufacturer>VM Labs, Inc.</manufacturer>
 		<disk name="Iron Soldier 3 (USA).chd" sha1="5e8951552c80fb0148de33fd2c77c29a9a769603" />
 	</machine>
-	<machine name="Jjangguneun Monmallyeo 3 - Doraon Jjanggu (Korea)">
+	<machine name="Jjangguneun Monmallyeo 3 - Doraon Jjanggu (Korea)" id="109604">
 		<category>Games</category>
-		<description>Jjangguneun Monmallyeo 3 - Doraon Jjanggu (Korea)</description>
+		<description>Jjangguneun Monmallyeo 3: Doraon Jjanggu (Korea)</description>
 		<year>2001</year>
 		<manufacturer>VM Labs, Inc.</manufacturer>
 		<disk name="Jjangguneun Monmallyeo 3 - Doraon Jjanggu (Korea).chd" sha1="ff2bfb2108643610969980112c5938491f3df3bb" />
 	</machine>
-	<machine name="Merlin Racing (USA, Europe)">
+	<machine name="Merlin Racing (USA, Europe)" id="59882">
 		<category>Games</category>
 		<description>Merlin Racing (USA, Europe)</description>
 		<year>2000</year>
 		<manufacturer>VM Labs, Inc.</manufacturer>
 		<disk name="Merlin Racing (USA, Europe).chd" sha1="51955e8a416dc6922e093ff5927842ea7a540dab" />
 	</machine>
-	<machine name="Next Tetris, The (USA)">
+	<machine name="Next Tetris, The (USA)" id="90018">
 		<category>Games</category>
 		<description>Next Tetris, The (USA)</description>
 		<year>2000</year>
 		<manufacturer>Toshiba</manufacturer>
 		<disk name="Next Tetris, The (USA).chd" sha1="27051216969f17c6f4e832338c860c58fe8d127f" />
 	</machine>
-	<machine name="Space Invaders XL (USA)">
+	<machine name="Space Invaders XL (USA)" id="93562">
 		<category>Games</category>
 		<description>Space Invaders XL (USA)</description>
 		<year>2001</year>
 		<manufacturer>VM Labs, Inc.</manufacturer>
 		<disk name="Space Invaders XL (USA).chd" sha1="c411ef4306f95532d06a4b7e89d2a7a171f2a16f" />
 	</machine>
-	<machine name="Tempest 3000 (USA, Europe)">
+	<machine name="Tempest 3000 (USA, Europe)" id="59884">
 		<category>Games</category>
 		<description>Tempest 3000 (USA, Europe)</description>
 		<year>2000</year>

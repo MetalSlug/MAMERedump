@@ -3,34 +3,34 @@
 <datafile>
 	<header>
 		<name>NEC - PC-88 series</name>
-		<description>MAME Redump - NEC - PC-88 series - Datfile (4) (2026-07-03 10-16-05)</description>
-		<version>0.289</version>
-		<date>2026-11-20</date>
+		<description>MAME Redump - NEC - PC-88 series - Datfile (4) (2026-10-23 10-18-15)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-	<machine name="CD Takarabako (Japan)">
+	<machine name="CD Takarabako (Japan)" id="33116">
 		<category>Demos</category>
 		<description>CD Takarabako (Japan)</description>
 		<year>1989</year>
 		<manufacturer>NEC</manufacturer>
 		<disk name="CD Takarabako (Japan).chd" sha1="fa04ebd2556c6508a2401e9a261b8bce843164c0" />
 	</machine>
-	<machine name="CD Takarabako (Japan) (Alt)">
+	<machine name="CD Takarabako (Japan) (Alt)" id="124115">
 		<category>Demos</category>
 		<description>CD Takarabako (Japan) (Alt)</description>
 		<year>1989</year>
 		<manufacturer>NEC</manufacturer>
 		<disk name="CD Takarabako (Japan) (Alt).chd" sha1="1975f9f054ca1827fdf0c3eb2c8ba0dc4b4357b0" />
 	</machine>
-	<machine name="DIOS (Japan)">
+	<machine name="DIOS (Japan)" id="119031">
 		<category>Games</category>
 		<description>DIOS (Japan)</description>
 		<year>1990</year>
 		<manufacturer>ザインソフト (Zain Soft)</manufacturer>
 		<disk name="DIOS (Japan).chd" sha1="d7023222681862904756422c1465abeb3b09bd07" />
 	</machine>
-	<machine name="Mirrors (Japan)">
+	<machine name="Mirrors (Japan)" id="124114">
 		<category>Games</category>
 		<description>Mirrors (Japan)</description>
 		<year>1990</year>

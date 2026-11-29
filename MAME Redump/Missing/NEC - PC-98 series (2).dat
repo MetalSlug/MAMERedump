@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>NEC - PC-98 series</name>
+		<description>MAME Redump - NEC - PC-98 series - Datfile (145) (2026-11-26 11-29-39)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan)" id="122102">
+		<category>Applications</category>
+		<description>Demonstration CD-ROM / System Install CD-ROM (Japan)</description>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan).cue" size="1787" crc="2aa3de94" md5="250496250a23d7ee485d8a46329b6376" sha1="ce22805bb5052c10d2873f1489ceef4fe346f145"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 01).bin" size="168462000" crc="8d2abcac" md5="1546918d2ecaec81ea5ae7c41329dba3" sha1="458ceffbbb70ab30d8fa5e29aae2a4f020d4aa79"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 02).bin" size="4123056" crc="0bc3b978" md5="7ff6ef062e6556e28c57f3e119b70507" sha1="59e564365e435a2e6d9b76fa040ee35c940af2bd"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 03).bin" size="4880400" crc="6e50c1ee" md5="a4caadb17ae61ecaa8cd57677edd35ad" sha1="11477df91f97d56a20f0d0412836fc8fdc040445"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 04).bin" size="4767504" crc="26355d2f" md5="72e56353252c09db88bbe9efe632e952" sha1="aca0c3dae475b5e646b4bcbaf10dea46517c722e"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 05).bin" size="2827104" crc="4b695da9" md5="a6ae4747cc9393a75be27728d58bdd93" sha1="08353d3dd6df7bc2af3b77f1c26d53a379469c55"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 06).bin" size="4045440" crc="f3a78a3a" md5="d77e29cf7691e32e2eed07136e68f2d9" sha1="a392ca5f748ef35eafb6fe99322d39ef64b21b09"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 07).bin" size="4965072" crc="6c7699b5" md5="892345dfd8098ba0a57260fcce87abce" sha1="1ee38ea43d45ac0b37b3b79dd4ccc56861e7b925"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 08).bin" size="4395888" crc="e35e6406" md5="719fb681c1bff40ddf4864282d895313" sha1="d8a44eb28b8d6b9c8d473f715ee250a3f5c46d74"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 09).bin" size="3003504" crc="8db5c450" md5="175af7c3c090f1bf618781090b183ca1" sha1="51d918e4003b6d715fa9e829b7988493c222a69e"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 10).bin" size="4243008" crc="f04593cc" md5="e9671b46c0c6c4c11aacf09b3d7bc6a8" sha1="2444bf3436d40dd7fd5fc4d5a322a018ad3b5cd9"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 11).bin" size="2620128" crc="06aa93bf" md5="f298074b16a98acad0a59b1fe8b94acb" sha1="c062d124f8a2d97765bf4e58732d8073ff04f86b"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 12).bin" size="3751440" crc="d3cd6849" md5="8b64481bb10b3890b7c058d0f9d2c4d5" sha1="36750e34a2ad50cce015f7717b40c68b25302852"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 13).bin" size="3885504" crc="c2e1f8f6" md5="69ad153ad0bf2297b56bff48428ea7eb" sha1="b4e2b5d88004f01cb5e9649d5baa83f5354d9489"/>
+		<rom name="Demonstration CD-ROM &amp; System Install CD-ROM (Japan) (Track 14).bin" size="4191264" crc="add4351f" md5="7b65c9221b7ea63ca183519740beaa5b" sha1="c41d5dc76f86baf9e58c9873136e01ea13a2fb50"/>
+	</game>
+	<game name="U.S. Navy Fighters - Gold (Japan)" id="140580">
+		<category>Games</category>
+		<description>U.S. Navy Fighters: Gold (Japan)</description>
+		<rom name="U.S. Navy Fighters - Gold (Japan).cue" size="99" crc="860c0456" md5="70676da6a3fe0bd60e145f3134369cae" sha1="7d2d4ed031581cc2d018c3a25b4ea9d2a91e16de"/>
+		<rom name="U.S. Navy Fighters - Gold (Japan).bin" size="223726944" crc="488359ac" md5="76e79fd1bc7b71c32d04de4591a7c827" sha1="0560b0904e9517b459031ce4f6cc94294cfbe16d"/>
+	</game>
+</datafile>

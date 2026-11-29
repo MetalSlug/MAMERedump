@@ -3,13 +3,13 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Chihiro</name>
-		<description>MAME Redump - Arcade - Sega - Chihiro - Datfile (19) (2026-07-03 10-14-31)</description>
-		<version>0.289</version>
-		<date>2026-11-20</date>
+		<description>MAME Redump - Arcade - Sega - Chihiro - Datfile (19) (2026-10-23 10-16-41)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-	<game name="Sega Network Taisen Mahjong MJ2 (Japan) (Rev D)" type="">
+	<game name="Sega Network Taisen Mahjong MJ2 (Japan) (Rev D)" id="32646">
 		<category>Games</category>
 		<description>Sega Network Taisen Mahjong MJ2 (Japan) (Rev D)</description>
 		<rom name="Sega Network Taisen Mahjong MJ2 (Japan) (Rev D).cue" size="435" crc="eb881422" md5="9bee1870d9b65cc31293d45b7b0d8a7b" sha1="de395defd3dd74753c40e35b9fea00f5b5252b7f"/>
@@ -17,7 +17,7 @@
 		<rom name="Sega Network Taisen Mahjong MJ2 (Japan) (Rev D) (Track 2).bin" size="3532704" crc="211cdb93" md5="2238142a7f82218edeeb4cc89a562ee6" sha1="80783e504e8e5db70944702b3d90aa14a9f73a41"/>
 		<rom name="Sega Network Taisen Mahjong MJ2 (Japan) (Rev D) (Track 3).bin" size="1185760800" crc="bcf318ce" md5="c4209c163f711c29e58bf2e06f7babb7" sha1="d5711b11f459adfd6f8287a907f098a3a0ace9c6"/>
 	</game>
-	<game name="Sega Network Taisen Mahjong MJ3-you Firmware Koushin Program (Japan)" type="">
+	<game name="Sega Network Taisen Mahjong MJ3-you Firmware Koushin Program (Japan)" id="127952">
 		<category>Applications</category>
 		<description>Sega Network Taisen Mahjong MJ3-you Firmware Koushin Program (Japan)</description>
 		<rom name="Sega Network Taisen Mahjong MJ3-you Firmware Koushin Program (Japan).cue" size="498" crc="6e2f1ef5" md5="8b018da4328462badff5173428b27c5d" sha1="a3c8c1d49500ed802111c91afcddbf501523997e"/>

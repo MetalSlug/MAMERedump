@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Handheld - Palm OS</name>
+		<description>MAME Redump - Handheld - Palm OS - Datfile (162) (2026-11-15 13-52-29)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Mobi - 02-2007 (Russia)" id="94028">
+		<category>Coverdiscs</category>
+		<description>Mobi: 02/2007 (Russia)</description>
+		<rom name="Mobi - 02-2007 (Russia).iso" size="4699783168" crc="ac20781b" md5="e4948a6d1eaae48d98ee03aa6a30ec1d" sha1="11403995b743905872cc722e1309067dd8ea0c58"/>
+	</game>
+	<game name="Mobi - 12-2006 (Russia)" id="96074">
+		<category>Coverdiscs</category>
+		<description>Mobi: 12/2006 (Russia)</description>
+		<rom name="Mobi - 12-2006 (Russia).cue" size="89" crc="16d94483" md5="c0860a8e913653dc177d22480959b3da" sha1="9c0388f3a81d05d8e3ecdba7a2358eb722fbb70c"/>
+		<rom name="Mobi - 12-2006 (Russia).bin" size="771157296" crc="9f6b86e1" md5="011e0488adecd87fac36c898db2d14e9" sha1="754f66427e1f69642d7078787786785ff75721f1"/>
+	</game>
+	<game name="PalmPilot Personal Edition (USA)" id="140199">
+		<category>Applications</category>
+		<description>PalmPilot Personal Edition (USA)</description>
+		<rom name="PalmPilot Personal Edition (USA).cue" size="98" crc="6d1384a8" md5="067a726ca5feccc64c44b54cf0c417a8" sha1="8e224ab681e55198970a08fe29e96e2958319bca"/>
+		<rom name="PalmPilot Personal Edition (USA).bin" size="34917792" crc="041f837b" md5="3d2207a9510e5ad9b0ac1ef68450da27" sha1="bbbb1a3292f01716b13ad1a2a6617e1dcccec5a1"/>
+	</game>
+</datafile>

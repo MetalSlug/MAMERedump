@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Sega - Dreamcast</name>
+		<description>MAME Redump - Sega - Dreamcast - Datfile (1521) (2026-11-27 00-51-22)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Dreamcast de Network!! Demonstration Disc (Japan)" id="140191">
+		<category>Demos</category>
+		<description>Dreamcast de Network!! Demonstration Disc (Japan)</description>
+		<rom name="Dreamcast de Network!! Demonstration Disc (Japan).cue" size="441" crc="f4bfd889" md5="c70d956418047238ed08cdc6de2dbfcd" sha1="f486465c2d46583c74fc67462360f29859a34198"/>
+		<rom name="Dreamcast de Network!! Demonstration Disc (Japan) (Track 1).bin" size="5802384" crc="a0f6e1a6" md5="1ab66979d345c4d86cbcd33f3344a670" sha1="5bf4a0aeb38e66d484456348cc5167d6814f14e0"/>
+		<rom name="Dreamcast de Network!! Demonstration Disc (Japan) (Track 2).bin" size="1994496" crc="295a221d" md5="6b970200bc800ac1f7d9ea9943f23e96" sha1="feff872e02c286e924a3baca945646b55f7a48d9"/>
+		<rom name="Dreamcast de Network!! Demonstration Disc (Japan) (Track 3).bin" size="1185760800" crc="f1f19b9b" md5="217a3abb1ac212c271deb867b165b172" sha1="39bc702a6ffd37f7f4d6e3ac18a4f5ea6a12f3f7"/>
+	</game>
+	<game name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20)" id="135925">
+		<category>Preproduction</category>
+		<description>Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20)</description>
+		<rom name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20).cue" size="752" crc="6c9c2bb1" md5="a7dfa87d5db78958b223d36eb3178d82" sha1="55ebab5d7184b73239c0fe2c16adb9ebc05e612d"/>
+		<rom name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20) (Track 1).bin" size="1058400" crc="54d97fab" md5="bd95ad5b4f9855e397d56feb161a0775" sha1="ad94aa747ad97ee38e6673921ee9091c7753f6ab"/>
+		<rom name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20) (Track 2).bin" size="14347200" crc="49e43706" md5="9cca4624e62f04dc398aed22b5370a34" sha1="a34bdc73ac1e360b13d0592b501a388e0225e994"/>
+		<rom name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20) (Track 3).bin" size="429545760" crc="1df8f9aa" md5="12a3f17e3ee0f145823f75a2100e598e" sha1="78627825b72df62cbf1e1d393b439a5d5be75c7f"/>
+		<rom name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20) (Track 4).bin" size="13994400" crc="2d9c8342" md5="e2427674658e068c5cc4bde0542e334b" sha1="1953372e0e2c90d4e92b1dc69a2426e439806262"/>
+		<rom name="Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20) (Track 5).bin" size="742220640" crc="2cf146e5" md5="466c09dc3ac91a37ab1cca796c8ecad7" sha1="63ff158707a2f71e4f4ddb2f20ff7f6f091bc8dc"/>
+	</game>
+	<game name="Teapot Tech Demo (Europe) (Proto) (2001-08-21)" id="140601">
+		<category>Preproduction</category>
+		<description>Teapot Tech Demo (Europe) (Proto) (2001-08-21)</description>
+		<rom name="Teapot Tech Demo (Europe) (Proto) (2001-08-21).cue" size="717" crc="bf6929df" md5="90ce24fe2bea53269475950eca32d384" sha1="0079d9cdda1a8acd7f5940a141f463e454137d2a"/>
+		<rom name="Teapot Tech Demo (Europe) (Proto) (2001-08-21) (Track 1).bin" size="705600" crc="df78b1b5" md5="fc5fdc16fc9780bfb407466bcb0d944d" sha1="1f2328ec13720b334c89bd9bf71fed5f8fc927e8"/>
+		<rom name="Teapot Tech Demo (Europe) (Proto) (2001-08-21) (Track 2).bin" size="14347200" crc="49e43706" md5="9cca4624e62f04dc398aed22b5370a34" sha1="a34bdc73ac1e360b13d0592b501a388e0225e994"/>
+		<rom name="Teapot Tech Demo (Europe) (Proto) (2001-08-21) (Track 3).bin" size="1169315616" crc="2f1cdb50" md5="ba71e195ec701eda3826fe0760d6d89c" sha1="ddcbd934c0b57c4dfc8178afb263824fe7a47439"/>
+		<rom name="Teapot Tech Demo (Europe) (Proto) (2001-08-21) (Track 4).bin" size="14956368" crc="9c819c56" md5="c9eed0e0ec96d8f04b46feca365a1a56" sha1="1b6a3202d675dd172d642aff57ce6d6729fcfcab"/>
+		<rom name="Teapot Tech Demo (Europe) (Proto) (2001-08-21) (Track 5).bin" size="1488816" crc="3b9280c1" md5="47932432b333c44e1e3ec20fd31335ce" sha1="358fc63a7f4c325ffcbaf87fb56af7588078c3e2"/>
+	</game>
+	<game name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16)" id="140545">
+		<category>Preproduction</category>
+		<description>Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16)</description>
+		<rom name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16).cue" size="727" crc="ff26d12e" md5="86952e6ceafad25206eb8b8592ded62e" sha1="7b0129cb7986e3b4bd63ebe7cef1d58a321a59cf"/>
+		<rom name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16) (Track 1).bin" size="1335936" crc="507e7f3b" md5="8dbd6004b1f8c00c8354ee5dadb90500" sha1="91febff7c7b4c24878c54aa6d66d73e8d74674d9"/>
+		<rom name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16) (Track 2).bin" size="2333184" crc="8e177a7c" md5="87108e4083c30cf50a773364fd3df4f3" sha1="1d584a852667c7aeb2a7c45259a7fb33217d0bc1"/>
+		<rom name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16) (Track 3).bin" size="44344608" crc="a00e3230" md5="2349246a483edfa19d6bd5ab708ba750" sha1="431d4fb645a1de7a8535bfdd72e7b9a4a30a14c3"/>
+		<rom name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16) (Track 4).bin" size="1980384" crc="509a1354" md5="c38339ba2a512b9289024e9e93729303" sha1="40dd5e6fe72c00fd199bc7084d046a11ef5f70a8"/>
+		<rom name="Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16) (Track 5).bin" size="1139435808" crc="8b06ff99" md5="be3c75dcafbc40b352bc24e5738c8196" sha1="ca2bb01e0207a463bda131536a62b2a7a78d281d"/>
+	</game>
+</datafile>

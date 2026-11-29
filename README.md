@@ -93,63 +93,63 @@ Following Sets contains ISO Files
 
 |Redump												|Version   |Have					|MIA		|Uncompressed	|CHD Size	|P/C Size	|
 |---------------------------------------------------|----------|------------------------|-----------|-------|-----------|-----------|
-**3DO Interactive Multiplayer**|2026-08-04|668|0|321 GB|188 GB|156 GB (123)
-**Acorn - Archimedes**|2026-07-23|79|0|32 GB|16 GB|
-Apple - Macintosh|2026-08-05|1179|259|928 GB|651 GB|621 GB (31)
-**Apple - Pippin**|2026-07-03|34|0|16 GB|6 GB|
-**Arcade - Funworld - Photo Play**|2026-07-03|17|0|10 GB|5 GB|
-**Arcade - Incredible Technologies - Eagle**|2026-07-03|7|0|4 GB|3 GB|
-Arcade - Konami - e-Amusement|2026-07-03|27|22|31 GB|26 GB|
-**Arcade - Konami - FireBeat**|2026-07-03|10|0|15 GB|8 GB|7 GB (1)
-**Arcade - Konami - System 573**|2026-07-03|44|0|11 GB|8 GB|8 GB (1)
-Arcade - Konami - System GV|2026-07-07|2|1|985 MB|641 MB|321 MB (1)
-**Arcade - Namco - Sega - Nintendo - Triforce**|2026-07-03|22|0|24 GB|7 GB|5 GB (9)
-**Arcade - Namco - System 246**|2026-07-09|11|0|25 GB|6 GB|
-Arcade - Sega - Chihiro|2026-07-03|17|2|19 GB|11 GB|9 GB (5)
-Arcade - Sega - Lindbergh|2026-07-03|69|2|184 GB|175 GB|155 GB (10)
-**Arcade - Sega - Naomi 2**|2026-07-03|13|0|14 GB|3 GB|2 GB (3)
-**Arcade - Sega - Naomi**|2026-07-03|34|0|38 GB|4 GB|4 GB (5)
-Arcade - Sega - RingEdge 2|2026-07-07|34|11|153 GB|153 GB|
-Arcade - Sega - RingEdge|2026-07-08|27|27|124 GB|124 GB|
-**Arcade - TAB-Austria - Quizard**|2026-07-27|10|0|3 GB|1 GB|
-Atari - Jaguar CD Interactive Multimedia System|2026-07-03|35|3|10 GB|6 GB|6 GB (6)
-Bandai - Playdia Quick Interactive System|2026-07-03|37|1|24 GB|18 GB|
-Commodore - Amiga CD|2026-08-02|601|2|348 GB|210 GB|209 GB (3)
-**Commodore - Amiga CD32**|2026-08-02|207|0|47 GB|24 GB|24 GB (5)
-**Commodore - Amiga CDTV**|2026-08-05|62|0|17 GB|9 GB|9 GB (2)
-**Datel - PlayStation Cheat Device Updates**|2026-07-03|34|0|8 GB|579 MB|
-Fujitsu - FM Towns series|2026-07-24|947|1|300 GB|136 GB|136 GB (2)
-IBM - PC compatible|2026-08-06|53506|6754|64,29 TB|56,12 TB|
-**Mattel - Fisher-Price iXL**|2026-07-03|26|0|3 GB|2 GB|2 GB (2)
-**Mattel - HyperScan**|2026-07-03|8|0|1 GB|505 MB|294 MB (3)
-**Memorex - Visual Information System**|2026-07-03|72|0|17 GB|8 GB|8 GB (1)
-Microsoft - Pocket PC|2026-07-03|80|2|15 GB|12 GB|
-~~Microsoft - Xbox 360~~|2026-08-05|0|3698|||
-~~Microsoft - Xbox~~|2026-08-06|0|2684|||
-**NEC - PC Engine CD & TurboGrafx CD**|2026-07-27|551|0|238 GB|123 GB|104 GB (94)
-**NEC - PC-88 series**|2026-07-03|4|0|2 GB|842 MB|555 MB (1)
-NEC - PC-98 series|2026-07-31|129|10|29 GB|15 GB|15 GB (2)
-**NEC - PC-FX**|2026-07-28|79|0|44 GB|30 GB|
-Nintendo - GameCube|2026-11-01|2021|1|2,68 TB|1,49 TB|
-Nintendo - Wii|2026-10-29|3781|1|16,28 TB|5,89 TB|
-Palm OS|2026-08-05|159|2|19 GB|14 GB|
-Philips - CD-i|2026-08-04|2414|14|1,20 TB|728 GB|686 GB (174)
-Photo CD|2026-07-28|250|33|98 GB|47 GB|47 GB (8)
-Sega - Dreamcast|2026-08-05|1517|1|1,59 TB|613 GB|560 GB (224)
-**Sega - Mega-CD - Sega CD**|2026-08-04|549|0|237 GB|127 GB|
-**Sega - Prologue 21 Multimedia Karaoke System**|2026-08-02|30|0|19 GB|17 GB|
-Sega - Saturn|2026-08-05|2446|18|1 TB|613 GB|
-Sharp - X68000|2026-07-03|29|3|12 GB|6 GB|
-**SNK - Neo Geo CD**|2026-07-24|111|0|60 GB|31 GB|27 GB (9)
-Sony - PlayStation 2|2026-08-05|11822|2|25,59 TB|15,44 TB|9,81 TB (4863)
+**3DO Interactive Multiplayer**|2026-11-25|669|0|321 GB|188 GB|156 GB (123)
+**Acorn - Archimedes**|2026-11-15|79|0|32 GB|16 GB|
+Apple - Macintosh|2026-11-26|1179|357|928 GB|651 GB|621 GB (31)
+**Apple - Pippin**|2026-11-26|34|0|16 GB|6 GB|
+**Arcade - Funworld - Photo Play**|2026-10-23|17|0|10 GB|5 GB|
+**Arcade - Incredible Technologies - Eagle**|2026-10-23|7|0|4 GB|3 GB|
+Arcade - Konami - e-Amusement|2026-10-23|27|22|31 GB|26 GB|
+**Arcade - Konami - FireBeat**|2026-10-23|10|0|15 GB|8 GB|7 GB (1)
+**Arcade - Konami - System 573**|2026-10-23|44|0|11 GB|8 GB|8 GB (1)
+Arcade - Konami - System GV|2026-10-23|2|1|985 MB|641 MB|321 MB (1)
+**Arcade - Namco - Sega - Nintendo - Triforce**|2026-11-20|22|0|24 GB|7 GB|5 GB (9)
+**Arcade - Namco - System 246**|2026-10-23|11|0|25 GB|6 GB|
+Arcade - Sega - Chihiro|2026-10-23|17|2|19 GB|11 GB|9 GB (5)
+Arcade - Sega - Lindbergh|2026-10-23|69|2|184 GB|175 GB|155 GB (10)
+**Arcade - Sega - Naomi 2**|2026-10-29|13|0|14 GB|3 GB|2 GB (3)
+Arcade - Sega - Naomi|2026-11-25|34|18|38 GB|4 GB|4 GB (5)
+Arcade - Sega - RingEdge 2|2026-11-16|36|9|166 GB|166 GB|
+Arcade - Sega - RingEdge|2026-10-26|28|27|127 GB|126 GB|
+**Arcade - TAB-Austria - Quizard**|2026-10-23|10|0|3 GB|1 GB|
+Atari - Jaguar CD Interactive Multimedia System|2026-10-23|35|5|10 GB|6 GB|6 GB (6)
+Bandai - Playdia Quick Interactive System|2026-10-23|37|1|24 GB|18 GB|
+**Commodore - Amiga CD**|2026-11-24|605|0|348 GB|210 GB|209 GB (3)
+**Commodore - Amiga CD32**|2026-10-23|208|0|47 GB|24 GB|24 GB (5)
+**Commodore - Amiga CDTV**|2026-10-23|65|0|18 GB|10 GB|10 GB (2)
+**Datel - PlayStation Cheat Device Updates**|2026-10-23|34|0|8 GB|579 MB|
+Fujitsu - FM Towns series|2026-11-15|947|2|300 GB|136 GB|136 GB (2)
+**Handheld - Mattel - Fisher-Price iXL**|2026-10-23|26|0|3 GB|2 GB|2 GB (2)
+Handheld - Microsoft - Pocket PC|2026-11-24|80|2|15 GB|12 GB|
+Handheld - Palm OS|2026-11-15|159|3|19 GB|14 GB|
+IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|
+**Mattel - HyperScan**|2026-11-20|8|0|1 GB|505 MB|294 MB (3)
+**Memorex - Visual Information System**|2026-10-23|72|0|17 GB|8 GB|8 GB (1)
+~~Microsoft - Xbox 360~~|2026-11-26|0|3747|||
+~~Microsoft - Xbox~~|2026-11-25|0|2691|||
+**NEC - PC Engine CD & TurboGrafx CD**|2026-11-15|551|0|238 GB|123 GB|104 GB (94)
+**NEC - PC-88 series**|2026-10-23|4|0|2 GB|842 MB|555 MB (1)
+NEC - PC-98 series|2026-11-26|143|2|32 GB|17 GB|17 GB (2)
+**NEC - PC-FX**|2026-10-23|79|0|44 GB|30 GB|
+Nintendo - GameCube|2026-11-26|2021|1|2,68 TB|1,49 TB|
+Nintendo - Wii|2026-11-26|3781|1|16,28 TB|5,89 TB|
+Philips - CD-i|2026-11-26|2419|24|1,20 TB|730 GB|687 GB (174)
+Photo CD|2026-11-26|250|72|98 GB|47 GB|47 GB (8)
+Sega - Dreamcast|2026-11-27|1517|4|1,59 TB|613 GB|560 GB (224)
+**Sega - Mega-CD - Sega CD**|2026-11-23|549|0|237 GB|127 GB|
+**Sega - Prologue 21 Multimedia Karaoke System**|2026-10-23|30|0|19 GB|17 GB|
+Sega - Saturn|2026-11-25|2451|13|1 TB|615 GB|
+Sharp - X68000|2026-11-01|30|2|12 GB|6 GB|
+**SNK - Neo Geo CD**|2026-11-16|113|0|60 GB|31 GB|28 GB (9)
+Sony - PlayStation 2|2026-11-27|11841|5|25,63 TB|15,46 TB|9,83 TB (4863)
 *Sony - PlayStation 3 (Decrypted)*|2026-03-16|298|4183|2,29 TB|1,97 TB|1,09 TB (183)
-Sony - PlayStation Portable|2026-08-06|3510|16|3,07 TB|2,08 TB|1,45 TB (1626)
-Sony - PlayStation|2026-08-06|10896|66|4,58 TB|2,55 TB|
-**Tomy - Kiss-Site**|2026-07-03|30|0|3 GB|3 GB|
-VM Labs - NUON|2026-07-03|9|2|12 GB|8 GB|
-**VTech - V.Flash & V.Smile Pro**|2026-07-03|51|0|23 GB|9 GB|
-**ZAPiT Games - Game Wave Family Entertainment System**|2026-07-03|17|0|53 GB|50 GB|
-Total||98622|17821|126,06 TB|89,68 TB|82,34 TB (7397)
+Sony - PlayStation Portable|2026-11-19|3512|34|3,07 TB|2,08 TB|1,45 TB (1626)
+Sony - PlayStation|2026-11-27|10897|89|4,58 TB|2,55 TB|
+**Tomy - Kiss-Site**|2026-10-23|30|0|3 GB|3 GB|
+VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
+**VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
+**ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
+Total||98668|20305|126,11 TB|89,72 TB|82,38 TB (7397)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -164,7 +164,7 @@ Apple - Macintosh|20|0|3 GB|
 **IBM - PC compatible**|308|308|61 GB|63 GB
 **NEC - PC Engine CD & TurboGrafx CD**|481|23|103 GB|4 GB
 ~NEC - PC-88 series~|0|4||842 MB
-**NEC - PC-98 series**|115|178|24 GB|26 GB
+**NEC - PC-98 series**|112|181|24 GB|26 GB
 **NEC - PC-FX**|1|15|5 MB|5 GB
 **Philips - CD-i**|10|681|2 GB|170 GB
 ~Photo CD~|0|2||363 MB
@@ -176,7 +176,7 @@ Apple - Macintosh|20|0|3 GB|
 ~Tomy - Kiss-Site~|0|30||3 GB
 ~VM Labs - NUON~|0|8||5 GB
 ~VTech - V.Flash & V.Smile Pro~|0|33||6 GB
-Total|3062|7586|711 GB|1,79 TB
+Total|3059|7589|711 GB|1,79 TB
 
 
 |TOSEC ISO|Missing|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -193,11 +193,11 @@ Arcade - Sega - Naomi 2|0|17|0|4 GB|
 Arcade - Sega - Naomi|0|48|0|6 GB|
 Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 **Bandai - Playdia Quick Interactive System**|0|22|17|11 GB|9 GB
-**Commodore - Amiga CD**|5|450|412|134 GB|159 GB
-**Commodore - Amiga CD32**|4|499|84|46 GB|3 GB
-**Commodore - Amiga CDTV**|3|168|48|20 GB|7 GB
+**Commodore - Amiga CD**|5|449|413|134 GB|159 GB
+**Commodore - Amiga CD32**|4|498|85|46 GB|3 GB
+**Commodore - Amiga CDTV**|3|166|50|20 GB|7 GB
 **Fujitsu - FM Towns series**|0|28|2|5 GB|49 MB
-**IBM - PC compatible**|1487|127|348|34 GB|638 GB
+**IBM - PC compatible**|1478|127|357|34 GB|653 GB
 ~Mattel - HyperScan~|0|0|7||396 MB
 **Memorex - Visual Information System**|0|19|48|2 GB|6 GB
 **NEC - PC Engine CD & TurboGrafx CD**|2|157|279|34 GB|62 GB
@@ -206,13 +206,13 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 **Philips - CD-i**|6|79|587|23 GB|143 GB
 **Sega - Dreamcast**|476|820|903|328 GB|386 GB
 **Sega - Mega-CD - Sega CD**|3|482|464|101 GB|109 GB
-**Sega - Saturn**|10|324|268|83 GB|73 GB
+**Sega - Saturn**|10|322|270|82 GB|74 GB
 **SNK - Neo Geo CD**|7|257|3|77 GB|4 MB
 **Sony - PlayStation 2**|124|21|329|3 GB|1,04 TB
-**Sony - PlayStation Portable**|85|280|421|55 GB|79 GB
+**Sony - PlayStation Portable**|85|278|423|55 GB|79 GB
 **Sony - PlayStation**|128|74|57|8 GB|17 GB
 ~Tomy - Kiss-Site~|0|0|19||2 GB
 ~VM Labs - NUON~|0|0|4||3 GB
 ~VTech - V.Flash & V.Smile Pro~|0|0|9||2 GB
 ~ZAPiT Games - Game Wave Family Entertainment System~|0|0|15||46 GB
-Total|2390|4761|4865|1,27 TB|3,41 TB
+Total|2381|4753|4882|1,26 TB|3,43 TB

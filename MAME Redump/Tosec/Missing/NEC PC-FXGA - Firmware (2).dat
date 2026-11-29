@@ -4,16 +4,16 @@
 	<header>
 		<name>NEC PC-FXGA - Firmware</name>
 		<description>MAME Redump - NEC PC-FXGA - Firmware (TOSEC-v2012-07-13)</description>
-		<version>0.289</version>
-		<date>2026-11-20</date>
+		<version>0.290</version>
+		<date>2026-11-29</date>
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-	<game name="NEC PC-FXGA BIOS (1994)(NEC)(JP)" type="">
+	<game name="NEC PC-FXGA BIOS (1994)(NEC)(JP)">
 		<description>NEC PC-FXGA BIOS (1994)(NEC)(JP)</description>
 		<rom name="NEC PC-FXGA BIOS (1994)(NEC)(JP).bin" size="1048576" crc="41c3776b" md5="5885bc9a64bf80d4530b9b9b978ff587" sha1="a9372202a5db302064c994fcda9b24d29bb1b41c"/>
 	</game>
-	<game name="NEC PC-FXGA BIOS (1994)(NEC)(JP)[b]" type="">
+	<game name="NEC PC-FXGA BIOS (1994)(NEC)(JP)[b]">
 		<description>NEC PC-FXGA BIOS (1994)(NEC)(JP)[b]</description>
 		<rom name="NEC PC-FXGA BIOS (1994)(NEC)(JP)[b].bin" size="1048576" crc="ac3ed590" md5="1c8996258dfe6c1a07df305f0a3e5758" sha1="0534726e90a52a4651c4c9041c619554010b83f1"/>
 	</game>

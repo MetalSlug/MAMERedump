@@ -2,19 +2,19 @@
 <!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
 <datafile>
 	<header>
-		<name>VM Labs - NUON</name>
-		<description>MAME Redump - VM Labs - NUON - Datfile (11) (2026-07-03 10-14-43)</description>
-		<version>0.289</version>
-		<date>2026-11-20</date>
+		<name>VM Labs - Nuon</name>
+		<description>MAME Redump - VM Labs - Nuon - Datfile (11) (2026-10-23 10-16-55)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-	<game name="Interactive Sampler - Spring 2000 (USA)" type="">
+	<game name="Interactive Sampler - Spring 2000 (USA)" id="94043">
 		<category>Demos</category>
-		<description>Interactive Sampler - Spring 2000 (USA)</description>
+		<description>Interactive Sampler: Spring 2000 (USA)</description>
 		<rom name="Interactive Sampler - Spring 2000 (USA).iso" size="2262827008" crc="254b2811" md5="78b8f2531ed991d53bc91ae4a46b14a6" sha1="17af8c439dbd81b1e94819b5d1a9edfecd20e51d"/>
 	</game>
-	<game name="Iron Soldier 3 (USA) (Songbird)" type="">
+	<game name="Iron Soldier 3 (USA) (Songbird)" id="98083">
 		<category>Games</category>
 		<description>Iron Soldier 3 (USA) (Songbird)</description>
 		<rom name="Iron Soldier 3 (USA) (Songbird).iso" size="1862336512" crc="8387a00e" md5="b2d00297f63c3b799020009fce2101ef" sha1="d7992ae070de859a83f1b4bbfaf848202c1a8573"/>

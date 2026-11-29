@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Sharp - X68000</name>
+		<description>MAME Redump - Sharp - X68000 - Datfile (32) (2026-11-01 15-59-29)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Reiwa-ban Oh! X (Japan) (Disc 1)" id="134590">
+		<category>Coverdiscs</category>
+		<description>Reiwa-ban Oh! X (Japan) (Disc 1)</description>
+		<rom name="Reiwa-ban Oh! X (Japan) (Disc 1).iso" size="1755596800" crc="de4a5c4c" md5="123b90a1ed3fce7aebbd83068a09fba9" sha1="c4fcf7a66dc42c3a9d3df76bb3517200424997f6"/>
+	</game>
+	<game name="Reiwa-ban Oh! X (Japan) (Disc 2)" id="134591">
+		<category>Coverdiscs</category>
+		<description>Reiwa-ban Oh! X (Japan) (Disc 2)</description>
+		<rom name="Reiwa-ban Oh! X (Japan) (Disc 2).iso" size="4500879360" crc="50c6129d" md5="a31850f93bce3441fd00b3306fa66e26" sha1="4d54c9a6a446b8d2a404dcb270652f1c41c5390e"/>
+	</game>
+</datafile>
