@@ -41,6 +41,11 @@
 		<description>1996 ICDIA Summit: CD-i; A Bridge to the Future: Philips CD-i Strategy (Europe) (Proto)</description>
 		<disk name="1996 ICDIA Summit - CD-i; A Bridge to the Future - Philips CD-i Strategy (Europe) (Proto).chd" sha1="a46fda81b4e4f8982de35188e5ffdcaca9a9db38" />
 	</machine>
+	<machine name="1998 Jeep &amp; Eagle Product Preview (USA)" id="138436">
+		<category>Multimedia</category>
+		<description>1998 Jeep / Eagle Product Preview (USA)</description>
+		<disk name="1998 Jeep &amp; Eagle Product Preview (USA).chd" sha1="074d1cb6970619cbe8addfcca42e4c5ff1c00d76" />
+	</machine>
 	<machine name="2 Unlimited - Beyond Limits (Europe)" id="77668">
 		<category>Multimedia</category>
 		<description>2 Unlimited: Beyond Limits (Europe)</description>
@@ -63,12 +68,12 @@
 		<description>3rd Degree (USA) (Beta) (1992-05-08)</description>
 		<disk name="3rd Degree (USA) (Beta) (1992-05-08).chd" sha1="18ec4b853362e62b1bb8ec4b9e7fa2960a9e8540" />
 	</machine>
-	<machine name="7th Guest, The (Europe) (Disc 1) (The Game)" id="35796">
+	<machine name="7th Guest, The (Europe) (Disc 1) (The Game)" id="35796" cloneof="7th Guest, The (USA) (Disc 1) (The Game)">
 		<category>Games</category>
 		<description>7th Guest, The (Europe) (Disc 1) (The Game)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="7th Guest, The (Europe) (Disc 1) (The Game).chd" sha1="15ce2463cc54772dff89c466211e0b9b44e9b601" />
+		<disk name="7th Guest, The (Europe) (Disc 1) (The Game).delta.chd" sha1="15ce2463cc54772dff89c466211e0b9b44e9b601" />
 	</machine>
 	<machine name="7th Guest, The (Europe) (Disc 1) (The Game) (EDC)" id="75707">
 		<category>Games</category>
@@ -84,10 +89,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="7th Guest, The (France) (Disc 1) (Le Jeu).chd" sha1="f2f19f6fa2276367887476915b44fa469b7214e6" />
 	</machine>
-	<machine name="7th Guest, The (France) (Disc 1) (Le Jeu) (Rev 1)" id="80235">
+	<machine name="7th Guest, The (France) (Disc 1) (Le Jeu) (Rev 1)" id="80235" cloneof="7th Guest, The (France) (Disc 1) (Le Jeu)">
 		<category>Games</category>
 		<description>7th Guest, The (France) (Disc 1) (Le Jeu) (Rev 1)</description>
-		<disk name="7th Guest, The (France) (Disc 1) (Le Jeu) (Rev 1).chd" sha1="26a65d02979586a733c078fcf7ff884e2eda7101" />
+		<disk name="7th Guest, The (France) (Disc 1) (Le Jeu) (Rev 1).delta.chd" sha1="26a65d02979586a733c078fcf7ff884e2eda7101" />
 	</machine>
 	<machine name="7th Guest, The (Germany) (Disc 1) (Das Spiel)" id="73514">
 		<category>Games</category>
@@ -96,10 +101,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="7th Guest, The (Germany) (Disc 1) (Das Spiel).chd" sha1="f14214f82cec515b480d2422347f51cb2967b17f" />
 	</machine>
-	<machine name="7th Guest, The (Germany) (Disc 1) (Das Spiel) (Rev 1)" id="76849">
+	<machine name="7th Guest, The (Germany) (Disc 1) (Das Spiel) (Rev 1)" id="76849" cloneof="7th Guest, The (Germany) (Disc 1) (Das Spiel)">
 		<category>Games</category>
 		<description>7th Guest, The (Germany) (Disc 1) (Das Spiel) (Rev 1)</description>
-		<disk name="7th Guest, The (Germany) (Disc 1) (Das Spiel) (Rev 1).chd" sha1="998f897202fde0e6e53249fb18018199b7e048dd" />
+		<disk name="7th Guest, The (Germany) (Disc 1) (Das Spiel) (Rev 1).delta.chd" sha1="998f897202fde0e6e53249fb18018199b7e048dd" />
 	</machine>
 	<machine name="7th Guest, The (USA) (Beta) (1994-02-04)" id="78871">
 		<category>Preproduction</category>
@@ -433,12 +438,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Alice au Pays des Merveilles (France).chd" sha1="1558b0ba6e20c4dcc18355968d183ad69e40d3b5" />
 	</machine>
-	<machine name="Alice in Wonderland (Europe)" id="67958">
+	<machine name="Alice in Wonderland (Europe)" id="67958" cloneof="Alice in Wonderland (USA)">
 		<category>Games</category>
 		<description>Alice in Wonderland (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Alice in Wonderland (Europe).chd" sha1="232d3f6b3c523a001e24b30eb1022532419a4f5a" />
+		<disk name="Alice in Wonderland (Europe).delta.chd" sha1="232d3f6b3c523a001e24b30eb1022532419a4f5a" />
 	</machine>
 	<machine name="Alice in Wonderland (Netherlands)" id="75259">
 		<category>Games</category>
@@ -454,22 +459,22 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Alice in Wonderland (USA).chd" sha1="3e676f5d43f3e8a36b7d8d0e708cd9083f7fdd7d" />
 	</machine>
-	<machine name="Alien Gate (Europe) (Rev 2)" id="77546">
+	<machine name="Alien Gate (Europe) (Rev 2)" id="77546" cloneof="Alien Gate (USA)">
 		<category>Games</category>
 		<description>Alien Gate (Europe) (Rev 2)</description>
-		<disk name="Alien Gate (Europe) (Rev 2).chd" sha1="03fe16d0cffd522e7cc1d3575e91135c3afabde8" />
+		<disk name="Alien Gate (Europe) (Rev 2).delta.chd" sha1="03fe16d0cffd522e7cc1d3575e91135c3afabde8" />
 	</machine>
-	<machine name="Alien Gate (Europe) (Rev 3)" id="74667">
+	<machine name="Alien Gate (Europe) (Rev 3)" id="74667" cloneof="Alien Gate (USA)">
 		<category>Games</category>
 		<description>Alien Gate (Europe) (Rev 3)</description>
 		<year>1992</year>
 		<manufacturer>The Vision Factory</manufacturer>
-		<disk name="Alien Gate (Europe) (Rev 3).chd" sha1="8ad4d0c5b875a04a7db3abbe236ba18eb2696a96" />
+		<disk name="Alien Gate (Europe) (Rev 3).delta.chd" sha1="8ad4d0c5b875a04a7db3abbe236ba18eb2696a96" />
 	</machine>
-	<machine name="Alien Gate (Europe) (Rev 4)" id="79416">
+	<machine name="Alien Gate (Europe) (Rev 4)" id="79416" cloneof="Alien Gate (USA)">
 		<category>Games</category>
 		<description>Alien Gate (Europe) (Rev 4)</description>
-		<disk name="Alien Gate (Europe) (Rev 4).chd" sha1="b56d0561d4cd86b7436c7c412d9d614837b3aa94" />
+		<disk name="Alien Gate (Europe) (Rev 4).delta.chd" sha1="b56d0561d4cd86b7436c7c412d9d614837b3aa94" />
 	</machine>
 	<machine name="Alien Gate (USA)" id="73312">
 		<category>Games</category>
@@ -478,12 +483,12 @@
 		<manufacturer>The Vision Factory</manufacturer>
 		<disk name="Alien Gate (USA).chd" sha1="16009503b1fadb28b9fff293a7099b7cab062325" />
 	</machine>
-	<machine name="Alien Gate (USA) (Rev 1)" id="74599">
+	<machine name="Alien Gate (USA) (Rev 1)" id="74599" cloneof="Alien Gate (USA)">
 		<category>Games</category>
 		<description>Alien Gate (USA) (Rev 1)</description>
 		<year>1992</year>
 		<manufacturer>The Vision Factory</manufacturer>
-		<disk name="Alien Gate (USA) (Rev 1).chd" sha1="823a5b692a87b51a7c2f35ac0d63865494e253f7" />
+		<disk name="Alien Gate (USA) (Rev 1).delta.chd" sha1="823a5b692a87b51a7c2f35ac0d63865494e253f7" />
 	</machine>
 	<machine name="All the Fun of the Fair - Engels voor Kinderen (Netherlands)" id="73515">
 		<category>Educational</category>
@@ -502,10 +507,10 @@
 		<description>Allerheiligen Schaffhausen: Vom Kloster zum Museum (Switzerland)</description>
 		<disk name="Allerheiligen Schaffhausen - Vom Kloster zum Museum (Switzerland).chd" sha1="04e33908ef70c805fa23efb616a6e39b2fcc063f" />
 	</machine>
-	<machine name="Alles over CD-i (Netherlands) (Dealer-versie) (Apr-Mei 1995)" id="93796">
+	<machine name="Alles over CD-i (Netherlands) (Dealer-versie) (Apr-Mei 1995)" id="93796" cloneof="Alles over CD-i (Netherlands) (Thuis-versie) (Apr-Mei 1995)">
 		<category>Multimedia</category>
 		<description>Alles over CD-i (Netherlands) (Dealer-versie) (Apr-Mei 1995)</description>
-		<disk name="Alles over CD-i (Netherlands) (Dealer-versie) (Apr-Mei 1995).chd" sha1="16745d1edfd5f9468f3df9d1b4f30d08b85a0c2c" />
+		<disk name="Alles over CD-i (Netherlands) (Dealer-versie) (Apr-Mei 1995).delta.chd" sha1="16745d1edfd5f9468f3df9d1b4f30d08b85a0c2c" />
 	</machine>
 	<machine name="Alles over CD-i (Netherlands) (Dealer-versie) (Aug-Sept 1994)" id="93795">
 		<category>Multimedia</category>
@@ -631,12 +636,12 @@
 		<description>Appraisal Interview, The (UK) (Disc 2)</description>
 		<disk name="Appraisal Interview, The (UK) (Disc 2).chd" sha1="b56cbddac3a37e08fd088ee321148f426876a6c0" />
 	</machine>
-	<machine name="Apprentice, The (Europe)" id="36178">
+	<machine name="Apprentice, The (Europe)" id="36178" cloneof="Apprentice, The (USA)">
 		<category>Games</category>
 		<description>Apprentice, The (Europe)</description>
 		<year>????</year>
 		<manufacturer>The Vision Factory</manufacturer>
-		<disk name="Apprentice, The (Europe).chd" sha1="3a66337c20b9157e64228847ee3d153f80c25e4e" />
+		<disk name="Apprentice, The (Europe).delta.chd" sha1="3a66337c20b9157e64228847ee3d153f80c25e4e" />
 	</machine>
 	<machine name="Apprentice, The (USA)" id="78866">
 		<category>Games</category>
@@ -956,10 +961,10 @@
 		<description>BeoCenter AV5 (Europe)</description>
 		<disk name="BeoCenter AV5 (Europe).chd" sha1="c4f7237c6d2943baa939d6d9ce8af42d6d3271b6" />
 	</machine>
-	<machine name="BeoCenter AV5 (Europe) (Alt)" id="87233">
+	<machine name="BeoCenter AV5 (Europe) (Alt)" id="87233" cloneof="BeoCenter AV5 (Europe)">
 		<category>Multimedia</category>
 		<description>BeoCenter AV5 (Europe) (Alt)</description>
-		<disk name="BeoCenter AV5 (Europe) (Alt).chd" sha1="d11728d1f21efbed8d239d82fe126ef1c74c8fd3" />
+		<disk name="BeoCenter AV5 (Europe) (Alt).delta.chd" sha1="d11728d1f21efbed8d239d82fe126ef1c74c8fd3" />
 	</machine>
 	<machine name="Berenstain Bears, The - Bij de Berenstain Beren Thuis - Thuis en bij Jou (Netherlands)" id="60422">
 		<category>Educational</category>
@@ -968,12 +973,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Berenstain Bears, The - Bij de Berenstain Beren Thuis - Thuis en bij Jou (Netherlands).chd" sha1="a66f4eb5d09afc02ac2fe9e963c6f68fdd788f85" />
 	</machine>
-	<machine name="Berenstain Bears, The - On Their Own (Europe)" id="79960">
+	<machine name="Berenstain Bears, The - On Their Own (Europe)" id="79960" cloneof="Berenstain Bears, The - On Their Own (USA)">
 		<category>Games</category>
 		<description>Berenstain Bears, The: On Their Own (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Berenstain Bears, The - On Their Own (Europe).chd" sha1="334c33e571d84077015ef71f1d44d5f24318a916" />
+		<disk name="Berenstain Bears, The - On Their Own (Europe).delta.chd" sha1="334c33e571d84077015ef71f1d44d5f24318a916" />
 	</machine>
 	<machine name="Berenstain Bears, The - On Their Own (USA)" id="56366">
 		<category>Games</category>
@@ -1037,12 +1042,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Best of Baby Songs, The (USA).chd" sha1="8c720c119837db80e9518944cbf2e1d30d85382a" />
 	</machine>
-	<machine name="Best of Draw 50 with Lee Ames, The (Europe)" id="87210">
+	<machine name="Best of Draw 50 with Lee Ames, The (Europe)" id="87210" cloneof="Best of Draw 50 with Lee Ames, The (USA)">
 		<category>Games</category>
 		<description>Best of Draw 50 with Lee Ames, The (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Best of Draw 50 with Lee Ames, The (Europe).chd" sha1="729d9654b6ad82fbd541ef686f28cea0191d75b5" />
+		<disk name="Best of Draw 50 with Lee Ames, The (Europe).delta.chd" sha1="729d9654b6ad82fbd541ef686f28cea0191d75b5" />
 	</machine>
 	<machine name="Best of Draw 50 with Lee Ames, The (USA)" id="95991">
 		<category>Multimedia</category>
@@ -1953,15 +1958,15 @@
 		<description>Bose: Home Cinema Sound System: Demonstration Disc (Europe)</description>
 		<disk name="Bose - Home Cinema Sound System - Demonstration Disc (Europe).chd" sha1="5ef30a3b82c42a70276c5ac1dccf71f444c58b60" />
 	</machine>
-	<machine name="Bose - Home Cinema Sound System - Demonstration Disc (Europe) (Rev 1)" id="82244">
+	<machine name="Bose - Home Cinema Sound System - Demonstration Disc (Europe) (Rev 1)" id="82244" cloneof="Bose - Home Cinema Sound System - Demonstration Disc (Europe)">
 		<category>Multimedia</category>
 		<description>Bose: Home Cinema Sound System: Demonstration Disc (Europe) (Rev 1)</description>
-		<disk name="Bose - Home Cinema Sound System - Demonstration Disc (Europe) (Rev 1).chd" sha1="36e954e4eaabeb891f68e72b7f06e5ee9f1e526c" />
+		<disk name="Bose - Home Cinema Sound System - Demonstration Disc (Europe) (Rev 1).delta.chd" sha1="36e954e4eaabeb891f68e72b7f06e5ee9f1e526c" />
 	</machine>
-	<machine name="Bose Home Cinema Sound System Demonstration Disc (Germany)" id="77613">
+	<machine name="Bose Home Cinema Sound System Demonstration Disc (Germany)" id="77613" cloneof="Bose - Home Cinema Sound System - Demonstration Disc (Europe)">
 		<category>Multimedia</category>
 		<description>Bose Home Cinema Sound System Demonstration Disc (Germany)</description>
-		<disk name="Bose Home Cinema Sound System Demonstration Disc (Germany).chd" sha1="3b848e87e730f193ffbc0f90c2cc8640b10506a5" />
+		<disk name="Bose Home Cinema Sound System Demonstration Disc (Germany).delta.chd" sha1="3b848e87e730f193ffbc0f90c2cc8640b10506a5" />
 	</machine>
 	<machine name="Bose Lifestyle 12 Audio Home Entertainment System Demonstration CD-i, The (Europe)" id="87563">
 		<category>Multimedia</category>
@@ -2091,12 +2096,12 @@
 		<description>C.Hafner: Für Gute Zähne: Galvanoforming Leicht Gemacht: Vol. 2/12.95 (Germany)</description>
 		<disk name="C.Hafner - Fur Gute Zahne - Galvanoforming Leicht Gemacht - Vol. 2-12.95 (Germany).chd" sha1="e8f2d6d3d8a7a7ce811b10c4342195b1d8aa1300" />
 	</machine>
-	<machine name="Caesars World of Boxing (Europe)" id="16839">
+	<machine name="Caesars World of Boxing (Europe)" id="16839" cloneof="Caesars World of Boxing (USA) (Rev 1)">
 		<category>Games</category>
 		<description>Caesars World of Boxing (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Caesars World of Boxing (Europe).chd" sha1="4696713492e3ee2f557c8b764a980a2890c798d6" />
+		<disk name="Caesars World of Boxing (Europe).delta.chd" sha1="4696713492e3ee2f557c8b764a980a2890c798d6" />
 	</machine>
 	<machine name="Caesars World of Boxing (France)" id="77667">
 		<category>Games</category>
@@ -2115,10 +2120,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Caesars World of Boxing (USA) (Rev 1).chd" sha1="c4f6bf539e6ab64e91128e27025abcd4ba78cc0d" />
 	</machine>
-	<machine name="Caesars World of Gambling (USA) (Rev 1)" id="99784">
+	<machine name="Caesars World of Gambling (USA) (Rev 1)" id="99784" cloneof="Caesars World of Gambling (USA, Europe)">
 		<category>Games</category>
 		<description>Caesars World of Gambling (USA) (Rev 1)</description>
-		<disk name="Caesars World of Gambling (USA) (Rev 1).chd" sha1="12129368d235ffe24dd059dca0fe8e7350e7cc2e" />
+		<disk name="Caesars World of Gambling (USA) (Rev 1).delta.chd" sha1="12129368d235ffe24dd059dca0fe8e7350e7cc2e" />
 	</machine>
 	<machine name="Caesars World of Gambling (USA, Europe)" id="16991">
 		<category>Games</category>
@@ -2131,6 +2136,11 @@
 		<category>Multimedia</category>
 		<description>Callas Tosca (Europe)</description>
 		<disk name="Callas Tosca (Europe).chd" sha1="f3ce7b056fb486f67d6fdd4840eabb3702696e8f" />
+	</machine>
+	<machine name="Caltex - An Introduction to Interactive Publishing (USA)" id="138435">
+		<category>Multimedia</category>
+		<description>Caltex: An Introduction to Interactive Publishing (USA)</description>
+		<disk name="Caltex - An Introduction to Interactive Publishing (USA).chd" sha1="5fc4490d103a1d4e78de8444168a0858cca5aa14" />
 	</machine>
 	<machine name="Camino de Santiago, El - La Milenaria Ruta de las Estrellas (Spain)" id="95165">
 		<category>Multimedia</category>
@@ -2166,24 +2176,24 @@
 		<description>Caricature (UK)</description>
 		<disk name="Caricature (UK).chd" sha1="dbd432edad15c975bbd3a4c717753ffe9f237867" />
 	</machine>
-	<machine name="Caricature (UK) (Alt)" id="95797">
+	<machine name="Caricature (UK) (Alt)" id="95797" cloneof="Caricature (Europe)">
 		<category>Multimedia</category>
 		<description>Caricature (UK) (Alt)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Caricature (UK) (Alt).chd" sha1="a37a4aa0da75f8a67bd9c8ba7d7d0856229ee89d" />
+		<disk name="Caricature (UK) (Alt).delta.chd" sha1="a37a4aa0da75f8a67bd9c8ba7d7d0856229ee89d" />
 	</machine>
-	<machine name="Caricature (UK) (Beta) (1992-09-28)" id="129581">
+	<machine name="Caricature (UK) (Beta) (1992-09-28)" id="129581" cloneof="Caricature (Europe)">
 		<category>Preproduction</category>
 		<description>Caricature (UK) (Beta) (1992-09-28)</description>
-		<disk name="Caricature (UK) (Beta) (1992-09-28).chd" sha1="935a9971f5fbf6104f08dd9c8654cf38c05f51b7" />
+		<disk name="Caricature (UK) (Beta) (1992-09-28).delta.chd" sha1="935a9971f5fbf6104f08dd9c8654cf38c05f51b7" />
 	</machine>
-	<machine name="Cartoon Jukebox (Europe) (Alt)" id="79945">
+	<machine name="Cartoon Jukebox (Europe) (Alt)" id="79945" cloneof="Cartoon Jukebox (USA, Europe)">
 		<category>Games</category>
 		<description>Cartoon Jukebox (Europe) (Alt)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Cartoon Jukebox (Europe) (Alt).chd" sha1="cf674d9eab427b59b427ab1034629d5cb5b3188e" />
+		<disk name="Cartoon Jukebox (Europe) (Alt).delta.chd" sha1="cf674d9eab427b59b427ab1034629d5cb5b3188e" />
 	</machine>
 	<machine name="Cartoon Jukebox (France)" id="73616">
 		<category>Games</category>
@@ -2229,12 +2239,12 @@
 		<description>Cathédrales Gothiques d'Europe (France)</description>
 		<disk name="Cathedrales Gothiques d'Europe (France).chd" sha1="f37532b49f11396ab65d4641f7f8c82d73de9328" />
 	</machine>
-	<machine name="CD Shoot (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt)" id="16993">
+	<machine name="CD Shoot (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt)" id="16993" cloneof="CD Shoot (USA) (En,Ja,Fr,De,Es,It,Nl,Pt)">
 		<category>Games</category>
 		<description>CD Shoot (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="CD Shoot (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt).chd" sha1="5cdb62cd737e82ed89b5918fa90632325faa76a1" />
+		<disk name="CD Shoot (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt).delta.chd" sha1="5cdb62cd737e82ed89b5918fa90632325faa76a1" />
 	</machine>
 	<machine name="CD Shoot (USA) (En,Ja,Fr,De,Es,It,Nl,Pt)" id="74164">
 		<category>Games</category>
@@ -3292,10 +3302,10 @@
 		<description>CD-i Music Book: Classical Guitar Volume 1 (USA)</description>
 		<disk name="CD-i Music Book - Classical Guitar Volume 1 (USA).chd" sha1="733875e559a4637fa321a1f7f77f2bdf0802a503" />
 	</machine>
-	<machine name="CD-i Music Book - Classical Guitar Volume 1 (USA) (Beta) (1993-04-29)" id="129582">
+	<machine name="CD-i Music Book - Classical Guitar Volume 1 (USA) (Beta) (1993-04-29)" id="129582" cloneof="CD-i Music Book - Classical Guitar Volume 1 (USA)">
 		<category>Preproduction</category>
 		<description>CD-i Music Book: Classical Guitar Volume 1 (USA) (Beta) (1993-04-29)</description>
-		<disk name="CD-i Music Book - Classical Guitar Volume 1 (USA) (Beta) (1993-04-29).chd" sha1="1a409b516b2fdc78c2cd319d81d119530cdf5f01" />
+		<disk name="CD-i Music Book - Classical Guitar Volume 1 (USA) (Beta) (1993-04-29).delta.chd" sha1="1a409b516b2fdc78c2cd319d81d119530cdf5f01" />
 	</machine>
 	<machine name="CD-I Osteoporose Theramex - Les Magiciens d'Os (France)" id="89189">
 		<category>Multimedia</category>
@@ -3377,15 +3387,15 @@
 		<description>CDI Production Test Disc 1.0 (Belgium)</description>
 		<disk name="CDI Production Test Disc 1.0 (Belgium).chd" sha1="95218100d54d9ae8b514b281a4880d47974c7a9f" />
 	</machine>
-	<machine name="CD-I Prototype Disc (Europe) (Green &amp; Black)" id="88158">
+	<machine name="CD-I Prototype Disc (Europe) (Green &amp; Black)" id="88158" cloneof="CD-I Prototype Disc (Europe) (Green &amp; Black)">
 		<category>Applications</category>
 		<description>CD-I Prototype Disc (Europe) (Green &amp; Black)</description>
-		<disk name="CD-I Prototype Disc (Europe) (Green &amp; Black).chd" sha1="664bb3ec5e49a1e1f6fb99abebf07e399cdf83ed" />
+		<disk name="CD-I Prototype Disc (Europe) (Green &amp; Black).delta.chd" sha1="664bb3ec5e49a1e1f6fb99abebf07e399cdf83ed" />
 	</machine>
-	<machine name="CD-I Prototype Disc (Europe) (Green &amp; Black) (Alt 2)" id="81843">
+	<machine name="CD-I Prototype Disc (Europe) (Green &amp; Black) (Alt 2)" id="81843" cloneof="CD-I Prototype Disc (Europe) (Green &amp; Black)">
 		<category>Applications</category>
 		<description>CD-I Prototype Disc (Europe) (Green &amp; Black) (Alt 2)</description>
-		<disk name="CD-I Prototype Disc (Europe) (Green &amp; Black) (Alt 2).chd" sha1="ea66e2a09bc090d0c48337ef0e1df92b10b9fcc7" />
+		<disk name="CD-I Prototype Disc (Europe) (Green &amp; Black) (Alt 2).delta.chd" sha1="ea66e2a09bc090d0c48337ef0e1df92b10b9fcc7" />
 	</machine>
 	<machine name="CD-I Prototype Disc (Europe) (Green &amp; Black) (Alt)" id="88159">
 		<category>Applications</category>
@@ -3520,10 +3530,10 @@
 		<description>C-ditabac: Faits et Méfaits du Tabac (France)</description>
 		<disk name="C-ditabac - Faits et Mefaits du Tabac (France).chd" sha1="ffff606d22f6cd7238366a0585bf6b643c2b5eca" />
 	</machine>
-	<machine name="C-ditabac - Faits et Mefaits du Tabac (France) (Rev 1)" id="79158">
+	<machine name="C-ditabac - Faits et Mefaits du Tabac (France) (Rev 1)" id="79158" cloneof="C-ditabac - Faits et Mefaits du Tabac (France)">
 		<category>Multimedia</category>
 		<description>C-ditabac: Faits et Méfaits du Tabac (France) (Rev 1)</description>
-		<disk name="C-ditabac - Faits et Mefaits du Tabac (France) (Rev 1).chd" sha1="154ccf93144909fbe19dcc4fa7c5c3b0089248f6" />
+		<disk name="C-ditabac - Faits et Mefaits du Tabac (France) (Rev 1).delta.chd" sha1="154ccf93144909fbe19dcc4fa7c5c3b0089248f6" />
 	</machine>
 	<machine name="CDITest 01 (France)" id="87261">
 		<category>Educational</category>
@@ -3651,27 +3661,27 @@
 		<description>Charting a New World (Canada) (En,Fr)</description>
 		<disk name="Charting a New World (Canada) (En,Fr).chd" sha1="0ff870c987c774d1fa8764df266238cdee8c064e" />
 	</machine>
-	<machine name="Charting a New World (Europe) (Beta)" id="87199">
+	<machine name="Charting a New World (Europe) (Beta)" id="87199" cloneof="Charting a New World (Canada) (En,Fr)">
 		<category>Multimedia</category>
 		<description>Charting a New World (Europe) (Beta)</description>
-		<disk name="Charting a New World (Europe) (Beta).chd" sha1="28d392d677b422d9850171c9dd2ef3ca8ef883d0" />
+		<disk name="Charting a New World (Europe) (Beta).delta.chd" sha1="28d392d677b422d9850171c9dd2ef3ca8ef883d0" />
 	</machine>
 	<machine name="Chew the Right Thing (USA)" id="121016">
 		<category>Multimedia</category>
 		<description>Chew the Right Thing (USA)</description>
 		<disk name="Chew the Right Thing (USA).chd" sha1="73290da05a11d6ef6a06b2d2d9e576b0a6ff8799" />
 	</machine>
-	<machine name="Child is Born, A (Europe)" id="95795">
+	<machine name="Child is Born, A (Europe)" id="95795" cloneof="Child is Born, A (USA)">
 		<category>Multimedia</category>
 		<description>Child is Born, A (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Child is Born, A (Europe).chd" sha1="5a08be44857ab8c02003693ed2f4b6264c561a86" />
+		<disk name="Child is Born, A (Europe).delta.chd" sha1="5a08be44857ab8c02003693ed2f4b6264c561a86" />
 	</machine>
-	<machine name="Child is Born, A (Europe) (Rev 1)" id="79422">
+	<machine name="Child is Born, A (Europe) (Rev 1)" id="79422" cloneof="Child is Born, A (USA)">
 		<category>Multimedia</category>
 		<description>Child is Born, A (Europe) (Rev 1)</description>
-		<disk name="Child is Born, A (Europe) (Rev 1).chd" sha1="4c73769bc4b8e91d0cc1dffba5d8eef372ac9bb4" />
+		<disk name="Child is Born, A (Europe) (Rev 1).delta.chd" sha1="4c73769bc4b8e91d0cc1dffba5d8eef372ac9bb4" />
 	</machine>
 	<machine name="Child is Born, A (USA)" id="74163">
 		<category>Multimedia</category>
@@ -3754,10 +3764,10 @@
 		<manufacturer>AIMS Multimedia</manufacturer>
 		<disk name="Civil War, The - The South Secedes and War Begins (USA).chd" sha1="921f1629c3218cfa901d0902b5bac64184e8395b" />
 	</machine>
-	<machine name="Classical Jukebox (USA) (Beta) (1991-08-28)" id="92817">
+	<machine name="Classical Jukebox (USA) (Beta) (1991-08-28)" id="92817" cloneof="Classical Jukebox (USA, Europe)">
 		<category>Preproduction</category>
 		<description>Classical Jukebox (USA) (Beta) (1991-08-28)</description>
-		<disk name="Classical Jukebox (USA) (Beta) (1991-08-28).chd" sha1="dbf06760c8eff62058285351a387971f07a37f40" />
+		<disk name="Classical Jukebox (USA) (Beta) (1991-08-28).delta.chd" sha1="dbf06760c8eff62058285351a387971f07a37f40" />
 	</machine>
 	<machine name="Classical Jukebox (USA, Europe)" id="72891">
 		<category>Multimedia</category>
@@ -3766,48 +3776,48 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Classical Jukebox (USA, Europe).chd" sha1="b43ac106ad3a23d829937e215ebe4a32621c99c9" />
 	</machine>
-	<machine name="Clue - The Mysteries Continue (USA)" id="81375">
+	<machine name="Clue - The Mysteries Continue (USA)" id="81375" cloneof="Clue - The Mysteries Continue (USA)">
 		<category>Games</category>
 		<description>Clue: The Mysteries Continue (USA)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Clue - The Mysteries Continue (USA).chd" sha1="033ba320dbcda5c9d14e4f6461172a14c9382995" />
+		<disk name="Clue - The Mysteries Continue (USA).delta.chd" sha1="033ba320dbcda5c9d14e4f6461172a14c9382995" />
 	</machine>
-	<machine name="Clue (USA)" id="81853">
+	<machine name="Clue (USA)" id="81853" cloneof="Clue (USA)">
 		<category>Games</category>
 		<description>Clue (USA)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Clue (USA).chd" sha1="32efc76259ba41781d715fdeb686e2a67170f092" />
+		<disk name="Clue (USA).delta.chd" sha1="32efc76259ba41781d715fdeb686e2a67170f092" />
 	</machine>
-	<machine name="Clue (USA) (Beta) (1994-09-06)" id="120962">
+	<machine name="Clue (USA) (Beta) (1994-09-06)" id="120962" cloneof="Clue (USA)">
 		<category>Preproduction</category>
 		<description>Clue (USA) (Beta) (1994-09-06)</description>
-		<disk name="Clue (USA) (Beta) (1994-09-06).chd" sha1="2c7b09bbae3f24fc98830d897123f259e0086571" />
+		<disk name="Clue (USA) (Beta) (1994-09-06).delta.chd" sha1="2c7b09bbae3f24fc98830d897123f259e0086571" />
 	</machine>
-	<machine name="Cluedo - The Mystery Continues (Europe)" id="35808">
+	<machine name="Cluedo - The Mystery Continues (Europe)" id="35808" cloneof="Clue - The Mysteries Continue (USA)">
 		<category>Games</category>
 		<description>Cluedo: The Mystery Continues (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Cluedo - The Mystery Continues (Europe).chd" sha1="ac4946a1f01c01b50ef5b4af6489f6df2fae1fea" />
+		<disk name="Cluedo - The Mystery Continues (Europe).delta.chd" sha1="ac4946a1f01c01b50ef5b4af6489f6df2fae1fea" />
 	</machine>
 	<machine name="Cluedo - The Mystery Continues (Europe) (Beta) (1995-06-12)" id="83113">
 		<category>Preproduction</category>
 		<description>Cluedo: The Mystery Continues (Europe) (Beta) (1995-06-12)</description>
 		<disk name="Cluedo - The Mystery Continues (Europe) (Beta) (1995-06-12).chd" sha1="5e479adc3f637692f8d2b5e8345017454175b6b1" />
 	</machine>
-	<machine name="Cluedo (Europe)" id="35807">
+	<machine name="Cluedo (Europe)" id="35807" cloneof="Clue (USA)">
 		<category>Games</category>
 		<description>Cluedo (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Cluedo (Europe).chd" sha1="c32bb7df75e6091a0a9f59553ac295b93f625007" />
+		<disk name="Cluedo (Europe).delta.chd" sha1="c32bb7df75e6091a0a9f59553ac295b93f625007" />
 	</machine>
-	<machine name="Cluedo (Europe) (Beta) (1994-09-05)" id="129583">
+	<machine name="Cluedo (Europe) (Beta) (1994-09-05)" id="129583" cloneof="Clue (USA)">
 		<category>Preproduction</category>
 		<description>Cluedo (Europe) (Beta) (1994-09-05)</description>
-		<disk name="Cluedo (Europe) (Beta) (1994-09-05).chd" sha1="35d7b839d4304cab4dc748722efb995e18095023" />
+		<disk name="Cluedo (Europe) (Beta) (1994-09-05).delta.chd" sha1="35d7b839d4304cab4dc748722efb995e18095023" />
 	</machine>
 	<machine name="Coach, The (UK)" id="95208">
 		<category>Multimedia</category>
@@ -3829,6 +3839,11 @@
 		<description>Comfortabel Wonen met Minder Energie (Netherlands)</description>
 		<disk name="Comfortabel Wonen met Minder Energie (Netherlands).chd" sha1="45bf8dc6c12b273bbe195141cd0a84ba7082809c" />
 	</machine>
+	<machine name="Comic Pinball (Europe) (Proto) (1994-05-26)" id="138330">
+		<category>Preproduction</category>
+		<description>Comic Pinball (Europe) (Proto) (1994-05-26)</description>
+		<disk name="Comic Pinball (Europe) (Proto) (1994-05-26).chd" sha1="a970c2d080a13f2d268e445adfcb8a94275ab4aa" />
+	</machine>
 	<machine name="Como Consiguio el Rinoceronte su Piel (Spain)" id="122665">
 		<category>Educational</category>
 		<description>Como Consiguió el Rinoceronte su Piel (Spain)</description>
@@ -3846,17 +3861,17 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Comprendre le CD-i (Europe).chd" sha1="125641d7ad38f1b29f5c6e38f387f60e2a537b81" />
 	</machine>
-	<machine name="Compton's Interactive Encyclopedia (Europe)" id="19649">
+	<machine name="Compton's Interactive Encyclopedia (Europe)" id="19649" cloneof="Compton's Interactive Encyclopedia (USA)">
 		<category>Multimedia</category>
 		<description>Compton's Interactive Encyclopedia (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Compton's NewMedia</manufacturer>
-		<disk name="Compton's Interactive Encyclopedia (Europe).chd" sha1="211dcac2f4be25321f33dc9405de97b0375ef494" />
+		<disk name="Compton's Interactive Encyclopedia (Europe).delta.chd" sha1="211dcac2f4be25321f33dc9405de97b0375ef494" />
 	</machine>
-	<machine name="Compton's Interactive Encyclopedia (Europe) (1995)" id="79164">
+	<machine name="Compton's Interactive Encyclopedia (Europe) (1995)" id="79164" cloneof="Compton's Interactive Encyclopedia (USA) (1995) (Digital Video)">
 		<category>Multimedia</category>
 		<description>Compton's Interactive Encyclopedia (Europe) (1995)</description>
-		<disk name="Compton's Interactive Encyclopedia (Europe) (1995).chd" sha1="245485bc75457431c4ffe3de46acdf254b5eee65" />
+		<disk name="Compton's Interactive Encyclopedia (Europe) (1995).delta.chd" sha1="245485bc75457431c4ffe3de46acdf254b5eee65" />
 	</machine>
 	<machine name="Compton's Interactive Encyclopedia (USA)" id="52709">
 		<category>Multimedia</category>
@@ -3958,10 +3973,10 @@
 		<description>Cover Girl: 'Play Area' Programme I (UK)</description>
 		<disk name="Cover Girl - 'Play Area' Programme I (UK).chd" sha1="461d2b2d21122937852265fc00638af0d27b7deb" />
 	</machine>
-	<machine name="Cranberries, The - Doors and Windows (Europe)" id="73430">
+	<machine name="Cranberries, The - Doors and Windows (Europe)" id="73430" cloneof="Cranberries, The - Doors and Windows (USA)">
 		<category>Multimedia</category>
 		<description>Cranberries, The: Doors and Windows (Europe)</description>
-		<disk name="Cranberries, The - Doors and Windows (Europe).chd" sha1="b0bc9954d455d1ddc0d1b05e7ffbfade03d6e5bd" />
+		<disk name="Cranberries, The - Doors and Windows (Europe).delta.chd" sha1="b0bc9954d455d1ddc0d1b05e7ffbfade03d6e5bd" />
 	</machine>
 	<machine name="Cranberries, The - Doors and Windows (Europe) (Beta) (1995-06-07)" id="129584">
 		<category>Preproduction</category>
@@ -4116,32 +4131,32 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Dark Castle (USA, Europe).chd" sha1="7022fcba78020fa3e6f07c64e6042e635ff3f292" />
 	</machine>
-	<machine name="Dark Fables of Aesop, The (Europe)" id="82918">
+	<machine name="Dark Fables of Aesop, The (Europe)" id="82918" cloneof="Dark Fables of Aesop, The (USA)">
 		<category>Multimedia</category>
 		<description>Dark Fables of Aesop, The (Europe)</description>
-		<disk name="Dark Fables of Aesop, The (Europe).chd" sha1="3bdefccc26b753ee9942ce95e68a9b7febbda7dc" />
+		<disk name="Dark Fables of Aesop, The (Europe).delta.chd" sha1="3bdefccc26b753ee9942ce95e68a9b7febbda7dc" />
 	</machine>
 	<machine name="Dark Fables of Aesop, The (USA)" id="52442">
 		<category>Multimedia</category>
 		<description>Dark Fables of Aesop, The (USA)</description>
 		<disk name="Dark Fables of Aesop, The (USA).chd" sha1="c44a87c1805ca980338c26f6d828ef34ba85410d" />
 	</machine>
-	<machine name="Dark Fables of Aesop, The (USA) (Beta) (1992-06-02)" id="126398">
+	<machine name="Dark Fables of Aesop, The (USA) (Beta) (1992-06-02)" id="126398" cloneof="Dark Fables of Aesop, The (USA)">
 		<category>Preproduction</category>
 		<description>Dark Fables of Aesop, The (USA) (Beta) (1992-06-02)</description>
-		<disk name="Dark Fables of Aesop, The (USA) (Beta) (1992-06-02).chd" sha1="5b8a9a570e48c7f0e576cbdda51fe4cd2fbf32bc" />
+		<disk name="Dark Fables of Aesop, The (USA) (Beta) (1992-06-02).delta.chd" sha1="5b8a9a570e48c7f0e576cbdda51fe4cd2fbf32bc" />
 	</machine>
 	<machine name="Dat Lucht Op! (Netherlands)" id="94005">
 		<category>Multimedia</category>
 		<description>Dat Lucht Op! (Netherlands)</description>
 		<disk name="Dat Lucht Op! (Netherlands).chd" sha1="ad89cff5a2e28f47044b7d03bec84445336f3c71" />
 	</machine>
-	<machine name="Dave Grusin - The Gershwin Connection (Europe)" id="60360">
+	<machine name="Dave Grusin - The Gershwin Connection (Europe)" id="60360" cloneof="Dave Grusin - The Gershwin Connection (USA)">
 		<category>Multimedia</category>
 		<description>Dave Grusin: The Gershwin Connection (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Dave Grusin - The Gershwin Connection (Europe).chd" sha1="92855808ffe9b556154743baa55c055ceeec5607" />
+		<disk name="Dave Grusin - The Gershwin Connection (Europe).delta.chd" sha1="92855808ffe9b556154743baa55c055ceeec5607" />
 	</machine>
 	<machine name="Dave Grusin - The Gershwin Connection (USA)" id="64235">
 		<category>Multimedia</category>
@@ -4289,12 +4304,12 @@
 		<description>Digital Video Demonstration Disc (USA)</description>
 		<disk name="Digital Video Demonstration Disc (USA).chd" sha1="3b728e34be584a5c0f48891c8818c213099a7e24" />
 	</machine>
-	<machine name="Dimo's Quest (Europe)" id="35804">
+	<machine name="Dimo's Quest (Europe)" id="35804" cloneof="Dimo's Quest (USA)">
 		<category>Games</category>
 		<description>Dimo's Quest (Europe)</description>
 		<year>????</year>
 		<manufacturer>The Vision Factory</manufacturer>
-		<disk name="Dimo's Quest (Europe).chd" sha1="4264e939dc76c3f8386390c597be4dde765207d1" />
+		<disk name="Dimo's Quest (Europe).delta.chd" sha1="4264e939dc76c3f8386390c597be4dde765207d1" />
 	</machine>
 	<machine name="Dimo's Quest (USA)" id="74944">
 		<category>Games</category>
@@ -4395,12 +4410,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Downhome Blues, The (USA).chd" sha1="120b4ffb5037f5c911f937cf17a4924d3076ae2f" />
 	</machine>
-	<machine name="Dragon's Lair (Europe)" id="16118">
+	<machine name="Dragon's Lair (Europe)" id="16118" cloneof="Dragon's Lair (USA)">
 		<category>Games</category>
 		<description>Dragon's Lair (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Dragon's Lair (Europe).chd" sha1="cd09b56677c65b30d96a69d2fde333a4a8a32f91" />
+		<disk name="Dragon's Lair (Europe).delta.chd" sha1="cd09b56677c65b30d96a69d2fde333a4a8a32f91" />
 	</machine>
 	<machine name="Dragon's Lair (USA)" id="73816">
 		<category>Games</category>
@@ -4409,12 +4424,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Dragon's Lair (USA).chd" sha1="8ba6707ee5df7229e77b3089c6ac29f2da511252" />
 	</machine>
-	<machine name="Dragon's Lair II - Time Warp (Europe)" id="16116">
+	<machine name="Dragon's Lair II - Time Warp (Europe)" id="16116" cloneof="Dragon's Lair II - Time Warp (USA) (Alt)">
 		<category>Games</category>
 		<description>Dragon's Lair II: Time Warp (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Dragon's Lair II - Time Warp (Europe).chd" sha1="ba51e22cba51ecce7779eb8173d35bbb770cba5c" />
+		<disk name="Dragon's Lair II - Time Warp (Europe).delta.chd" sha1="ba51e22cba51ecce7779eb8173d35bbb770cba5c" />
 	</machine>
 	<machine name="Dragon's Lair II - Time Warp (USA)" id="75525">
 		<category>Games</category>
@@ -4423,12 +4438,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Dragon's Lair II - Time Warp (USA).chd" sha1="7b7201b6a84b451cc215a809658009f217580020" />
 	</machine>
-	<machine name="Dragon's Lair II - Time Warp (USA) (Alt 2)" id="120965">
+	<machine name="Dragon's Lair II - Time Warp (USA) (Alt 2)" id="120965" cloneof="Dragon's Lair II - Time Warp (USA) (Alt)">
 		<category>Games</category>
 		<description>Dragon's Lair II: Time Warp (USA) (Alt 2)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Dragon's Lair II - Time Warp (USA) (Alt 2).chd" sha1="3714c810520752b53b130db8b9cc0a8262e8ea9a" />
+		<disk name="Dragon's Lair II - Time Warp (USA) (Alt 2).delta.chd" sha1="3714c810520752b53b130db8b9cc0a8262e8ea9a" />
 	</machine>
 	<machine name="Dragon's Lair II - Time Warp (USA) (Alt)" id="92061">
 		<category>Games</category>
@@ -4442,29 +4457,29 @@
 		<description>Dreaded Appraisal, The (UK)</description>
 		<disk name="Dreaded Appraisal, The (UK).chd" sha1="074bf9e40f140402e48ab7b2a60c644d671ea2cc" />
 	</machine>
-	<machine name="Drug Wars (Europe)" id="67967">
+	<machine name="Drug Wars (Europe)" id="67967" cloneof="Drug Wars (Europe)">
 		<category>Games</category>
 		<description>Drug Wars (Europe)</description>
 		<year>1996</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Drug Wars (Europe).chd" sha1="63a6f519f399076be42e93a3b1c1635fbf615054" />
+		<disk name="Drug Wars (Europe).delta.chd" sha1="63a6f519f399076be42e93a3b1c1635fbf615054" />
 	</machine>
-	<machine name="Drug Wars (Europe) (Alt)" id="101926">
+	<machine name="Drug Wars (Europe) (Alt)" id="101926" cloneof="Drug Wars (Europe)">
 		<category>Games</category>
 		<description>Drug Wars (Europe) (Alt)</description>
-		<disk name="Drug Wars (Europe) (Alt).chd" sha1="c669da86c88d65a57dfec8d841da5bb0da969906" />
+		<disk name="Drug Wars (Europe) (Alt).delta.chd" sha1="c669da86c88d65a57dfec8d841da5bb0da969906" />
 	</machine>
 	<machine name="Duistere Fabels van Aesopus, De (Netherlands)" id="82922">
 		<category>Multimedia</category>
 		<description>Duistere Fabels van Aesopus, De (Netherlands)</description>
 		<disk name="Duistere Fabels van Aesopus, De (Netherlands).chd" sha1="cb97733cc05c8502ad8e71173b5b9f2c4b16fb01" />
 	</machine>
-	<machine name="Dutch Masters of the Seventeenth Century (UK)" id="77903">
+	<machine name="Dutch Masters of the Seventeenth Century (UK)" id="77903" cloneof="Dutch Masters of the Seventeenth Century (USA)">
 		<category>Multimedia</category>
 		<description>Dutch Masters of the Seventeenth Century (UK)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Dutch Masters of the Seventeenth Century (UK).chd" sha1="d2cc64450bc236fa66ffc997b840d0f1cbf31ba2" />
+		<disk name="Dutch Masters of the Seventeenth Century (UK).delta.chd" sha1="d2cc64450bc236fa66ffc997b840d0f1cbf31ba2" />
 	</machine>
 	<machine name="Dutch Masters of the Seventeenth Century (USA)" id="80540">
 		<category>Multimedia</category>
@@ -4480,12 +4495,12 @@
 		<manufacturer>World of Wonders</manufacturer>
 		<disk name="Earth - A Multimedia Guide to Changing Environment (Canada).chd" sha1="a915d9b21221c62a85b0a0bb9f661639a69c4e97" />
 	</machine>
-	<machine name="Earth Command (Europe)" id="82925">
+	<machine name="Earth Command (Europe)" id="82925" cloneof="Earth Command (USA)">
 		<category>Games</category>
 		<description>Earth Command (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Earth Command (Europe).chd" sha1="f3b54e47edd13bbe776ad211afd3e1cafbacba6d" />
+		<disk name="Earth Command (Europe).delta.chd" sha1="f3b54e47edd13bbe776ad211afd3e1cafbacba6d" />
 	</machine>
 	<machine name="Earth Command (Europe) (Beta) (1993-06-08)" id="129585">
 		<category>Preproduction</category>
@@ -4520,10 +4535,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Earth Command (USA).chd" sha1="acd585143029b7659c7e63621a2aa23808a68680" />
 	</machine>
-	<machine name="Earth Rhythms - Daichi no Hibiki (Japan)" id="78827">
+	<machine name="Earth Rhythms - Daichi no Hibiki (Japan)" id="78827" cloneof="Earth Rhythms (USA)">
 		<category>Multimedia</category>
 		<description>Earth Rhythms: Daichi no Hibiki (Japan)</description>
-		<disk name="Earth Rhythms - Daichi no Hibiki (Japan).chd" sha1="09f6e3acaa1d58dd69d566b64e1b2541726a82a4" />
+		<disk name="Earth Rhythms - Daichi no Hibiki (Japan).delta.chd" sha1="09f6e3acaa1d58dd69d566b64e1b2541726a82a4" />
 	</machine>
 	<machine name="Earth Rhythms (USA)" id="92821">
 		<category>Multimedia</category>
@@ -4595,10 +4610,10 @@
 		<description>Ecolauto: DV No 4: Cours de Formation B (France)</description>
 		<disk name="Ecolauto - DV No 4 - Cours de Formation B (France).chd" sha1="a26568a9f2a68862d523f28af600818a057c381a" />
 	</machine>
-	<machine name="Ecolauto - DV No 4 - Cours de Formation B (France) (Rev 1)" id="95164">
+	<machine name="Ecolauto - DV No 4 - Cours de Formation B (France) (Rev 1)" id="95164" cloneof="Ecolauto - DV No 4 - Cours de Formation B (France)">
 		<category>Multimedia</category>
 		<description>Ecolauto: DV No 4: Cours de Formation B (France) (Rev 1)</description>
-		<disk name="Ecolauto - DV No 4 - Cours de Formation B (France) (Rev 1).chd" sha1="8e5fc070d25d4be2c08fad2c4a4f0d6a032a5d98" />
+		<disk name="Ecolauto - DV No 4 - Cours de Formation B (France) (Rev 1).delta.chd" sha1="8e5fc070d25d4be2c08fad2c4a4f0d6a032a5d98" />
 	</machine>
 	<machine name="Ecolauto - Groupe Lourd No 1 - Epreuve Orale (France)" id="89173">
 		<category>Multimedia</category>
@@ -4681,12 +4696,12 @@
 		<description>Elsevier's Interactive Anatomy: Volume 2-III (Europe) (Elbow Joint &amp; Cubital Fossa)</description>
 		<disk name="Elsevier's Interactive Anatomy - Volume 2-III (Europe) (Elbow Joint &amp; Cubital Fossa).chd" sha1="7bb6fdc6ba008b9ff340eb9d16dba60ca773bf8a" />
 	</machine>
-	<machine name="Emperor's New Clothes, The (Europe)" id="75823">
+	<machine name="Emperor's New Clothes, The (Europe)" id="75823" cloneof="Emperor's New Clothes, The (USA)">
 		<category>Educational</category>
 		<description>Emperor's New Clothes, The (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Emperor's New Clothes, The (Europe).chd" sha1="73c0ee7bfa91dc4accb6c4d5675afeeb9501f1bc" />
+		<disk name="Emperor's New Clothes, The (Europe).delta.chd" sha1="73c0ee7bfa91dc4accb6c4d5675afeeb9501f1bc" />
 	</machine>
 	<machine name="Emperor's New Clothes, The (USA)" id="91523">
 		<category>Educational</category>
@@ -4922,12 +4937,22 @@
 		<description>Escape from CyberCity (Europe) (Beta) (1992-04-03)</description>
 		<disk name="Escape from CyberCity (Europe) (Beta) (1992-04-03).chd" sha1="daef51f0f51a159f453609a69dfb5984d9979cf1" />
 	</machine>
+	<machine name="Escape from CyberCity (USA) (Rerelease)" id="138594">
+		<category>Games</category>
+		<description>Escape from CyberCity (USA) (Rerelease)</description>
+		<disk name="Escape from CyberCity (USA) (Rerelease).chd" sha1="7eb25daa26c32df2f1829dc1d111db92ce77bd96" />
+	</machine>
 	<machine name="Escape from CyberCity (USA, Europe)" id="16990">
 		<category>Games</category>
 		<description>Escape from CyberCity (USA, Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
 		<disk name="Escape from CyberCity (USA, Europe).chd" sha1="8f579d288ce1155a03ff7291b3fe5476ff2ffcc1" />
+	</machine>
+	<machine name="ESP Electronic Sound &amp; Pictures - 1992 ShowReel (Europe)" id="138437">
+		<category>Multimedia</category>
+		<description>ESP Electronic Sound &amp; Pictures: 1992 ShowReel (Europe)</description>
+		<disk name="ESP Electronic Sound &amp; Pictures - 1992 ShowReel (Europe).chd" sha1="405e70da29ecd6d943e2abb7715d66dacca44b24" />
 	</machine>
 	<machine name="Essentials - The New Shape of Home Shopping (UK)" id="95167">
 		<category>Multimedia</category>
@@ -5272,12 +5297,12 @@
 		<description>Fischer Tennis: Collection 94/95 (Austria)</description>
 		<disk name="Fischer Tennis - Collection 94-95 (Austria).chd" sha1="88ee57b8c5d8ad6c63b0b9d7c090de46e0f7b755" />
 	</machine>
-	<machine name="Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl)" id="16179">
+	<machine name="Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl)" id="16179" cloneof="Flashback (USA) (En,Ja,Fr,De,Es,It,Nl)">
 		<category>Games</category>
 		<description>Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl).chd" sha1="dd236aca6f78081a8b8d8d577e0dae770ea67f36" />
+		<disk name="Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl).delta.chd" sha1="dd236aca6f78081a8b8d8d577e0dae770ea67f36" />
 	</machine>
 	<machine name="Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl) (Beta) (1994-12-21)" id="72782">
 		<category>Preproduction</category>
@@ -5294,12 +5319,12 @@
 		<description>Flight: The Universal Dream (USA) (Proto) (1993-08-12)</description>
 		<disk name="Flight - The Universal Dream (USA) (Proto) (1993-08-12).chd" sha1="c9cef32a3c979a008c17dd4f2a9238d1a5a1c70b" />
 	</machine>
-	<machine name="Flintstones-Jetsons Timewarp (Europe)" id="60354">
+	<machine name="Flintstones-Jetsons Timewarp (Europe)" id="60354" cloneof="Flintstones-Jetsons Timewarp (USA)">
 		<category>Games</category>
 		<description>Flintstones/Jetsons Timewarp (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Flintstones-Jetsons Timewarp (Europe).chd" sha1="06fbc2398b8a8edacfca66be12835cd0320138cf" />
+		<disk name="Flintstones-Jetsons Timewarp (Europe).delta.chd" sha1="06fbc2398b8a8edacfca66be12835cd0320138cf" />
 	</machine>
 	<machine name="Flintstones-Jetsons Timewarp (USA)" id="79816">
 		<category>Games</category>
@@ -5464,12 +5489,12 @@
 		<description>Getting Ahead: Making Time (Europe)</description>
 		<disk name="Getting Ahead - Making Time (Europe).chd" sha1="d23a7b4b82cf58476b3d476fb48245105cd3d925" />
 	</machine>
-	<machine name="Getting Ahead - Making Time (Europe) (Rev 1)" id="84848">
+	<machine name="Getting Ahead - Making Time (Europe) (Rev 1)" id="84848" cloneof="Getting Ahead - Making Time (Europe)">
 		<category>Educational</category>
 		<description>Getting Ahead: Making Time (Europe) (Rev 1)</description>
 		<year>1995</year>
 		<manufacturer>XDRA Ltd. ~ Temple Millar Multimedia</manufacturer>
-		<disk name="Getting Ahead - Making Time (Europe) (Rev 1).chd" sha1="fcf77ca56c8b33a2032c7c3108eb542e586b3c78" />
+		<disk name="Getting Ahead - Making Time (Europe) (Rev 1).delta.chd" sha1="fcf77ca56c8b33a2032c7c3108eb542e586b3c78" />
 	</machine>
 	<machine name="Getting Ahead - Managing Your Boss (Europe)" id="74604">
 		<category>Educational</category>
@@ -5531,10 +5556,10 @@
 		<description>Ghost (UK) (Disc 2)</description>
 		<disk name="Ghost (UK) (Disc 2).chd" sha1="ad519c96978becd9a09e2b99c034b8a1c2fde1e8" />
 	</machine>
-	<machine name="Gifts to Behold (Europe) (En,Ja,Fr,De,Es,It,Nl)" id="120970">
+	<machine name="Gifts to Behold (Europe) (En,Ja,Fr,De,Es,It,Nl)" id="120970" cloneof="Gifts to Behold (USA, Japan) (En,Ja,Fr,De,Es,It,Nl)">
 		<category>Multimedia</category>
 		<description>Gifts to Behold (Europe) (En,Ja,Fr,De,Es,It,Nl)</description>
-		<disk name="Gifts to Behold (Europe) (En,Ja,Fr,De,Es,It,Nl).chd" sha1="0912b1b971849e4dee2a36b3dd4292a506c50c5d" />
+		<disk name="Gifts to Behold (Europe) (En,Ja,Fr,De,Es,It,Nl).delta.chd" sha1="0912b1b971849e4dee2a36b3dd4292a506c50c5d" />
 	</machine>
 	<machine name="Gifts to Behold (USA, Japan) (En,Ja,Fr,De,Es,It,Nl)" id="74928">
 		<category>Multimedia</category>
@@ -5604,24 +5629,24 @@
 		<manufacturer>SPC Vision</manufacturer>
 		<disk name="Golden Oldies II (Europe).chd" sha1="8f2538e7c1662467c1e27bb60fe3171aea95cc8a" />
 	</machine>
-	<machine name="Golden Oldies Jukebox (Europe)" id="73296">
+	<machine name="Golden Oldies Jukebox (Europe)" id="73296" cloneof="Golden Oldies Jukebox (USA)">
 		<category>Multimedia</category>
 		<description>Golden Oldies Jukebox (Europe)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Golden Oldies Jukebox (Europe).chd" sha1="202473ad9c64ca21522fc925f23a7d2fa8897841" />
+		<disk name="Golden Oldies Jukebox (Europe).delta.chd" sha1="202473ad9c64ca21522fc925f23a7d2fa8897841" />
 	</machine>
 	<machine name="Golden Oldies Jukebox (USA)" id="72899">
 		<category>Multimedia</category>
 		<description>Golden Oldies Jukebox (USA)</description>
 		<disk name="Golden Oldies Jukebox (USA).chd" sha1="717abed62b45952ddd7ed94374d9acf08406ffbb" />
 	</machine>
-	<machine name="Golden Oldies Jukebox (USA) (Rev 1)" id="52710">
+	<machine name="Golden Oldies Jukebox (USA) (Rev 1)" id="52710" cloneof="Golden Oldies Jukebox (USA)">
 		<category>Multimedia</category>
 		<description>Golden Oldies Jukebox (USA) (Rev 1)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Golden Oldies Jukebox (USA) (Rev 1).chd" sha1="2c5d8b6046ba73bcfe3984907d1a361f2103a8db" />
+		<disk name="Golden Oldies Jukebox (USA) (Rev 1).delta.chd" sha1="2c5d8b6046ba73bcfe3984907d1a361f2103a8db" />
 	</machine>
 	<machine name="Golf My Way (USA) (Disc 1)" id="73307">
 		<category>Multimedia</category>
@@ -5707,12 +5732,12 @@
 		<description>Great Art Series, The: Florence Renaissance: Renaissance of Florence, The (Japan)</description>
 		<disk name="Great Art Series, The - Florence Renaissance - Renaissance of Florence, The (Japan).chd" sha1="d47efc2f2104f284cf5e0ac107b75d2c707ac313" />
 	</machine>
-	<machine name="Great British Golf - Middle Ages - 1940 (UK)" id="95798">
+	<machine name="Great British Golf - Middle Ages - 1940 (UK)" id="95798" cloneof="Great British Golf (UK)">
 		<category>Multimedia</category>
 		<description>Great British Golf: Middle Ages: 1940 (UK)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Great British Golf - Middle Ages - 1940 (UK).chd" sha1="e563845be3fe87ca0058874d628356af3d08ec7b" />
+		<disk name="Great British Golf - Middle Ages - 1940 (UK).delta.chd" sha1="e563845be3fe87ca0058874d628356af3d08ec7b" />
 	</machine>
 	<machine name="Great British Golf - Middle Ages - 1940 (UK) (Beta) (1991-09-17)" id="129594">
 		<category>Preproduction</category>
@@ -5724,12 +5749,12 @@
 		<description>Great British Golf (UK)</description>
 		<disk name="Great British Golf (UK).chd" sha1="0a7b626d89ad069823e53cbb1792b2117786e378" />
 	</machine>
-	<machine name="Great Day at the Races, A (Europe)" id="36038">
+	<machine name="Great Day at the Races, A (Europe)" id="36038" cloneof="Great Day at the Races, A (USA)">
 		<category>Games</category>
 		<description>Great Day at the Races, A (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Great Day at the Races, A (Europe).chd" sha1="8d840c884c31a06266d2e64d90b015e025371598" />
+		<disk name="Great Day at the Races, A (Europe).delta.chd" sha1="8d840c884c31a06266d2e64d90b015e025371598" />
 	</machine>
 	<machine name="Great Day at the Races, A (USA)" id="73821">
 		<category>Games</category>
@@ -5788,19 +5813,19 @@
 		<description>Guide to Heavy Duty Pumps in the Construction Market (USA)</description>
 		<disk name="Guide to Heavy Duty Pumps in the Construction Market (USA).chd" sha1="7e03ad6af6a59f27509e6afb889efb6e873a3462" />
 	</machine>
-	<machine name="Guignols de l'Info, Les ...le Jeu ! (France)" id="89355">
+	<machine name="Guignols de l'Info, Les ...le Jeu ! (France)" id="89355" cloneof="Guignols de l'Info, Les ...le Jeu ! (France)">
 		<category>Multimedia</category>
 		<description>Guignols de l'Info, Les ...le Jeu ! (France)</description>
 		<year>1996</year>
 		<manufacturer>CANAL+ ~ Philips</manufacturer>
-		<disk name="Guignols de l'Info, Les ...le Jeu ! (France).chd" sha1="3c4458eeccfc6bbc9a16e4fc133b3fff5edc3631" />
+		<disk name="Guignols de l'Info, Les ...le Jeu ! (France).delta.chd" sha1="3c4458eeccfc6bbc9a16e4fc133b3fff5edc3631" />
 	</machine>
-	<machine name="Guignols de l'Info, Les ...le Jeu ! (France) (Alt)" id="81177">
+	<machine name="Guignols de l'Info, Les ...le Jeu ! (France) (Alt)" id="81177" cloneof="Guignols de l'Info, Les ...le Jeu ! (France)">
 		<category>Games</category>
 		<description>Guignols de l'Info, Les ...le Jeu ! (France) (Alt)</description>
 		<year>1996</year>
 		<manufacturer>CANAL+ ~ Philips</manufacturer>
-		<disk name="Guignols de l'Info, Les ...le Jeu ! (France) (Alt).chd" sha1="d44e4e551d07e81107967378a150bebf025527d9" />
+		<disk name="Guignols de l'Info, Les ...le Jeu ! (France) (Alt).delta.chd" sha1="d44e4e551d07e81107967378a150bebf025527d9" />
 	</machine>
 	<machine name="Guignols de l'Info, Les ...le Jeu ! (France) (Beta) (1996-02-08)" id="127620">
 		<category>Preproduction</category>
@@ -5917,10 +5942,10 @@
 		<description>Head Crash: Cranium Error (Europe)</description>
 		<disk name="Head Crash - Cranium Error (Europe).chd" sha1="96025e1104f82778fe6cf1d006897ea0d4f3ea14" />
 	</machine>
-	<machine name="Head Crash - Cranium Error (Europe) (Beta) (1994-10-14)" id="82995">
+	<machine name="Head Crash - Cranium Error (Europe) (Beta) (1994-10-14)" id="82995" cloneof="Head Crash - Cranium Error (Europe)">
 		<category>Preproduction</category>
 		<description>Head Crash: Cranium Error (Europe) (Beta) (1994-10-14)</description>
-		<disk name="Head Crash - Cranium Error (Europe) (Beta) (1994-10-14).chd" sha1="d45adb280e4836ae67e5d4eddf98988c344c70ff" />
+		<disk name="Head Crash - Cranium Error (Europe) (Beta) (1994-10-14).delta.chd" sha1="d45adb280e4836ae67e5d4eddf98988c344c70ff" />
 	</machine>
 	<machine name="Hello U.S.A. (Europe) (Disc 1) (Hit the Road!) (Proto) (1993-03-12)" id="87304">
 		<category>Preproduction</category>
@@ -6148,12 +6173,12 @@
 		<description>Hot and Cold (Europe) (En,Fr)</description>
 		<disk name="Hot and Cold (Europe) (En,Fr).chd" sha1="8996446879ea460a43ad773167271c58d868fe60" />
 	</machine>
-	<machine name="Hotel Mario (Europe)" id="16180">
+	<machine name="Hotel Mario (Europe)" id="16180" cloneof="Hotel Mario (USA)">
 		<category>Games</category>
 		<description>Hotel Mario (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Hotel Mario (Europe).chd" sha1="b75164b0b9bdb4058a640fbc54e4b44dc4638092" />
+		<disk name="Hotel Mario (Europe).delta.chd" sha1="b75164b0b9bdb4058a640fbc54e4b44dc4638092" />
 	</machine>
 	<machine name="Hotel Mario (France)" id="50686">
 		<category>Games</category>
@@ -6181,12 +6206,12 @@
 		<manufacturer>AIMS Multimedia</manufacturer>
 		<disk name="How Animals Survive (USA).chd" sha1="069043d83665f5b1f4320c5cbcd79fc2291f3e24" />
 	</machine>
-	<machine name="How the Camel Got His Hump (Europe)" id="95799">
+	<machine name="How the Camel Got His Hump (Europe)" id="95799" cloneof="How the Camel Got His Hump (USA)">
 		<category>Educational</category>
 		<description>How the Camel Got His Hump (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="How the Camel Got His Hump (Europe).chd" sha1="c0bd42442002177ada9c8e10fdb37dc1221119ef" />
+		<disk name="How the Camel Got His Hump (Europe).delta.chd" sha1="c0bd42442002177ada9c8e10fdb37dc1221119ef" />
 	</machine>
 	<machine name="How the Camel Got His Hump (USA)" id="83115">
 		<category>Multimedia</category>
@@ -6321,12 +6346,12 @@
 		<description>In the Wake of Captain Cook (Europe)</description>
 		<disk name="In the Wake of Captain Cook (Europe).chd" sha1="61d1bee6e2c58462a20c6195e01f14bf663a06ee" />
 	</machine>
-	<machine name="Inca (Europe) (En,Fr,De,Nl)" id="73194">
+	<machine name="Inca (Europe) (En,Fr,De,Nl)" id="73194" cloneof="Inca (USA)">
 		<category>Games</category>
 		<description>Inca (Europe) (En,Fr,De,Nl)</description>
 		<year>1993</year>
 		<manufacturer>Coktel Vision ~ Philips</manufacturer>
-		<disk name="Inca (Europe) (En,Fr,De,Nl).chd" sha1="01af974debc2d397186213e95a4753fb6c0c4e55" />
+		<disk name="Inca (Europe) (En,Fr,De,Nl).delta.chd" sha1="01af974debc2d397186213e95a4753fb6c0c4e55" />
 	</machine>
 	<machine name="Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-04-21)" id="129595">
 		<category>Preproduction</category>
@@ -6335,10 +6360,10 @@
 		<manufacturer>Coktel Vision ~ Philips</manufacturer>
 		<disk name="Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-04-21).chd" sha1="97d67bf1f0c72ef9664de645ecb8a676d3334740" />
 	</machine>
-	<machine name="Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-05-07)" id="89182">
+	<machine name="Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-05-07)" id="89182" cloneof="Inca (USA)">
 		<category>Preproduction</category>
 		<description>Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-05-07)</description>
-		<disk name="Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-05-07).chd" sha1="6ee72e3fc68d6aa78dd37b667ef8f9a2fe9c1de5" />
+		<disk name="Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-05-07).delta.chd" sha1="6ee72e3fc68d6aa78dd37b667ef8f9a2fe9c1de5" />
 	</machine>
 	<machine name="Inca (Europe) (En,Fr,De,Nl) (Rev 1)" id="47133">
 		<category>Games</category>
@@ -7062,12 +7087,12 @@
 		<manufacturer>Pathe ~ Philips</manufacturer>
 		<disk name="International Tennis Open (Europe) (En,Fr).chd" sha1="fe3636263c9f2afa8d014ae0c9330539d555fc44" />
 	</machine>
-	<machine name="International Tennis Open (Europe) (En,Fr) (Simultaneous 2 Player Game)" id="16112">
+	<machine name="International Tennis Open (Europe) (En,Fr) (Simultaneous 2 Player Game)" id="16112" cloneof="International Tennis Open (USA) (En,Fr) (Simultaneous 2 Player Game)">
 		<category>Games</category>
 		<description>International Tennis Open (Europe) (En,Fr) (Simultaneous 2 Player Game)</description>
 		<year>1994</year>
 		<manufacturer>Pathe ~ Philips</manufacturer>
-		<disk name="International Tennis Open (Europe) (En,Fr) (Simultaneous 2 Player Game).chd" sha1="ce7055658769e7a9913d5cd5d9725b2521d1a9e4" />
+		<disk name="International Tennis Open (Europe) (En,Fr) (Simultaneous 2 Player Game).delta.chd" sha1="ce7055658769e7a9913d5cd5d9725b2521d1a9e4" />
 	</machine>
 	<machine name="International Tennis Open (Germany) (En,De)" id="64162">
 		<category>Games</category>
@@ -7163,10 +7188,10 @@
 		<description>Jack Sprite vs. the Crimson Ghost (USA) (Unl)</description>
 		<disk name="Jack Sprite vs. the Crimson Ghost (USA) (Unl).chd" sha1="b934494d15715f622a3e899ec56ea5b79cc7522d" />
 	</machine>
-	<machine name="James Brown - Non Stop Hit Machine (Europe)" id="83972">
+	<machine name="James Brown - Non Stop Hit Machine (Europe)" id="83972" cloneof="James Brown - Non Stop Hit Machine (USA)">
 		<category>Multimedia</category>
 		<description>James Brown: Non Stop Hit Machine (Europe)</description>
-		<disk name="James Brown - Non Stop Hit Machine (Europe).chd" sha1="427cbef3894bbc4bbbb1b56c77dd0f6658fa8713" />
+		<disk name="James Brown - Non Stop Hit Machine (Europe).delta.chd" sha1="427cbef3894bbc4bbbb1b56c77dd0f6658fa8713" />
 	</machine>
 	<machine name="James Brown - Non Stop Hit Machine (USA)" id="92827">
 		<category>Multimedia</category>
@@ -7224,25 +7249,25 @@
 		<description>Jeux de Guerre (France) (Disc 2)</description>
 		<disk name="Jeux de Guerre (France) (Disc 2).chd" sha1="6c42dc1cf67b240f16fed8aa8385f00fc50dcbd3" />
 	</machine>
-	<machine name="Jigsaw - The Ultimate Electronic Puzzle (Europe)" id="64163">
+	<machine name="Jigsaw - The Ultimate Electronic Puzzle (Europe)" id="64163" cloneof="Jigsaw - The Ultimate Electronic Puzzle (USA)">
 		<category>Games</category>
 		<description>Jigsaw: The Ultimate Electronic Puzzle (Europe)</description>
-		<disk name="Jigsaw - The Ultimate Electronic Puzzle (Europe).chd" sha1="08e414dda25ae51b15f3c77ddbf544586d434c60" />
+		<disk name="Jigsaw - The Ultimate Electronic Puzzle (Europe).delta.chd" sha1="08e414dda25ae51b15f3c77ddbf544586d434c60" />
 	</machine>
-	<machine name="Jigsaw - The Ultimate Electronic Puzzle (Japan, Europe)" id="60406">
+	<machine name="Jigsaw - The Ultimate Electronic Puzzle (Japan, Europe)" id="60406" cloneof="Jigsaw - The Ultimate Electronic Puzzle (USA)">
 		<category>Games</category>
 		<description>Jigsaw: The Ultimate Electronic Puzzle (Japan, Europe)</description>
-		<disk name="Jigsaw - The Ultimate Electronic Puzzle (Japan, Europe).chd" sha1="76e48f5b11a75a6bedef5b5fe385814940f5b595" />
+		<disk name="Jigsaw - The Ultimate Electronic Puzzle (Japan, Europe).delta.chd" sha1="76e48f5b11a75a6bedef5b5fe385814940f5b595" />
 	</machine>
 	<machine name="Jigsaw - The Ultimate Electronic Puzzle (USA)" id="74555">
 		<category>Games</category>
 		<description>Jigsaw: The Ultimate Electronic Puzzle (USA)</description>
 		<disk name="Jigsaw - The Ultimate Electronic Puzzle (USA).chd" sha1="2ea09a664c0a9dde1fa6342beb2cb8c76b12060c" />
 	</machine>
-	<machine name="Jigsaw - The Ultimate Electronic Puzzle (USA) (Rev 1)" id="112765">
+	<machine name="Jigsaw - The Ultimate Electronic Puzzle (USA) (Rev 1)" id="112765" cloneof="Jigsaw - The Ultimate Electronic Puzzle (USA)">
 		<category>Games</category>
 		<description>Jigsaw: The Ultimate Electronic Puzzle (USA) (Rev 1)</description>
-		<disk name="Jigsaw - The Ultimate Electronic Puzzle (USA) (Rev 1).chd" sha1="0af109c6dd09135ecb9303e12d12b442d30cf720" />
+		<disk name="Jigsaw - The Ultimate Electronic Puzzle (USA) (Rev 1).delta.chd" sha1="0af109c6dd09135ecb9303e12d12b442d30cf720" />
 	</machine>
 	<machine name="J'invente mes histoires - Histoires magiques (France)" id="98097">
 		<category>Multimedia</category>
@@ -7424,10 +7449,25 @@
 		<description>Karaoke Klassics 2: Greatest Love Duets: Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)</description>
 		<disk name="Karaoke Klassics 2 - Greatest Love Duets - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94).chd" sha1="c333fc52134f587ee2940aad15b1d541cac836ae" />
 	</machine>
+	<machine name="Karaoke Klassics 2 - Greatest Love Duets - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94)" id="138433">
+		<category>Multimedia</category>
+		<description>Karaoke Klassics 2: Greatest Love Duets: Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94)</description>
+		<disk name="Karaoke Klassics 2 - Greatest Love Duets - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94).chd" sha1="31b12757ad6d527d85c0e1ba55f36e8bff7b3ae8" />
+	</machine>
 	<machine name="Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)" id="77622">
 		<category>Multimedia</category>
 		<description>Karaoke Klassics 3: Male Standards: Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)</description>
 		<disk name="Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94).chd" sha1="1b0854d005c985d9271b525db10916e75b61f781" />
+	</machine>
+	<machine name="Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94)" id="138432">
+		<category>Multimedia</category>
+		<description>Karaoke Klassics 3: Male Standards: Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94)</description>
+		<disk name="Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94).chd" sha1="7038dc1a29c19d0a0c0602bff8096ee6899eb5bf" />
+	</machine>
+	<machine name="Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (June '95)" id="138434">
+		<category>Multimedia</category>
+		<description>Karaoke Klassics 3: Male Standards: Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (June '95)</description>
+		<disk name="Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (June '95).chd" sha1="72a379279336a94374b15cd0dda6a57d4bd2b584" />
 	</machine>
 	<machine name="Karaoke Klassics 4 - Contemporary Pop Female - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)" id="79951">
 		<category>Multimedia</category>
@@ -7471,12 +7511,12 @@
 		<description>Karaoke Vol. 3 (Netherlands)</description>
 		<disk name="Karaoke Vol. 3 (Netherlands).chd" sha1="f9b6e3cefc50e054066a72a0d018e6be30f1c3ca" />
 	</machine>
-	<machine name="Kathy Smith - Personal Trainer (Europe)" id="95203">
+	<machine name="Kathy Smith - Personal Trainer (Europe)" id="95203" cloneof="Kathy Smith - Personal Trainer (USA)">
 		<category>Video</category>
 		<description>Kathy Smith: Personal Trainer (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Kathy Smith - Personal Trainer (Europe).chd" sha1="cb4eff249ff87a38532f69dc1d4702cf347560d0" />
+		<disk name="Kathy Smith - Personal Trainer (Europe).delta.chd" sha1="cb4eff249ff87a38532f69dc1d4702cf347560d0" />
 	</machine>
 	<machine name="Kathy Smith - Personal Trainer (USA)" id="73525">
 		<category>Video</category>
@@ -7591,12 +7631,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Kind Entsteht, Ein - A Child is Born (Germany).chd" sha1="21e8cfddfa3735bdd1575edbe0371f8bf9bfaa30" />
 	</machine>
-	<machine name="Kingdom - The Far Reaches (Europe)" id="73820">
+	<machine name="Kingdom - The Far Reaches (Europe)" id="73820" cloneof="Kingdom - The Far Reaches (USA)">
 		<category>Games</category>
 		<description>Kingdom: The Far Reaches (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Kingdom - The Far Reaches (Europe).chd" sha1="f7a142977f3b58100156c141b73b6aeec39e3212" />
+		<disk name="Kingdom - The Far Reaches (Europe).delta.chd" sha1="f7a142977f3b58100156c141b73b6aeec39e3212" />
 	</machine>
 	<machine name="Kingdom - The Far Reaches (USA)" id="73297">
 		<category>Games</category>
@@ -7976,12 +8016,12 @@
 		<description>Larousse Multimedia: Diccionario Enciclopédico (Spain) (Demo)</description>
 		<disk name="Larousse Multimedia - Diccionario Enciclopedico (Spain) (Demo).chd" sha1="b4db6b9968155c13422b0b11a47eb7b010e2287f" />
 	</machine>
-	<machine name="Laser Lords (Europe)" id="70314">
+	<machine name="Laser Lords (Europe)" id="70314" cloneof="Laser Lords (USA)">
 		<category>Games</category>
 		<description>Laser Lords (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Laser Lords (Europe).chd" sha1="063ea820202c9a14993eea31855812deb36d82a9" />
+		<disk name="Laser Lords (Europe).delta.chd" sha1="063ea820202c9a14993eea31855812deb36d82a9" />
 	</machine>
 	<machine name="Laser Lords (France)" id="89185">
 		<category>Games</category>
@@ -8022,12 +8062,12 @@
 		<description>Lekker Lezen over Huisdieren (Netherlands)</description>
 		<disk name="Lekker Lezen over Huisdieren (Netherlands).chd" sha1="7ce4b6e1e8abf5813762fc3b1f1c50f1e93d5fb7" />
 	</machine>
-	<machine name="Lemmings (Europe)" id="16995">
+	<machine name="Lemmings (Europe)" id="16995" cloneof="Lemmings (USA)">
 		<category>Games</category>
 		<description>Lemmings (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Lemmings (Europe).chd" sha1="fb7db4b51cc65fbb657a7b8f8c834779afd283ee" />
+		<disk name="Lemmings (Europe).delta.chd" sha1="fb7db4b51cc65fbb657a7b8f8c834779afd283ee" />
 	</machine>
 	<machine name="Lemmings (USA)" id="81377">
 		<category>Games</category>
@@ -8129,19 +8169,19 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Link - Die Fratzen des Bosen (Germany).chd" sha1="2d8cce7d5ee2e085a596d3001741f32a28e910ae" />
 	</machine>
-	<machine name="Link - The Faces of Evil (Europe)" id="74933">
+	<machine name="Link - The Faces of Evil (Europe)" id="74933" cloneof="Link - The Faces of Evil (USA)">
 		<category>Games</category>
 		<description>Link: The Faces of Evil (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Link - The Faces of Evil (Europe).chd" sha1="7dc33d2bbc10b41175625bef950104fa46794143" />
+		<disk name="Link - The Faces of Evil (Europe).delta.chd" sha1="7dc33d2bbc10b41175625bef950104fa46794143" />
 	</machine>
-	<machine name="Link - The Faces of Evil (France)" id="67977">
+	<machine name="Link - The Faces of Evil (France)" id="67977" cloneof="Link - The Faces of Evil (USA)">
 		<category>Games</category>
 		<description>Link: The Faces of Evil (France)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Link - The Faces of Evil (France).chd" sha1="376344e087e2e89f57d0b0b5bfa8010b758d672b" />
+		<disk name="Link - The Faces of Evil (France).delta.chd" sha1="376344e087e2e89f57d0b0b5bfa8010b758d672b" />
 	</machine>
 	<machine name="Link - The Faces of Evil (USA)" id="75613">
 		<category>Games</category>
@@ -8167,12 +8207,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Litil Divil (Europe).chd" sha1="082daaf429adcb61940151af0a8bf1a4531c5acc" />
 	</machine>
-	<machine name="Litil Divil (Italy)" id="82923">
+	<machine name="Litil Divil (Italy)" id="82923" cloneof="Litil Divil (USA)">
 		<category>Games</category>
 		<description>Litil Divil (Italy)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Litil Divil (Italy).chd" sha1="e19b8577c6159f49f3909ca18caa46fef8dd83ca" />
+		<disk name="Litil Divil (Italy).delta.chd" sha1="e19b8577c6159f49f3909ca18caa46fef8dd83ca" />
 	</machine>
 	<machine name="Litil Divil (USA)" id="81382">
 		<category>Games</category>
@@ -8200,12 +8240,12 @@
 		<description>Loek Sanders SFH6: Isere: 21 Sept 90 (Netherlands)</description>
 		<disk name="Loek Sanders SFH6 - Isere - 21 Sept 90 (Netherlands).chd" sha1="764f0e3a3869262806b8452fae10985e4f542c2d" />
 	</machine>
-	<machine name="Lords of the Rising Sun (Europe)" id="16998">
+	<machine name="Lords of the Rising Sun (Europe)" id="16998" cloneof="Lords of the Rising Sun (USA)">
 		<category>Games</category>
 		<description>Lords of the Rising Sun (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Lords of the Rising Sun (Europe).chd" sha1="ecd2a1427a80b7efe806b1a673bb1368475c6e2f" />
+		<disk name="Lords of the Rising Sun (Europe).delta.chd" sha1="ecd2a1427a80b7efe806b1a673bb1368475c6e2f" />
 	</machine>
 	<machine name="Lords of the Rising Sun (USA)" id="73824">
 		<category>Games</category>
@@ -8250,25 +8290,25 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Lost Ride, The (Europe).chd" sha1="0166e26a53973b21ec2d8a5e30d03e7b79981f4c" />
 	</machine>
-	<machine name="Louis Armstrong - An American Songbook (Europe)" id="61671">
+	<machine name="Louis Armstrong - An American Songbook (Europe)" id="61671" cloneof="Louis Armstrong - An American Songbook (USA)">
 		<category>Multimedia</category>
 		<description>Louis Armstrong: An American Songbook (Europe)</description>
-		<disk name="Louis Armstrong - An American Songbook (Europe).chd" sha1="fdae3ea9668e0c858aee9c36595299a94aad2711" />
+		<disk name="Louis Armstrong - An American Songbook (Europe).delta.chd" sha1="fdae3ea9668e0c858aee9c36595299a94aad2711" />
 	</machine>
-	<machine name="Louis Armstrong - An American Songbook (Japan)" id="105215">
+	<machine name="Louis Armstrong - An American Songbook (Japan)" id="105215" cloneof="Louis Armstrong - An American Songbook (USA)">
 		<category>Multimedia</category>
 		<description>Louis Armstrong: An American Songbook (Japan)</description>
-		<disk name="Louis Armstrong - An American Songbook (Japan).chd" sha1="9dc487c013c9f48a1e138c2835ad0a51db66e92d" />
+		<disk name="Louis Armstrong - An American Songbook (Japan).delta.chd" sha1="9dc487c013c9f48a1e138c2835ad0a51db66e92d" />
 	</machine>
 	<machine name="Louis Armstrong - An American Songbook (USA)" id="77923">
 		<category>Multimedia</category>
 		<description>Louis Armstrong: An American Songbook (USA)</description>
 		<disk name="Louis Armstrong - An American Songbook (USA).chd" sha1="40e4fdc6606031bfec2709f8daa7543beb08e211" />
 	</machine>
-	<machine name="Louis Armstrong - An American Songbook (USA) (Beta)" id="122097">
+	<machine name="Louis Armstrong - An American Songbook (USA) (Beta)" id="122097" cloneof="Louis Armstrong - An American Songbook (USA)">
 		<category>Preproduction</category>
 		<description>Louis Armstrong: An American Songbook (USA) (Beta)</description>
-		<disk name="Louis Armstrong - An American Songbook (USA) (Beta).chd" sha1="86fd697ef84fe4902cbeea6c87a56493f773a54e" />
+		<disk name="Louis Armstrong - An American Songbook (USA) (Beta).delta.chd" sha1="86fd697ef84fe4902cbeea6c87a56493f773a54e" />
 	</machine>
 	<machine name="Loving for a Lifetime (Europe) (Disc 1)" id="93646">
 		<category>Multimedia</category>
@@ -8362,12 +8402,12 @@
 		<description>Mad Dog II: The Lost Gold (Europe) (Beta) (1995-10-18)</description>
 		<disk name="Mad Dog II - The Lost Gold (Europe) (Beta) (1995-10-18).chd" sha1="12e389939578837f7fb49211892a6ddb5ecbb5e7" />
 	</machine>
-	<machine name="Mad Dog McCree (Europe) (Alt)" id="36120">
+	<machine name="Mad Dog McCree (Europe) (Alt)" id="36120" cloneof="Mad Dog McCree (USA, Europe)">
 		<category>Games</category>
 		<description>Mad Dog McCree (Europe) (Alt)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mad Dog McCree (Europe) (Alt).chd" sha1="f26565e102fe7771a5b049ec94a4010a3ce9f502" />
+		<disk name="Mad Dog McCree (Europe) (Alt).delta.chd" sha1="f26565e102fe7771a5b049ec94a4010a3ce9f502" />
 	</machine>
 	<machine name="Mad Dog McCree (France)" id="87191">
 		<category>Games</category>
@@ -8389,12 +8429,12 @@
 		<description>Mad Dog McCree (Portugal)</description>
 		<disk name="Mad Dog McCree (Portugal).chd" sha1="e1f43d45c9b8c8a9fc9febade648d9fbe9734bfc" />
 	</machine>
-	<machine name="Mad Dog McCree (USA) (Alt)" id="78861">
+	<machine name="Mad Dog McCree (USA) (Alt)" id="78861" cloneof="Mad Dog McCree (USA, Europe)">
 		<category>Games</category>
 		<description>Mad Dog McCree (USA) (Alt)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mad Dog McCree (USA) (Alt).chd" sha1="db80f64fc5942e8eedb4206f7c5e7c3a8fe6878e" />
+		<disk name="Mad Dog McCree (USA) (Alt).delta.chd" sha1="db80f64fc5942e8eedb4206f7c5e7c3a8fe6878e" />
 	</machine>
 	<machine name="Mad Dog McCree (USA) (Beta) (1993-12-09)" id="93575">
 		<category>Preproduction</category>
@@ -8615,12 +8655,12 @@
 		<description>Matrix CR 2030: Interactive Training Disc (Belgium)</description>
 		<disk name="Matrix CR 2030 - Interactive Training Disc (Belgium).chd" sha1="2197abff90289fd356b175046a0df69d17cb6530" />
 	</machine>
-	<machine name="Max Magic (Europe)" id="79955">
+	<machine name="Max Magic (Europe)" id="79955" cloneof="Max Magic (USA)">
 		<category>Games</category>
 		<description>Max Magic (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Max Magic (Europe).chd" sha1="0991363975c47c877fe62ed2a72b8ba28c0894e0" />
+		<disk name="Max Magic (Europe).delta.chd" sha1="0991363975c47c877fe62ed2a72b8ba28c0894e0" />
 	</machine>
 	<machine name="Max Magic (Europe) (Beta) (1994-08-18)" id="77031">
 		<category>Preproduction</category>
@@ -8634,10 +8674,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Max Magic (USA).chd" sha1="4a157ce858796f597267935fdd597e70bcb66741" />
 	</machine>
-	<machine name="Max Magic (USA) (Beta) (1994-08-24)" id="64237">
+	<machine name="Max Magic (USA) (Beta) (1994-08-24)" id="64237" cloneof="Max Magic (USA)">
 		<category>Preproduction</category>
 		<description>Max Magic (USA) (Beta) (1994-08-24)</description>
-		<disk name="Max Magic (USA) (Beta) (1994-08-24).chd" sha1="f79d6ad40acdb0eb2edb39532b6de337dd527f60" />
+		<disk name="Max Magic (USA) (Beta) (1994-08-24).delta.chd" sha1="f79d6ad40acdb0eb2edb39532b6de337dd527f60" />
 	</machine>
 	<machine name="McDonnell Douglas (Europe)" id="81792">
 		<category>Multimedia</category>
@@ -8704,12 +8744,12 @@
 		<description>Meetings, Bloody Meetings (UK)</description>
 		<disk name="Meetings, Bloody Meetings (UK).chd" sha1="adec4e138b00eef56f031393bdb7ce0aa7ace765" />
 	</machine>
-	<machine name="Mega Maze (Europe)" id="16996">
+	<machine name="Mega Maze (Europe)" id="16996" cloneof="Mega Maze (USA)">
 		<category>Games</category>
 		<description>Mega Maze (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mega Maze (Europe).chd" sha1="32fafc06c32de3d07a8498a75543d4ddd76cfe0c" />
+		<disk name="Mega Maze (Europe).delta.chd" sha1="32fafc06c32de3d07a8498a75543d4ddd76cfe0c" />
 	</machine>
 	<machine name="Mega Maze (Europe) (Beta) (1993-10-21)" id="72784">
 		<category>Preproduction</category>
@@ -8740,12 +8780,12 @@
 		<manufacturer>Compact Disc Incorporated</manufacturer>
 		<disk name="Memory Works, The - For Names and Faces (USA).chd" sha1="66413acdf1eea1f8738dbca6812860fca71ea442" />
 	</machine>
-	<machine name="Mercer Mayer's Little Monster at School (Europe)" id="107152">
+	<machine name="Mercer Mayer's Little Monster at School (Europe)" id="107152" cloneof="Mercer Mayer's Little Monster at School (USA) (Rev 1)">
 		<category>Educational</category>
 		<description>Mercer Mayer's Little Monster at School (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mercer Mayer's Little Monster at School (Europe).chd" sha1="8b80bc1220883cd0ecf643aadb4d3265f2783e20" />
+		<disk name="Mercer Mayer's Little Monster at School (Europe).delta.chd" sha1="8b80bc1220883cd0ecf643aadb4d3265f2783e20" />
 	</machine>
 	<machine name="Mercer Mayer's Little Monster at School (USA)" id="52440">
 		<category>Educational</category>
@@ -8759,24 +8799,24 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Mercer Mayer's Little Monster at School (USA) (Rev 1).chd" sha1="539ba0d4e6f5b87a80d0bb6f06022f85d5253365" />
 	</machine>
-	<machine name="Merlin's Apprentice (Europe)" id="54833">
+	<machine name="Merlin's Apprentice (Europe)" id="54833" cloneof="Merlin's Apprentice (USA)">
 		<category>Games</category>
 		<description>Merlin's Apprentice (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Merlin's Apprentice (Europe).chd" sha1="a6c5639efef3779d0c88dbe060e97c70e6620f23" />
+		<disk name="Merlin's Apprentice (Europe).delta.chd" sha1="a6c5639efef3779d0c88dbe060e97c70e6620f23" />
 	</machine>
 	<machine name="Merlin's Apprentice (USA)" id="67973">
 		<category>Games</category>
 		<description>Merlin's Apprentice (USA)</description>
 		<disk name="Merlin's Apprentice (USA).chd" sha1="07205373bec467c88b046a9ceed0b3334815efcf" />
 	</machine>
-	<machine name="Merlin's Apprentice (USA) (Rev 1)" id="75532">
+	<machine name="Merlin's Apprentice (USA) (Rev 1)" id="75532" cloneof="Merlin's Apprentice (USA)">
 		<category>Games</category>
 		<description>Merlin's Apprentice (USA) (Rev 1)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Merlin's Apprentice (USA) (Rev 1).chd" sha1="1cbad0c40dc82925c1d298fddc6e3aa9ff872511" />
+		<disk name="Merlin's Apprentice (USA) (Rev 1).delta.chd" sha1="1cbad0c40dc82925c1d298fddc6e3aa9ff872511" />
 	</machine>
 	<machine name="Merz + Co. GmbH &amp; Co. - Tetesept Erkaltungsmedizin (Germany)" id="96722">
 		<category>Multimedia</category>
@@ -8916,12 +8956,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Moses - The Exodus (USA, Europe).chd" sha1="15b27521d8d904e5f18666d38090aedb5f5b7cd5" />
 	</machine>
-	<machine name="Mother Goose - Hidden Pictures (Europe)" id="75710">
+	<machine name="Mother Goose - Hidden Pictures (Europe)" id="75710" cloneof="Mother Goose - Hidden Pictures (USA)">
 		<category>Educational</category>
 		<description>Mother Goose: Hidden Pictures (Europe)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mother Goose - Hidden Pictures (Europe).chd" sha1="c29fd52bef5cc178e6c0a01950cb252e284d4032" />
+		<disk name="Mother Goose - Hidden Pictures (Europe).delta.chd" sha1="c29fd52bef5cc178e6c0a01950cb252e284d4032" />
 	</machine>
 	<machine name="Mother Goose - Hidden Pictures (USA)" id="74167">
 		<category>Educational</category>
@@ -8930,12 +8970,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Mother Goose - Hidden Pictures (USA).chd" sha1="01324ae0b08c3f6a6a975403f2122cdd2cb348b1" />
 	</machine>
-	<machine name="Mother Goose - Rhymes to Color (Europe)" id="74607">
+	<machine name="Mother Goose - Rhymes to Color (Europe)" id="74607" cloneof="Mother Goose - Rhymes to Color (USA)">
 		<category>Games</category>
 		<description>Mother Goose: Rhymes to Color (Europe)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mother Goose - Rhymes to Color (Europe).chd" sha1="c3b5dffc8cbc1374429f6e46f525553541eb9f38" />
+		<disk name="Mother Goose - Rhymes to Color (Europe).delta.chd" sha1="c3b5dffc8cbc1374429f6e46f525553541eb9f38" />
 	</machine>
 	<machine name="Mother Goose - Rhymes to Color (USA)" id="91519">
 		<category>Educational</category>
@@ -8954,40 +8994,40 @@
 		<description>Moyens d'Aller Plus Loin, Les: Nouvelle Génération d'Imagerie Cardiovasculaire (France)</description>
 		<disk name="Moyens d'Aller Plus Loin, Les - Nouvelle Generation d'Imagerie Cardiovasculaire (France).chd" sha1="713bcd97014ff4301d16c567d64a5ca873dba2a7" />
 	</machine>
-	<machine name="Mozart - A Musical Biography (Europe)" id="82296">
+	<machine name="Mozart - A Musical Biography (Europe)" id="82296" cloneof="Mozart - A Musical Biography (USA)">
 		<category>Multimedia</category>
 		<description>Mozart: A Musical Biography (Europe)</description>
-		<disk name="Mozart - A Musical Biography (Europe).chd" sha1="37991feaa71904ddd81f9de3420e9bf620fb6e94" />
+		<disk name="Mozart - A Musical Biography (Europe).delta.chd" sha1="37991feaa71904ddd81f9de3420e9bf620fb6e94" />
 	</machine>
 	<machine name="Mozart - A Musical Biography (USA)" id="92844">
 		<category>Multimedia</category>
 		<description>Mozart: A Musical Biography (USA)</description>
 		<disk name="Mozart - A Musical Biography (USA).chd" sha1="cbb71b061fa205fabbd34d0446d578d1919ed339" />
 	</machine>
-	<machine name="Mozart - Een Muzikale Biografie (Netherlands)" id="82325">
+	<machine name="Mozart - Een Muzikale Biografie (Netherlands)" id="82325" cloneof="Mozart - A Musical Biography (USA)">
 		<category>Multimedia</category>
 		<description>Mozart: Een Muzikale Biografie (Netherlands)</description>
-		<disk name="Mozart - Een Muzikale Biografie (Netherlands).chd" sha1="116714c26d6e1b36596a6011b5be78323b042580" />
+		<disk name="Mozart - Een Muzikale Biografie (Netherlands).delta.chd" sha1="116714c26d6e1b36596a6011b5be78323b042580" />
 	</machine>
-	<machine name="Mozart - Eine Musikalische Biographie (Germany)" id="79140">
+	<machine name="Mozart - Eine Musikalische Biographie (Germany)" id="79140" cloneof="Mozart - A Musical Biography (USA)">
 		<category>Multimedia</category>
 		<description>Mozart: Eine Musikalische Biographie (Germany)</description>
-		<disk name="Mozart - Eine Musikalische Biographie (Germany).chd" sha1="fd8add5cf4eec48d4d3896959f88a58385e1ccab" />
+		<disk name="Mozart - Eine Musikalische Biographie (Germany).delta.chd" sha1="fd8add5cf4eec48d4d3896959f88a58385e1ccab" />
 	</machine>
-	<machine name="Mozart - La Vita e la Musica (Italy)" id="61673">
+	<machine name="Mozart - La Vita e la Musica (Italy)" id="61673" cloneof="Mozart - A Musical Biography (USA)">
 		<category>Multimedia</category>
 		<description>Mozart: La Vita e la Musica (Italy)</description>
-		<disk name="Mozart - La Vita e la Musica (Italy).chd" sha1="1f5812ed21e1a83d6676b8ab59bfea655f1a13e4" />
+		<disk name="Mozart - La Vita e la Musica (Italy).delta.chd" sha1="1f5812ed21e1a83d6676b8ab59bfea655f1a13e4" />
 	</machine>
-	<machine name="Mozart - Sono Ongaku to Shougai - A Musical Biography (Japan) (En,Ja)" id="78858">
+	<machine name="Mozart - Sono Ongaku to Shougai - A Musical Biography (Japan) (En,Ja)" id="78858" cloneof="Mozart - A Musical Biography (USA)">
 		<category>Multimedia</category>
 		<description>Mozart: Sono Ongaku to Shougai: A Musical Biography (Japan) (En,Ja)</description>
-		<disk name="Mozart - Sono Ongaku to Shougai - A Musical Biography (Japan) (En,Ja).chd" sha1="567e003b981a03b5102376edb133d326dee408d6" />
+		<disk name="Mozart - Sono Ongaku to Shougai - A Musical Biography (Japan) (En,Ja).delta.chd" sha1="567e003b981a03b5102376edb133d326dee408d6" />
 	</machine>
-	<machine name="Mozart - Una Biografia Musical (Spain)" id="106627">
+	<machine name="Mozart - Una Biografia Musical (Spain)" id="106627" cloneof="Mozart - A Musical Biography (USA)">
 		<category>Multimedia</category>
 		<description>Mozart: Una Biografía Musical (Spain)</description>
-		<disk name="Mozart - Una Biografia Musical (Spain).chd" sha1="4d1eeca8567d3a88d8cddc69e2eea3ded829191e" />
+		<disk name="Mozart - Una Biografia Musical (Spain).delta.chd" sha1="4d1eeca8567d3a88d8cddc69e2eea3ded829191e" />
 	</machine>
 	<machine name="M-Studios - Demo Intern v1.0 - Animation (France)" id="95212">
 		<category>Preproduction</category>
@@ -9009,36 +9049,36 @@
 		<description>Museo Amparo (Mexico)</description>
 		<disk name="Museo Amparo (Mexico).chd" sha1="e49fa2f11906f4c0ec4bc43a4d23c0ebfb0af6f8" />
 	</machine>
-	<machine name="Mutant Rampage - Bodyslam (Europe)" id="67971">
+	<machine name="Mutant Rampage - Bodyslam (Europe)" id="67971" cloneof="Mutant Rampage - Bodyslam (USA)">
 		<category>Games</category>
 		<description>Mutant Rampage: Bodyslam (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mutant Rampage - Bodyslam (Europe).chd" sha1="ed30c69600ff179cb6af9e45b34b09e1fc2799f9" />
+		<disk name="Mutant Rampage - Bodyslam (Europe).delta.chd" sha1="ed30c69600ff179cb6af9e45b34b09e1fc2799f9" />
 	</machine>
 	<machine name="Mutant Rampage - Bodyslam (USA)" id="81380">
 		<category>Games</category>
 		<description>Mutant Rampage: Bodyslam (USA)</description>
 		<disk name="Mutant Rampage - Bodyslam (USA).chd" sha1="df16ced9f78393e69c76d9a04299450d8bff4380" />
 	</machine>
-	<machine name="Mutant Rampage - Bodyslam (USA) (Beta) (1994-08-25)" id="76131">
+	<machine name="Mutant Rampage - Bodyslam (USA) (Beta) (1994-08-25)" id="76131" cloneof="Mutant Rampage - Bodyslam (USA)">
 		<category>Preproduction</category>
 		<description>Mutant Rampage: Bodyslam (USA) (Beta) (1994-08-25)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mutant Rampage - Bodyslam (USA) (Beta) (1994-08-25).chd" sha1="637f5ccd865a3002b69b958abb6de0224a7a233a" />
+		<disk name="Mutant Rampage - Bodyslam (USA) (Beta) (1994-08-25).delta.chd" sha1="637f5ccd865a3002b69b958abb6de0224a7a233a" />
 	</machine>
 	<machine name="Muziek in Economie (Netherlands)" id="102615">
 		<category>Multimedia</category>
 		<description>Muziek in Economie (Netherlands)</description>
 		<disk name="Muziek in Economie (Netherlands).chd" sha1="ddde3533c98171054923fd5e389ca87f3d1f0340" />
 	</machine>
-	<machine name="Muzzy (Europe)" id="74666">
+	<machine name="Muzzy (Europe)" id="74666" cloneof="Muzzy (USA)">
 		<category>Educational</category>
 		<description>Muzzy (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Muzzy (Europe).chd" sha1="b1ffb9a4846033e099952e90b0f03350bd4a7c99" />
+		<disk name="Muzzy (Europe).delta.chd" sha1="b1ffb9a4846033e099952e90b0f03350bd4a7c99" />
 	</machine>
 	<machine name="Muzzy (Europe) (Beta) (1994-07-14)" id="79434">
 		<category>Preproduction</category>
@@ -9059,12 +9099,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Myst (Europe).chd" sha1="4d678435ae3866db42879ee119162e5a14d706f8" />
 	</machine>
-	<machine name="Mystic Midway - Phantom Express (Europe)" id="73822">
+	<machine name="Mystic Midway - Phantom Express (Europe)" id="73822" cloneof="Mystic Midway - Phantom Express (USA)">
 		<category>Games</category>
 		<description>Mystic Midway: Phantom Express (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Mystic Midway - Phantom Express (Europe).chd" sha1="8a688d06c5def77c98046b02358b29575b830d2f" />
+		<disk name="Mystic Midway - Phantom Express (Europe).delta.chd" sha1="8a688d06c5def77c98046b02358b29575b830d2f" />
 	</machine>
 	<machine name="Mystic Midway - Phantom Express (USA)" id="67970">
 		<category>Games</category>
@@ -9170,10 +9210,10 @@
 		<description>Nationale Muziekkado 1995, Het (Netherlands)</description>
 		<disk name="Nationale Muziekkado 1995, Het (Netherlands).chd" sha1="d05ba0919edd974f7bd9ff6e08b1eeb1f443e49e" />
 	</machine>
-	<machine name="Nationale Muziekkado 1995, Het (Netherlands) (Alt)" id="92697">
+	<machine name="Nationale Muziekkado 1995, Het (Netherlands) (Alt)" id="92697" cloneof="Nationale Muziekkado 1995, Het (Netherlands)">
 		<category>Multimedia</category>
 		<description>Nationale Muziekkado 1995, Het (Netherlands) (Alt)</description>
-		<disk name="Nationale Muziekkado 1995, Het (Netherlands) (Alt).chd" sha1="f9a97f356638e15dd8fc5c3e677ad3469e173601" />
+		<disk name="Nationale Muziekkado 1995, Het (Netherlands) (Alt).delta.chd" sha1="f9a97f356638e15dd8fc5c3e677ad3469e173601" />
 	</machine>
 	<machine name="Nationale Spellingwedstrijd (Netherlands)" id="78877">
 		<category>Games</category>
@@ -9219,12 +9259,12 @@
 		<description>Newcomers, The (UK)</description>
 		<disk name="Newcomers, The (UK).chd" sha1="33e5b53a09a88a17df97a5782ab533cd3f763aa3" />
 	</machine>
-	<machine name="NFL 100 Greatest Touchdowns (Europe)" id="78036">
+	<machine name="NFL 100 Greatest Touchdowns (Europe)" id="78036" cloneof="NFL 100 Greatest Touchdowns (USA)">
 		<category>Video</category>
 		<description>NFL 100 Greatest Touchdowns (Europe)</description>
 		<year>1996</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="NFL 100 Greatest Touchdowns (Europe).chd" sha1="b4b055e65af676bd9810c04b9c1cf9219c6d8d58" />
+		<disk name="NFL 100 Greatest Touchdowns (Europe).delta.chd" sha1="b4b055e65af676bd9810c04b9c1cf9219c6d8d58" />
 	</machine>
 	<machine name="NFL 100 Greatest Touchdowns (USA)" id="73814">
 		<category>Video</category>
@@ -9240,24 +9280,24 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="NFL Football Trivia Challenge (USA).chd" sha1="c63e33c3e04488d0875f57a401bee8513e0e4880" />
 	</machine>
-	<machine name="NFL Football Trivia Challenge '94-'95 Edition (Europe)" id="78039">
+	<machine name="NFL Football Trivia Challenge '94-'95 Edition (Europe)" id="78039" cloneof="NFL Football Trivia Challenge '94-'95 Edition (USA)">
 		<category>Games</category>
 		<description>NFL Football Trivia Challenge '94/'95 Edition (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="NFL Football Trivia Challenge '94-'95 Edition (Europe).chd" sha1="2b7cb525b99bddc159437645000f37873dd6a803" />
+		<disk name="NFL Football Trivia Challenge '94-'95 Edition (Europe).delta.chd" sha1="2b7cb525b99bddc159437645000f37873dd6a803" />
 	</machine>
 	<machine name="NFL Football Trivia Challenge '94-'95 Edition (USA)" id="90049">
 		<category>Games</category>
 		<description>NFL Football Trivia Challenge '94/'95 Edition (USA)</description>
 		<disk name="NFL Football Trivia Challenge '94-'95 Edition (USA).chd" sha1="adb041beb12b54f8133017cbae98c8acfbe18bd3" />
 	</machine>
-	<machine name="NFL Hall of Fame Football (Europe)" id="95976">
+	<machine name="NFL Hall of Fame Football (Europe)" id="95976" cloneof="NFL Hall of Fame Football (USA)">
 		<category>Games</category>
 		<description>NFL Hall of Fame Football (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="NFL Hall of Fame Football (Europe).chd" sha1="27462d56968053f465f4781a4d7117fe2419e147" />
+		<disk name="NFL Hall of Fame Football (Europe).delta.chd" sha1="27462d56968053f465f4781a4d7117fe2419e147" />
 	</machine>
 	<machine name="NFL Hall of Fame Football (USA)" id="73611">
 		<category>Games</category>
@@ -9345,12 +9385,12 @@
 		<description>No Problem: All the Fun of the Fair (Netherlands)</description>
 		<disk name="No Problem - All the Fun of the Fair (Netherlands).chd" sha1="a9a1b18bfb47be1634643980a5bceded21ae6e69" />
 	</machine>
-	<machine name="Noah's Ark (Europe)" id="78878">
+	<machine name="Noah's Ark (Europe)" id="78878" cloneof="Noah's Ark (USA)">
 		<category>Multimedia</category>
 		<description>Noah's Ark (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Noah's Ark (Europe).chd" sha1="15d7b554105191af4e95dc9fd5d1c3addc158f3a" />
+		<disk name="Noah's Ark (Europe).delta.chd" sha1="15d7b554105191af4e95dc9fd5d1c3addc158f3a" />
 	</machine>
 	<machine name="Noah's Ark (USA)" id="74557">
 		<category>Multimedia</category>
@@ -9458,12 +9498,12 @@
 		<description>Op Jacht naar Vernuft (Netherlands)</description>
 		<disk name="Op Jacht naar Vernuft (Netherlands).chd" sha1="153c54e9a86bad190458974f93c7c041a84cd025" />
 	</machine>
-	<machine name="Open de Palm Springs, L' (France)" id="52517">
+	<machine name="Open de Palm Springs, L' (France)" id="52517" cloneof="Palm Springs Open, The (USA)">
 		<category>Games</category>
 		<description>Open de Palm Springs, L' (France)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Open de Palm Springs, L' (France).chd" sha1="d961d08e5207c79d5f3ba036feaa800ae86419d5" />
+		<disk name="Open de Palm Springs, L' (France).delta.chd" sha1="d961d08e5207c79d5f3ba036feaa800ae86419d5" />
 	</machine>
 	<machine name="Open Universiteit - Practicum Toxicologische Histopathologie (Netherlands)" id="90059">
 		<category>Multimedia</category>
@@ -9555,12 +9595,12 @@
 		<description>Paint School I (Asia) (Zh,Ko)</description>
 		<disk name="Paint School I (Asia) (Zh,Ko).chd" sha1="df7a42ab814e1a0447458f2ac753016562251a68" />
 	</machine>
-	<machine name="Paint School I (Europe)" id="107153">
+	<machine name="Paint School I (Europe)" id="107153" cloneof="Paint School I (USA)">
 		<category>Educational</category>
 		<description>Paint School I (Europe)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Paint School I (Europe).chd" sha1="c238231a93950d11d480fccabfb819e7e18f979b" />
+		<disk name="Paint School I (Europe).delta.chd" sha1="c238231a93950d11d480fccabfb819e7e18f979b" />
 	</machine>
 	<machine name="Paint School I (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)" id="78876">
 		<category>Educational</category>
@@ -9579,24 +9619,24 @@
 		<description>Paint School I (USA)</description>
 		<disk name="Paint School I (USA).chd" sha1="7100df9ac8696295c6fd35e47697faad102cec9e" />
 	</machine>
-	<machine name="Paint School I (USA) (Rev 1)" id="95988">
+	<machine name="Paint School I (USA) (Rev 1)" id="95988" cloneof="Paint School I (USA)">
 		<category>Multimedia</category>
 		<description>Paint School I (USA) (Rev 1)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Paint School I (USA) (Rev 1).chd" sha1="389fe01d90fdf3d26afed2f50ce17f01efb933e8" />
+		<disk name="Paint School I (USA) (Rev 1).delta.chd" sha1="389fe01d90fdf3d26afed2f50ce17f01efb933e8" />
 	</machine>
 	<machine name="Paint School II (Asia) (En,Ja,Zh,Ko)" id="97085">
 		<category>Educational</category>
 		<description>Paint School II (Asia) (En,Ja,Zh,Ko)</description>
 		<disk name="Paint School II (Asia) (En,Ja,Zh,Ko).chd" sha1="6413d043ba5636f1662606ceda54ccc87c1b24c5" />
 	</machine>
-	<machine name="Paint School II (Europe)" id="95801">
+	<machine name="Paint School II (Europe)" id="95801" cloneof="Paint School II (USA)">
 		<category>Educational</category>
 		<description>Paint School II (Europe)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Paint School II (Europe).chd" sha1="7bac31108aa2bac053d1af6b493f7028244c082b" />
+		<disk name="Paint School II (Europe).delta.chd" sha1="7bac31108aa2bac053d1af6b493f7028244c082b" />
 	</machine>
 	<machine name="Paint School II (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)" id="74294">
 		<category>Educational</category>
@@ -9608,10 +9648,15 @@
 		<description>Paint School II (USA)</description>
 		<disk name="Paint School II (USA).chd" sha1="63e534aaff2725b6d8b6028b9cbfecc053e21608" />
 	</machine>
-	<machine name="Paint School II (USA) (Rev 1)" id="52237">
+	<machine name="Paint School II (USA) (Rev 1)" id="52237" cloneof="Paint School II (USA)">
 		<category>Multimedia</category>
 		<description>Paint School II (USA) (Rev 1)</description>
-		<disk name="Paint School II (USA) (Rev 1).chd" sha1="c32b56712baa026457bfcd95a218a9a799cef171" />
+		<disk name="Paint School II (USA) (Rev 1).delta.chd" sha1="c32b56712baa026457bfcd95a218a9a799cef171" />
+	</machine>
+	<machine name="Paldauer, Die - Unendlich Glucklich (Austria)" id="138335">
+		<category>Multimedia</category>
+		<description>Paldauer, Die: Unendlich Glücklich (Austria)</description>
+		<disk name="Paldauer, Die - Unendlich Glucklich (Austria).chd" sha1="cb56e53b27d53d35e580dfb0c94188c6f5a9bfbe" />
 	</machine>
 	<machine name="Palm Springs Open, The (Germany)" id="64160">
 		<category>Games</category>
@@ -9620,12 +9665,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Palm Springs Open, The (Germany).chd" sha1="bead71e36309bf836914b72afb0fcc6eed77e74b" />
 	</machine>
-	<machine name="Palm Springs Open, The (Italy)" id="56420">
+	<machine name="Palm Springs Open, The (Italy)" id="56420" cloneof="Palm Springs Open, The (USA)">
 		<category>Games</category>
 		<description>Palm Springs Open, The (Italy)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Palm Springs Open, The (Italy).chd" sha1="c39c6ff4ed48a41c8499b38638ae37cdc96cdc65" />
+		<disk name="Palm Springs Open, The (Italy).delta.chd" sha1="c39c6ff4ed48a41c8499b38638ae37cdc96cdc65" />
 	</machine>
 	<machine name="Palm Springs Open, The (USA)" id="74168">
 		<category>Games</category>
@@ -9634,12 +9679,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Palm Springs Open, The (USA).chd" sha1="af2b213ecf4f44011dee2cda99d21a6b34d3bacd" />
 	</machine>
-	<machine name="Palm Springs Open, The (World)" id="29716">
+	<machine name="Palm Springs Open, The (World)" id="29716" cloneof="Palm Springs Open, The (USA)">
 		<category>Games</category>
 		<description>Palm Springs Open, The (World)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Palm Springs Open, The (World).chd" sha1="ccedb03825565220da7d5a58c12b0f43afdcb83b" />
+		<disk name="Palm Springs Open, The (World).delta.chd" sha1="ccedb03825565220da7d5a58c12b0f43afdcb83b" />
 	</machine>
 	<machine name="Paris Belle Epoque (France)" id="96730">
 		<category>Multimedia</category>
@@ -9703,30 +9748,30 @@
 		<description>Patriot Games (USA) (Disc 2)</description>
 		<disk name="Patriot Games (USA) (Disc 2).chd" sha1="90e7ec641e3e23ea1ac3234077a4a6d3730befbd" />
 	</machine>
-	<machine name="Pavarotti - O Sole Mio (Europe)" id="61672">
+	<machine name="Pavarotti - O Sole Mio (Europe)" id="61672" cloneof="Pavarotti - O Sole Mio (USA)">
 		<category>Multimedia</category>
 		<description>Pavarotti: O Sole Mio (Europe)</description>
-		<disk name="Pavarotti - O Sole Mio (Europe).chd" sha1="5a2979e0cf09df089e7c2e99806cf69452b6788f" />
+		<disk name="Pavarotti - O Sole Mio (Europe).delta.chd" sha1="5a2979e0cf09df089e7c2e99806cf69452b6788f" />
 	</machine>
-	<machine name="Pavarotti - O Sole Mio (France)" id="80231">
+	<machine name="Pavarotti - O Sole Mio (France)" id="80231" cloneof="Pavarotti - O Sole Mio (USA)">
 		<category>Multimedia</category>
 		<description>Pavarotti: O Sole Mio (France)</description>
-		<disk name="Pavarotti - O Sole Mio (France).chd" sha1="8e923918cd1bd3440670a677f2d0b34c2458022e" />
+		<disk name="Pavarotti - O Sole Mio (France).delta.chd" sha1="8e923918cd1bd3440670a677f2d0b34c2458022e" />
 	</machine>
-	<machine name="Pavarotti - O Sole Mio (Japan)" id="130076">
+	<machine name="Pavarotti - O Sole Mio (Japan)" id="130076" cloneof="Pavarotti - O Sole Mio (USA)">
 		<category>Multimedia</category>
 		<description>Pavarotti: O Sole Mio (Japan)</description>
-		<disk name="Pavarotti - O Sole Mio (Japan).chd" sha1="72e92ff1be01fc711f24982c59fffd0c75420597" />
+		<disk name="Pavarotti - O Sole Mio (Japan).delta.chd" sha1="72e92ff1be01fc711f24982c59fffd0c75420597" />
 	</machine>
 	<machine name="Pavarotti - O Sole Mio (USA)" id="73517">
 		<category>Multimedia</category>
 		<description>Pavarotti: O Sole Mio (USA)</description>
 		<disk name="Pavarotti - O Sole Mio (USA).chd" sha1="895b7a983427e12f25d5977ab0486c69e18d97e9" />
 	</machine>
-	<machine name="Pavarotti - O Sole Mio (USA) (Rev 1)" id="102614">
+	<machine name="Pavarotti - O Sole Mio (USA) (Rev 1)" id="102614" cloneof="Pavarotti - O Sole Mio (USA)">
 		<category>Multimedia</category>
 		<description>Pavarotti: O Sole Mio (USA) (Rev 1)</description>
-		<disk name="Pavarotti - O Sole Mio (USA) (Rev 1).chd" sha1="04862cd96dc639dd43a1f20f101d20c40b774685" />
+		<disk name="Pavarotti - O Sole Mio (USA) (Rev 1).delta.chd" sha1="04862cd96dc639dd43a1f20f101d20c40b774685" />
 	</machine>
 	<machine name="Peaches (Europe)" id="84618">
 		<category>Multimedia</category>
@@ -9735,12 +9780,12 @@
 		<manufacturer>Icontact Multimedia Limited</manufacturer>
 		<disk name="Peaches (Europe).chd" sha1="df00e53db21f8f924569a9b842c9dd1f4bb608b3" />
 	</machine>
-	<machine name="Pecos Bill (Europe)" id="74809">
+	<machine name="Pecos Bill (Europe)" id="74809" cloneof="Pecos Bill (USA)">
 		<category>Educational</category>
 		<description>Pecos Bill (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Pecos Bill (Europe).chd" sha1="362b2662e8e4f35c4fde91d9244e6b5d1bac9216" />
+		<disk name="Pecos Bill (Europe).delta.chd" sha1="362b2662e8e4f35c4fde91d9244e6b5d1bac9216" />
 	</machine>
 	<machine name="Pecos Bill (Italy) (En,It)" id="75300">
 		<category>Educational</category>
@@ -10048,12 +10093,12 @@
 		<description>Planes, Trains and Automobiles (USA) (Disc 2)</description>
 		<disk name="Planes, Trains and Automobiles (USA) (Disc 2).chd" sha1="9cf18d6d5961061b547a079e0925e107fc709bfb" />
 	</machine>
-	<machine name="Playboy's Complete Massage (Europe)" id="79435">
+	<machine name="Playboy's Complete Massage (Europe)" id="79435" cloneof="Playboy's Complete Massage (USA)">
 		<category>Multimedia</category>
 		<description>Playboy's Complete Massage (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Playboy's Complete Massage (Europe).chd" sha1="9f64a39d64baed06f6a21d39180a488dbfe5e4c0" />
+		<disk name="Playboy's Complete Massage (Europe).delta.chd" sha1="9f64a39d64baed06f6a21d39180a488dbfe5e4c0" />
 	</machine>
 	<machine name="Playboy's Complete Massage (France)" id="74504">
 		<category>Multimedia</category>
@@ -10084,10 +10129,10 @@
 		<description>Plunderball (USA) (Unl)</description>
 		<disk name="Plunderball (USA) (Unl).chd" sha1="56b690fc9bc831d3c64ec7b7381e52e2f2ce4b49" />
 	</machine>
-	<machine name="Plunderball (USA) (Unl) (Alt)" id="79362">
+	<machine name="Plunderball (USA) (Unl) (Alt)" id="79362" cloneof="Plunderball (USA) (Unl)">
 		<category>Games</category>
 		<description>Plunderball (USA) (Unl) (Alt)</description>
-		<disk name="Plunderball (USA) (Unl) (Alt).chd" sha1="fb27eca8a050f61b2fc65b8ebcf9f1faac5aa2c5" />
+		<disk name="Plunderball (USA) (Unl) (Alt).delta.chd" sha1="fb27eca8a050f61b2fc65b8ebcf9f1faac5aa2c5" />
 	</machine>
 	<machine name="Points de Vue - Sur le Glaucome (France)" id="90070">
 		<category>Multimedia</category>
@@ -10131,19 +10176,19 @@
 		<description>Posse (USA) (Disc 2)</description>
 		<disk name="Posse (USA) (Disc 2).chd" sha1="54c2eae2f7382fc7b9d82c57db79af59bd1336b4" />
 	</machine>
-	<machine name="Power Hitter (Europe)" id="75204">
+	<machine name="Power Hitter (Europe)" id="75204" cloneof="Power Hitter (USA)">
 		<category>Games</category>
 		<description>Power Hitter (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Power Hitter (Europe).chd" sha1="f1966ff29aded36948d8464fa1281e713441bc01" />
+		<disk name="Power Hitter (Europe).delta.chd" sha1="f1966ff29aded36948d8464fa1281e713441bc01" />
 	</machine>
-	<machine name="Power Hitter (Europe) (Rev 1)" id="16100">
+	<machine name="Power Hitter (Europe) (Rev 1)" id="16100" cloneof="Power Hitter (USA)">
 		<category>Games</category>
 		<description>Power Hitter (Europe) (Rev 1)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Power Hitter (Europe) (Rev 1).chd" sha1="39ebbfcf143e67eeeeace648acf54af8e34a3a7c" />
+		<disk name="Power Hitter (Europe) (Rev 1).delta.chd" sha1="39ebbfcf143e67eeeeace648acf54af8e34a3a7c" />
 	</machine>
 	<machine name="Power Hitter (USA)" id="72892">
 		<category>Games</category>
@@ -10152,32 +10197,32 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Power Hitter (USA).chd" sha1="2598ee8feeff8f2bae372717c45f79311a332a0f" />
 	</machine>
-	<machine name="Power Hitter (USA) (Rev 1)" id="88942">
+	<machine name="Power Hitter (USA) (Rev 1)" id="88942" cloneof="Power Hitter (USA)">
 		<category>Games</category>
 		<description>Power Hitter (USA) (Rev 1)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Power Hitter (USA) (Rev 1).chd" sha1="4c42959a6ab95a69771274e8d7f397546ca2e02a" />
+		<disk name="Power Hitter (USA) (Rev 1).delta.chd" sha1="4c42959a6ab95a69771274e8d7f397546ca2e02a" />
 	</machine>
 	<machine name="Power Match (Europe)" id="81657">
 		<category>Games</category>
 		<description>Power Match (Europe)</description>
 		<disk name="Power Match (Europe).chd" sha1="c3c25926ded34c4d1472d3192e637fc38dee756c" />
 	</machine>
-	<machine name="Power Match (Europe) (Rev 1)" id="73996">
+	<machine name="Power Match (Europe) (Rev 1)" id="73996" cloneof="Power Match (Europe)">
 		<category>Games</category>
 		<description>Power Match (Europe) (Rev 1)</description>
-		<disk name="Power Match (Europe) (Rev 1).chd" sha1="5035df0270041b6a667bff108f90d36f3a1488e0" />
+		<disk name="Power Match (Europe) (Rev 1).delta.chd" sha1="5035df0270041b6a667bff108f90d36f3a1488e0" />
 	</machine>
 	<machine name="Praxicolor - Interactive Colour Training (UK)" id="88845">
 		<category>Multimedia</category>
 		<description>Praxicolor: Interactive Colour Training (UK)</description>
 		<disk name="Praxicolor - Interactive Colour Training (UK).chd" sha1="e00b9d1a18861598bbfb377a50cee7142e8a8931" />
 	</machine>
-	<machine name="Prelude (Europe)" id="73609">
+	<machine name="Prelude (Europe)" id="73609" cloneof="Prelude (USA) (En,Ja,Fr,De,Es,It,Nl)">
 		<category>Multimedia</category>
 		<description>Prelude (Europe)</description>
-		<disk name="Prelude (Europe).chd" sha1="cedf11fc7e6c82ba0a1b6b0b27d163384f4a3c94" />
+		<disk name="Prelude (Europe).delta.chd" sha1="cedf11fc7e6c82ba0a1b6b0b27d163384f4a3c94" />
 	</machine>
 	<machine name="Prelude (USA) (En,Ja,Fr,De,Es,It,Nl)" id="73316">
 		<category>Multimedia</category>
@@ -10220,10 +10265,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Private Lesson Series - Classical Guitar (USA, Europe).chd" sha1="83af9f641f36858e7eba561efb7c9ee4b092e76c" />
 	</machine>
-	<machine name="Private Lesson Series - Jazz Guitar (USA) (Beta) (1992-07-31)" id="80541">
+	<machine name="Private Lesson Series - Jazz Guitar (USA) (Beta) (1992-07-31)" id="80541" cloneof="Private Lesson Series - Jazz Guitar (USA, Europe)">
 		<category>Preproduction</category>
 		<description>Private Lesson Series: Jazz Guitar (USA) (Beta) (1992-07-31)</description>
-		<disk name="Private Lesson Series - Jazz Guitar (USA) (Beta) (1992-07-31).chd" sha1="e36b4aa438dca2477bd14ec9b3cbbdca5abe19cc" />
+		<disk name="Private Lesson Series - Jazz Guitar (USA) (Beta) (1992-07-31).delta.chd" sha1="e36b4aa438dca2477bd14ec9b3cbbdca5abe19cc" />
 	</machine>
 	<machine name="Private Lesson Series - Jazz Guitar (USA, Europe)" id="73827">
 		<category>Multimedia</category>
@@ -10237,12 +10282,12 @@
 		<description>Private Lesson Series: Methode de Guitare Classique (France)</description>
 		<disk name="Private Lesson Series - Methode de Guitare Classique (France).chd" sha1="026fc98c45a6bbfbaac591f7e7604c96e1d88fca" />
 	</machine>
-	<machine name="Private Lesson Series - Rock Guitar - A Beginner's Guide (Europe)" id="73195">
+	<machine name="Private Lesson Series - Rock Guitar - A Beginner's Guide (Europe)" id="73195" cloneof="Private Lesson Series - Rock Guitar - A Beginner's Guide (USA)">
 		<category>Multimedia</category>
 		<description>Private Lesson Series: Rock Guitar: A Beginner's Guide (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Private Lesson Series - Rock Guitar - A Beginner's Guide (Europe).chd" sha1="1c32387fe14d0dcfc6c48da44384d1a859be0428" />
+		<disk name="Private Lesson Series - Rock Guitar - A Beginner's Guide (Europe).delta.chd" sha1="1c32387fe14d0dcfc6c48da44384d1a859be0428" />
 	</machine>
 	<machine name="Private Lesson Series - Rock Guitar - A Beginner's Guide (USA)" id="96001">
 		<category>Multimedia</category>
@@ -10308,12 +10353,12 @@
 		<description>Raiffeisen Interaktiv: Alle Bankdienstleistungen auf Knopfdruck (Germany)</description>
 		<disk name="Raiffeisen Interaktiv - Alle Bankdienstleistungen auf Knopfdruck (Germany).chd" sha1="bfa8341db20c5502284b9c8ad279d8f39134eb0d" />
 	</machine>
-	<machine name="Rand McNally's America - United States Atlas (Europe) (Rev 1)" id="79958">
+	<machine name="Rand McNally's America - United States Atlas (Europe) (Rev 1)" id="79958" cloneof="Rand McNally's America - United States Atlas (USA)">
 		<category>Multimedia</category>
 		<description>Rand McNally's America: United States Atlas (Europe) (Rev 1)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Rand McNally's America - United States Atlas (Europe) (Rev 1).chd" sha1="d2d8077f0ce1fa8743d8fb31acdaa6d3f47899d4" />
+		<disk name="Rand McNally's America - United States Atlas (Europe) (Rev 1).delta.chd" sha1="d2d8077f0ce1fa8743d8fb31acdaa6d3f47899d4" />
 	</machine>
 	<machine name="Rand McNally's America - United States Atlas (USA)" id="95989">
 		<category>Multimedia</category>
@@ -10353,15 +10398,15 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Reihe Privatunterricht - Rockgitarre - Eine Anleitung fur Anfanger (Germany).chd" sha1="cd3eba40c2dca153690175f89b5a2c71cbe81759" />
 	</machine>
-	<machine name="Rembrandt - His Art and the Music of His Era (Europe)" id="82295">
+	<machine name="Rembrandt - His Art and the Music of His Era (Europe)" id="82295" cloneof="Rembrandt - His Art and the Music of His Era (USA)">
 		<category>Multimedia</category>
 		<description>Rembrandt: His Art and the Music of His Era (Europe)</description>
-		<disk name="Rembrandt - His Art and the Music of His Era (Europe).chd" sha1="1930786e5592a393b27cdaea40d08b8a09ffa7ed" />
+		<disk name="Rembrandt - His Art and the Music of His Era (Europe).delta.chd" sha1="1930786e5592a393b27cdaea40d08b8a09ffa7ed" />
 	</machine>
-	<machine name="Rembrandt - His Art and the Music of His Era (Japan)" id="130077">
+	<machine name="Rembrandt - His Art and the Music of His Era (Japan)" id="130077" cloneof="Rembrandt - His Art and the Music of His Era (USA)">
 		<category>Multimedia</category>
 		<description>Rembrandt: His Art and the Music of His Era (Japan)</description>
-		<disk name="Rembrandt - His Art and the Music of His Era (Japan).chd" sha1="2fe90791dad5804b90e6f1d3fd4d1382132d1c74" />
+		<disk name="Rembrandt - His Art and the Music of His Era (Japan).delta.chd" sha1="2fe90791dad5804b90e6f1d3fd4d1382132d1c74" />
 	</machine>
 	<machine name="Rembrandt - His Art and the Music of His Era (USA)" id="73314">
 		<category>Multimedia</category>
@@ -10449,10 +10494,10 @@
 		<description>Retratos de Cidades: Lisboa (Portugal)</description>
 		<disk name="Retratos de Cidades - Lisboa (Portugal).chd" sha1="ca6b879f541c8f43f4e05c2c466cc29fb15ba0a3" />
 	</machine>
-	<machine name="Revolution in Color, A (Europe)" id="61658">
+	<machine name="Revolution in Color, A (Europe)" id="61658" cloneof="Revolution in Color, A (USA)">
 		<category>Multimedia</category>
 		<description>Revolution in Color, A (Europe)</description>
-		<disk name="Revolution in Color, A (Europe).chd" sha1="bb953ad11d709548883e35f092e364005664cafb" />
+		<disk name="Revolution in Color, A (Europe).delta.chd" sha1="bb953ad11d709548883e35f092e364005664cafb" />
 	</machine>
 	<machine name="Revolution in Color, A (USA)" id="92822">
 		<category>Multimedia</category>
@@ -10466,19 +10511,19 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Rhythm Maker (USA).chd" sha1="5c79159bc3d2588520c2240eecdc647c058a57e0" />
 	</machine>
-	<machine name="Rhythm Maker (USA) (Beta) (1993-03-09)" id="79439">
+	<machine name="Rhythm Maker (USA) (Beta) (1993-03-09)" id="79439" cloneof="Rhythm Maker (USA) (Beta) (1993-03-09)">
 		<category>Preproduction</category>
 		<description>Rhythm Maker (USA) (Beta) (1993-03-09)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Rhythm Maker (USA) (Beta) (1993-03-09).chd" sha1="0254960151a60ab92504c3d81f660b345785a452" />
+		<disk name="Rhythm Maker (USA) (Beta) (1993-03-09).delta.chd" sha1="0254960151a60ab92504c3d81f660b345785a452" />
 	</machine>
-	<machine name="Rhythm Maker (USA) (Beta) (1993-03-09) (Alt)" id="87556">
+	<machine name="Rhythm Maker (USA) (Beta) (1993-03-09) (Alt)" id="87556" cloneof="Rhythm Maker (USA) (Beta) (1993-03-09)">
 		<category>Preproduction</category>
 		<description>Rhythm Maker (USA) (Beta) (1993-03-09) (Alt)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Rhythm Maker (USA) (Beta) (1993-03-09) (Alt).chd" sha1="0a37f691acea48cc5b049b5eea7a60e3a0d66396" />
+		<disk name="Rhythm Maker (USA) (Beta) (1993-03-09) (Alt).delta.chd" sha1="0a37f691acea48cc5b049b5eea7a60e3a0d66396" />
 	</machine>
 	<machine name="Richard Scarry - La Citta piu Felice del Mondo! (Italy)" id="74238">
 		<category>Educational</category>
@@ -10620,6 +10665,11 @@
 		<description>Rollerbollen (Netherlands)</description>
 		<disk name="Rollerbollen (Netherlands).chd" sha1="61349bb5e345717f49fbe632727584798a0afc6b" />
 	</machine>
+	<machine name="Rollerbollen II (Netherlands) (Proto) (1999-01-27)" id="138332">
+		<category>Preproduction</category>
+		<description>Rollerbollen II (Netherlands) (Proto) (1999-01-27)</description>
+		<disk name="Rollerbollen II (Netherlands) (Proto) (1999-01-27).chd" sha1="bcf4544c3fcdea21128292d913cf2247b51d258e" />
+	</machine>
 	<machine name="Rosebud - The Director's Cut (Europe)" id="76628">
 		<category>Multimedia</category>
 		<description>Rosebud: The Director's Cut (Europe)</description>
@@ -10678,6 +10728,11 @@
 		<description>Salzburger Land (Europe) (En,De)</description>
 		<disk name="Salzburger Land (Europe) (En,De).chd" sha1="0b2e52de065ce621caa0a3a7051a660d90ccc49b" />
 	</machine>
+	<machine name="San Petersburgo y los Tesoros del Ermitage - El Arte de los Zares (Spain)" id="139337">
+		<category>Multimedia</category>
+		<description>San Petersburgo y los Tesoros del Ermitage: El Arte de los Zares (Spain)</description>
+		<disk name="San Petersburgo y los Tesoros del Ermitage - El Arte de los Zares (Spain).chd" sha1="56c15c428bbd4dace01f4d49a727d0007976ad2e" />
+	</machine>
 	<machine name="Sandy's Circus Adventure (Europe)" id="107157">
 		<category>Games</category>
 		<description>Sandy's Circus Adventure (Europe)</description>
@@ -10711,12 +10766,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Santa Claus' Mice (Europe) (En,Fr).chd" sha1="6b4d1c31659aab2b1ad6d82cbd92fc2157614183" />
 	</machine>
-	<machine name="Sargon Chess (Europe)" id="16992">
+	<machine name="Sargon Chess (Europe)" id="16992" cloneof="Sargon Chess (USA)">
 		<category>Games</category>
 		<description>Sargon Chess (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Sargon Chess (Europe).chd" sha1="de79986b70aa19c8427d55a153e8bb38399b0e42" />
+		<disk name="Sargon Chess (Europe).delta.chd" sha1="de79986b70aa19c8427d55a153e8bb38399b0e42" />
 	</machine>
 	<machine name="Sargon Chess (USA)" id="77618">
 		<category>Games</category>
@@ -10849,10 +10904,10 @@
 		<description>Self Selling Disc (USA)</description>
 		<disk name="Self Selling Disc (USA).chd" sha1="8c1b7d4f9eac35b51c7b856bba9605a8459b50d6" />
 	</machine>
-	<machine name="Self Selling Disc (USA) (v3.1) (Memorex)" id="112082">
+	<machine name="Self Selling Disc (USA) (v3.1) (Memorex)" id="112082" cloneof="Self Selling Disc (USA) (v3.1) (Philips)">
 		<category>Multimedia</category>
 		<description>Self Selling Disc (USA) (v3.1) (Memorex)</description>
-		<disk name="Self Selling Disc (USA) (v3.1) (Memorex).chd" sha1="dca2535f56b83fa098a65dc04abbdffd2cf1d43e" />
+		<disk name="Self Selling Disc (USA) (v3.1) (Memorex).delta.chd" sha1="dca2535f56b83fa098a65dc04abbdffd2cf1d43e" />
 	</machine>
 	<machine name="Self Selling Disc (USA) (v3.1) (Philips)" id="107753">
 		<category>Multimedia</category>
@@ -10895,6 +10950,11 @@
 		<year>1996</year>
 		<manufacturer>Philips</manufacturer>
 		<disk name="Shadoan (Europe).chd" sha1="4610c66623cf3b62b6cd1c46684eda7038a013b8" />
+	</machine>
+	<machine name="Shannon's Highlight City - Demo CD-i (Netherlands)" id="138119">
+		<category>Preproduction</category>
+		<description>Shannon's Highlight City: Demo CD-i (Netherlands)</description>
+		<disk name="Shannon's Highlight City - Demo CD-i (Netherlands).chd" sha1="89c7970b1a7d343217c991a3583a676baab8b2cf" />
 	</machine>
 	<machine name="Shaolin's Road (Europe) (En,Fr)" id="78857">
 		<category>Games</category>
@@ -11010,10 +11070,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Smithsonian Presents the Riches of Coins, The (USA).chd" sha1="ee5cba0dd5ccdb481c6cf90c50692729dd2e05e2" />
 	</machine>
-	<machine name="Smithsonian Presents, The - Stamps - Windows on the World (Europe)" id="79969">
+	<machine name="Smithsonian Presents, The - Stamps - Windows on the World (Europe)" id="79969" cloneof="Smithsonian Presents, The - Stamps - Windows on the World (USA)">
 		<category>Multimedia</category>
 		<description>Smithsonian Presents, The: Stamps: Windows on the World (Europe)</description>
-		<disk name="Smithsonian Presents, The - Stamps - Windows on the World (Europe).chd" sha1="912c7da59b5ad44e1c69d7ef57eb383e266e88d9" />
+		<disk name="Smithsonian Presents, The - Stamps - Windows on the World (Europe).delta.chd" sha1="912c7da59b5ad44e1c69d7ef57eb383e266e88d9" />
 	</machine>
 	<machine name="Smithsonian Presents, The - Stamps - Windows on the World (USA)" id="96004">
 		<category>Multimedia</category>
@@ -11066,12 +11126,12 @@
 		<description>Source Media Network: CD-i Demo Disc (USA)</description>
 		<disk name="Source Media Network - CD-i Demo Disc (USA).chd" sha1="e10458095924374fbdbb6d34b910693f9a15aa04" />
 	</machine>
-	<machine name="Space Ace (Europe)" id="16113">
+	<machine name="Space Ace (Europe)" id="16113" cloneof="Space Ace (USA)">
 		<category>Games</category>
 		<description>Space Ace (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Space Ace (Europe).chd" sha1="74fdcdaf3f9a14ea8c701b4ccabbc1268745d455" />
+		<disk name="Space Ace (Europe).delta.chd" sha1="74fdcdaf3f9a14ea8c701b4ccabbc1268745d455" />
 	</machine>
 	<machine name="Space Ace (Europe) (Beta) (1993-10-26)" id="127719">
 		<category>Preproduction</category>
@@ -11221,12 +11281,12 @@
 		<description>Sticks 'n' Fire: Stop That Train (Europe)</description>
 		<disk name="Sticks 'n' Fire - Stop That Train (Europe).chd" sha1="e2f55c484dc4fa74c93bbc2aeae6ae20e2dbb0c0" />
 	</machine>
-	<machine name="Stickybear Family Fun (Europe)" id="76810">
+	<machine name="Stickybear Family Fun (Europe)" id="76810" cloneof="Stickybear Family Fun (USA)">
 		<category>Educational</category>
 		<description>Stickybear Family Fun (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Stickybear Family Fun (Europe).chd" sha1="bd1b5e3e735c614f17fb0ba5cba0e530f964bf00" />
+		<disk name="Stickybear Family Fun (Europe).delta.chd" sha1="bd1b5e3e735c614f17fb0ba5cba0e530f964bf00" />
 	</machine>
 	<machine name="Stickybear Family Fun (USA)" id="91521">
 		<category>Educational</category>
@@ -11235,31 +11295,31 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Stickybear Family Fun (USA).chd" sha1="16ea7f44332eb2f21b7354bfe2554498a1837a38" />
 	</machine>
-	<machine name="Stickybear Math (USA) (En,Es)" id="88439">
+	<machine name="Stickybear Math (USA) (En,Es)" id="88439" cloneof="Stickybear Math (USA) (En,Es)">
 		<category>Educational</category>
 		<description>Stickybear Math (USA) (En,Es)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Stickybear Math (USA) (En,Es).chd" sha1="8c4a7db451cd2b9c6c6ed222cba66dd95be1af99" />
+		<disk name="Stickybear Math (USA) (En,Es).delta.chd" sha1="8c4a7db451cd2b9c6c6ed222cba66dd95be1af99" />
 	</machine>
-	<machine name="Stickybear Maths (Europe) (En,Es)" id="50859">
+	<machine name="Stickybear Maths (Europe) (En,Es)" id="50859" cloneof="Stickybear Math (USA) (En,Es)">
 		<category>Educational</category>
 		<description>Stickybear Maths (Europe) (En,Es)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Stickybear Maths (Europe) (En,Es).chd" sha1="a05dc9c83c2a6e69f170da48214e39a7676ad2ae" />
+		<disk name="Stickybear Maths (Europe) (En,Es).delta.chd" sha1="a05dc9c83c2a6e69f170da48214e39a7676ad2ae" />
 	</machine>
-	<machine name="Stickybear Preschool (Europe) (En,Es)" id="107155">
+	<machine name="Stickybear Preschool (Europe) (En,Es)" id="107155" cloneof="Stickybear Preschool (USA) (En,Es)">
 		<category>Educational</category>
 		<description>Stickybear Preschool (Europe) (En,Es)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Stickybear Preschool (Europe) (En,Es).chd" sha1="5a766b06c84e33dcad945dbc1cc1215a2eaf45f4" />
+		<disk name="Stickybear Preschool (Europe) (En,Es).delta.chd" sha1="5a766b06c84e33dcad945dbc1cc1215a2eaf45f4" />
 	</machine>
-	<machine name="Stickybear Preschool (Europe) (En,Es) (Beta) (1994-09-26)" id="83003">
+	<machine name="Stickybear Preschool (Europe) (En,Es) (Beta) (1994-09-26)" id="83003" cloneof="Stickybear Preschool (USA) (En,Es)">
 		<category>Preproduction</category>
 		<description>Stickybear Preschool (Europe) (En,Es) (Beta) (1994-09-26)</description>
-		<disk name="Stickybear Preschool (Europe) (En,Es) (Beta) (1994-09-26).chd" sha1="783a09c00fb9ddfd04daa11fa83a6274312450e1" />
+		<disk name="Stickybear Preschool (Europe) (En,Es) (Beta) (1994-09-26).delta.chd" sha1="783a09c00fb9ddfd04daa11fa83a6274312450e1" />
 	</machine>
 	<machine name="Stickybear Preschool (USA) (En,Es)" id="77034">
 		<category>Educational</category>
@@ -11268,10 +11328,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Stickybear Preschool (USA) (En,Es).chd" sha1="0bf05acec482975ef29d3d3156f810ec44f87aab" />
 	</machine>
-	<machine name="Stickybear Preschool (USA) (En,Es) (Beta) (1994-09-21)" id="64242">
+	<machine name="Stickybear Preschool (USA) (En,Es) (Beta) (1994-09-21)" id="64242" cloneof="Stickybear Preschool (USA) (En,Es)">
 		<category>Preproduction</category>
 		<description>Stickybear Preschool (USA) (En,Es) (Beta) (1994-09-21)</description>
-		<disk name="Stickybear Preschool (USA) (En,Es) (Beta) (1994-09-21).chd" sha1="b329db66a418861bc6b7eb0d33d21c1fbaf25b44" />
+		<disk name="Stickybear Preschool (USA) (En,Es) (Beta) (1994-09-21).delta.chd" sha1="b329db66a418861bc6b7eb0d33d21c1fbaf25b44" />
 	</machine>
 	<machine name="Stickybear Reading (USA, Europe) (En,Es)" id="83004">
 		<category>Educational</category>
@@ -11292,24 +11352,24 @@
 		<description>Stomach in Motion (Belgium)</description>
 		<disk name="Stomach in Motion (Belgium).chd" sha1="7a1d3213b690a371e81b7a6d93499ba378ece8c1" />
 	</machine>
-	<machine name="Story Machine - Magic Tales (Europe)" id="74664">
+	<machine name="Story Machine - Magic Tales (Europe)" id="74664" cloneof="Story Machine - Magic Tales (USA)">
 		<category>Educational</category>
 		<description>Story Machine: Magic Tales (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Story Machine - Magic Tales (Europe).chd" sha1="4c73330e7fb2d4a0e7eac5d7a396b18dcdb01bb8" />
+		<disk name="Story Machine - Magic Tales (Europe).delta.chd" sha1="4c73330e7fb2d4a0e7eac5d7a396b18dcdb01bb8" />
 	</machine>
 	<machine name="Story Machine - Magic Tales (USA)" id="74803">
 		<category>Educational</category>
 		<description>Story Machine: Magic Tales (USA)</description>
 		<disk name="Story Machine - Magic Tales (USA).chd" sha1="b38b23816a22ccac5e5941200447fedba3976684" />
 	</machine>
-	<machine name="Story Machine - Star Dreams (Europe)" id="107156">
+	<machine name="Story Machine - Star Dreams (Europe)" id="107156" cloneof="Story Machine - Star Dreams (USA)">
 		<category>Educational</category>
 		<description>Story Machine: Star Dreams (Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Story Machine - Star Dreams (Europe).chd" sha1="61e440c4b6a8612f2ee90fa30fa8d8c3861c13ce" />
+		<disk name="Story Machine - Star Dreams (Europe).delta.chd" sha1="61e440c4b6a8612f2ee90fa30fa8d8c3861c13ce" />
 	</machine>
 	<machine name="Story Machine - Star Dreams (USA)" id="82327">
 		<category>Educational</category>
@@ -11345,12 +11405,12 @@
 		<description>Stretch-Top System: Wasserbett-Information (Europe)</description>
 		<disk name="Stretch-Top System - Wasserbett-Information (Europe).chd" sha1="cb7db35fcec25319c01a8a4a32b5c5fb3c58b25b" />
 	</machine>
-	<machine name="Striker Pro (Europe)" id="16184">
+	<machine name="Striker Pro (Europe)" id="16184" cloneof="Striker Pro (USA)">
 		<category>Games</category>
 		<description>Striker Pro (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Striker Pro (Europe).chd" sha1="f68f0e06af39754caed6fb8407b0cd6880f7478c" />
+		<disk name="Striker Pro (Europe).delta.chd" sha1="f68f0e06af39754caed6fb8407b0cd6880f7478c" />
 	</machine>
 	<machine name="Striker Pro (USA)" id="64243">
 		<category>Games</category>
@@ -11430,12 +11490,12 @@
 		<description>SuperTest (Europe) (De,It) (Beta) (1995-04-11)</description>
 		<disk name="SuperTest (Europe) (De,It) (Beta) (1995-04-11).chd" sha1="6d77f885c2717c4f2616c678cac2e2bb9721d3fd" />
 	</machine>
-	<machine name="Surf City (Europe)" id="16178">
+	<machine name="Surf City (Europe)" id="16178" cloneof="Surf City (USA)">
 		<category>Games</category>
 		<description>Surf City (Europe)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Surf City (Europe).chd" sha1="8ba096203c5ccc6a7955e04962b9fb2160123dce" />
+		<disk name="Surf City (Europe).delta.chd" sha1="8ba096203c5ccc6a7955e04962b9fb2160123dce" />
 	</machine>
 	<machine name="Surf City (Europe) (Beta) (1994-05-30)" id="129590">
 		<category>Preproduction</category>
@@ -11489,10 +11549,10 @@
 		<description>Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt)</description>
 		<disk name="Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt).chd" sha1="bfc35ca17a3470f20e9fbc9d057a4d3f214c10ee" />
 	</machine>
-	<machine name="Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Beta) (1992-08-28)" id="75691">
+	<machine name="Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Beta) (1992-08-28)" id="75691" cloneof="Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt)">
 		<category>Preproduction</category>
 		<description>Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Beta) (1992-08-28)</description>
-		<disk name="Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Beta) (1992-08-28).chd" sha1="9a51c73da178192c4b9acd108926bca340c5d1d6" />
+		<disk name="Tangram (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Beta) (1992-08-28).delta.chd" sha1="9a51c73da178192c4b9acd108926bca340c5d1d6" />
 	</machine>
 	<machine name="Targeting for Performance (UK) (Disc 1)" id="88850">
 		<category>Multimedia</category>
@@ -11606,19 +11666,19 @@
 		<description>Test Reglamentacion Específico "C-C1" (Spain) (Proto) (1999-06-25)</description>
 		<disk name="Test Reglamentacion Especifico C-C1 (Spain) (Proto) (1999-06-25).chd" sha1="e9bfdb9765c30a99b1295d9719cf95c3bd8d3298" />
 	</machine>
-	<machine name="Tetris (Japan)" id="130078">
+	<machine name="Tetris (Japan)" id="130078" cloneof="Tetris (USA, Europe)">
 		<category>Games</category>
 		<description>Tetris (Japan)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Tetris (Japan).chd" sha1="229b450265be7557116381464bd641078fd9e220" />
+		<disk name="Tetris (Japan).delta.chd" sha1="229b450265be7557116381464bd641078fd9e220" />
 	</machine>
-	<machine name="Tetris (Japan) (Alt)" id="130079">
+	<machine name="Tetris (Japan) (Alt)" id="130079" cloneof="Tetris (USA, Europe)">
 		<category>Games</category>
 		<description>Tetris (Japan) (Alt)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Tetris (Japan) (Alt).chd" sha1="574f82d96f3f06f8c52f81a11e9a1e95a70a8315" />
+		<disk name="Tetris (Japan) (Alt).delta.chd" sha1="574f82d96f3f06f8c52f81a11e9a1e95a70a8315" />
 	</machine>
 	<machine name="Tetris (USA) (Beta) (1992-06-22)" id="120961">
 		<category>Preproduction</category>
@@ -11689,12 +11749,12 @@
 		<description>Thrombolyse dans Tous Ses États, La (France)</description>
 		<disk name="Thrombolyse dans Tous Ses Etats, La (France).chd" sha1="564809c4f7177b081ce677eb85290f4ead6f58b2" />
 	</machine>
-	<machine name="Thunder in Paradise (Europe) (Disc 1) (The Game)" id="16855">
+	<machine name="Thunder in Paradise (Europe) (Disc 1) (The Game)" id="16855" cloneof="Thunder in Paradise (USA) (Disc 1) (The Game)">
 		<category>Games</category>
 		<description>Thunder in Paradise (Europe) (Disc 1) (The Game)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Thunder in Paradise (Europe) (Disc 1) (The Game).chd" sha1="b5fce8515b52a77148d81306832354ff6067b05b" />
+		<disk name="Thunder in Paradise (Europe) (Disc 1) (The Game).delta.chd" sha1="b5fce8515b52a77148d81306832354ff6067b05b" />
 	</machine>
 	<machine name="Thunder in Paradise (Germany)" id="47162">
 		<category>Games</category>
@@ -11834,29 +11894,29 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Time Life Presente - La Photographie 24 x 36 mm (France).chd" sha1="f51047ada4ae71a7fd2f108907b10e59e189ede2" />
 	</machine>
-	<machine name="Time Life Presents - 35mm Photography (Europe)" id="74161">
+	<machine name="Time Life Presents - 35mm Photography (Europe)" id="74161" cloneof="Time Life Presents - 35mm Photography (USA)">
 		<category>Multimedia</category>
 		<description>Time Life Presents: 35mm Photography (Europe)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Time Life Presents - 35mm Photography (Europe).chd" sha1="c7f75a796db010bfe7803211666c9ec14a0e5620" />
+		<disk name="Time Life Presents - 35mm Photography (Europe).delta.chd" sha1="c7f75a796db010bfe7803211666c9ec14a0e5620" />
 	</machine>
-	<machine name="Time Life Presents - 35mm Photography (USA)" id="72902">
+	<machine name="Time Life Presents - 35mm Photography (USA)" id="72902" cloneof="Time Life Presents - 35mm Photography (USA)">
 		<category>Multimedia</category>
 		<description>Time Life Presents: 35mm Photography (USA)</description>
 		<year>1991</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Time Life Presents - 35mm Photography (USA).chd" sha1="097430a8b5ea14a1b0929835e2b44c66eb00425a" />
+		<disk name="Time Life Presents - 35mm Photography (USA).delta.chd" sha1="097430a8b5ea14a1b0929835e2b44c66eb00425a" />
 	</machine>
-	<machine name="Time Life Presents - 35mm Photography (USA) (Alt)" id="72903">
+	<machine name="Time Life Presents - 35mm Photography (USA) (Alt)" id="72903" cloneof="Time Life Presents - 35mm Photography (USA)">
 		<category>Multimedia</category>
 		<description>Time Life Presents: 35mm Photography (USA) (Alt)</description>
-		<disk name="Time Life Presents - 35mm Photography (USA) (Alt).chd" sha1="50d0966db6bc633eab6d85827ed3be4c4d2c772f" />
+		<disk name="Time Life Presents - 35mm Photography (USA) (Alt).delta.chd" sha1="50d0966db6bc633eab6d85827ed3be4c4d2c772f" />
 	</machine>
-	<machine name="Time-Life Astrology (USA)" id="81659">
+	<machine name="Time-Life Astrology (USA)" id="81659" cloneof="Time-Life Astrology (USA, Europe)">
 		<category>Multimedia</category>
 		<description>Time-Life Astrology (USA)</description>
-		<disk name="Time-Life Astrology (USA).chd" sha1="54cce955081944677be79a6d0f5bba7addc1a6ed" />
+		<disk name="Time-Life Astrology (USA).delta.chd" sha1="54cce955081944677be79a6d0f5bba7addc1a6ed" />
 	</machine>
 	<machine name="Time-Life Astrology (USA, Europe)" id="77904">
 		<category>Multimedia</category>
@@ -12024,17 +12084,17 @@
 		<description>Trésors du Smithsonian (France)</description>
 		<disk name="Tresors du Smithsonian (France).chd" sha1="685b000ba85d95fe52a361c4e5961f3da66bee5d" />
 	</machine>
-	<machine name="TR-I - No World Order (Europe)" id="75039">
+	<machine name="TR-I - No World Order (Europe)" id="75039" cloneof="TR-I - No World Order (USA)">
 		<category>Multimedia</category>
 		<description>TR-I: No World Order (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="TR-I - No World Order (Europe).chd" sha1="05a1e46c7aeb55359deafb3e856fbecf05e79fda" />
+		<disk name="TR-I - No World Order (Europe).delta.chd" sha1="05a1e46c7aeb55359deafb3e856fbecf05e79fda" />
 	</machine>
-	<machine name="TR-I - No World Order (Japan)" id="105261">
+	<machine name="TR-I - No World Order (Japan)" id="105261" cloneof="TR-I - No World Order (USA)">
 		<category>Multimedia</category>
 		<description>TR-I: No World Order (Japan)</description>
-		<disk name="TR-I - No World Order (Japan).chd" sha1="c4c68da8699218b129b2ba310d11310c95331e89" />
+		<disk name="TR-I - No World Order (Japan).delta.chd" sha1="c4c68da8699218b129b2ba310d11310c95331e89" />
 	</machine>
 	<machine name="TR-I - No World Order (USA)" id="73320">
 		<category>Multimedia</category>
@@ -12043,10 +12103,10 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="TR-I - No World Order (USA).chd" sha1="4a522e4401132a0f8ee5fb5879c0d21f18263960" />
 	</machine>
-	<machine name="TR-I - No World Order (USA) (Beta) (1993-06-22)" id="77017">
+	<machine name="TR-I - No World Order (USA) (Beta) (1993-06-22)" id="77017" cloneof="TR-I - No World Order (USA)">
 		<category>Preproduction</category>
 		<description>TR-I: No World Order (USA) (Beta) (1993-06-22)</description>
-		<disk name="TR-I - No World Order (USA) (Beta) (1993-06-22).chd" sha1="58bd897ae077aac4c87de33f5764919ace52e92e" />
+		<disk name="TR-I - No World Order (USA) (Beta) (1993-06-22).delta.chd" sha1="58bd897ae077aac4c87de33f5764919ace52e92e" />
 	</machine>
 	<machine name="Triatec IDP (France)" id="88858">
 		<category>Multimedia</category>
@@ -12063,12 +12123,17 @@
 		<description>TV Interactief: Site Seeing in Digitaal Eindhoven (Netherlands)</description>
 		<disk name="TV Interactief - Site Seeing in Digitaal Eindhoven (Netherlands).chd" sha1="dab6573e46a6c639692bbe66c6ba9cfa4ce17510" />
 	</machine>
-	<machine name="TV Interactief - Site Seeing in Digitaal Eindhoven (Netherlands) (Rev 1)" id="101478">
+	<machine name="TV Interactief - Site Seeing in Digitaal Eindhoven (Netherlands) (Rev 1)" id="101478" cloneof="TV Interactief - Site Seeing in Digitaal Eindhoven (Netherlands)">
 		<category>Multimedia</category>
 		<description>TV Interactief: Site Seeing in Digitaal Eindhoven (Netherlands) (Rev 1)</description>
 		<year>1997</year>
 		<manufacturer>TV-Tokyo</manufacturer>
-		<disk name="TV Interactief - Site Seeing in Digitaal Eindhoven (Netherlands) (Rev 1).chd" sha1="103b9dd044d6a99a8ede3124f1c13ffad7707ed5" />
+		<disk name="TV Interactief - Site Seeing in Digitaal Eindhoven (Netherlands) (Rev 1).delta.chd" sha1="103b9dd044d6a99a8ede3124f1c13ffad7707ed5" />
+	</machine>
+	<machine name="U2 - Zoo TV (USA) (Proto) (1992-10-13)" id="138333">
+		<category>Preproduction</category>
+		<description>U2: Zoo TV (USA) (Proto) (1992-10-13)</description>
+		<disk name="U2 - Zoo TV (USA) (Proto) (1992-10-13).chd" sha1="97b3338413c931f702faf2f9f4add95789c46f2a" />
 	</machine>
 	<machine name="UEFA Champions League (Europe) (Demo)" id="96125">
 		<category>Demos</category>
@@ -12123,12 +12188,12 @@
 		<manufacturer>SKC Limited</manufacturer>
 		<disk name="Ulihamkke Bulleoyo - Jayeongwa Hamkke (Korea).chd" sha1="64e69cd4fc4c71d8cdddd65465da2646a3cb434a" />
 	</machine>
-	<machine name="Ultimate Noah's Ark, The (UK)" id="73855">
+	<machine name="Ultimate Noah's Ark, The (UK)" id="73855" cloneof="Ultimate Noah's Ark, The (USA)">
 		<category>Games</category>
 		<description>Ultimate Noah's Ark, The (UK)</description>
 		<year>1994</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Ultimate Noah's Ark, The (UK).chd" sha1="7b0c3e484d2bdec39bebdfe9d3fa03abab4e7a6f" />
+		<disk name="Ultimate Noah's Ark, The (UK).delta.chd" sha1="7b0c3e484d2bdec39bebdfe9d3fa03abab4e7a6f" />
 	</machine>
 	<machine name="Ultimate Noah's Ark, The (USA)" id="81381">
 		<category>Games</category>
@@ -12318,15 +12383,15 @@
 		<description>Vapro: Transport von Stoffen 1 / Transport de Matériaux 1 (Netherlands) (Fr,De)</description>
 		<disk name="Vapro - Transport von Stoffen 1 &amp; Transport de Materiaux 1 (Netherlands) (Fr,De).chd" sha1="dbf4983de313bfcb4d9c75132e3b1ed459acad45" />
 	</machine>
-	<machine name="Vegas Girls (Europe)" id="81374">
+	<machine name="Vegas Girls (Europe)" id="81374" cloneof="Vegas Girls (Europe)">
 		<category>Games</category>
 		<description>Vegas Girls (Europe)</description>
-		<disk name="Vegas Girls (Europe).chd" sha1="f88884ef7c384fb5e9db14814e441e58ec818788" />
+		<disk name="Vegas Girls (Europe).delta.chd" sha1="f88884ef7c384fb5e9db14814e441e58ec818788" />
 	</machine>
-	<machine name="Vegas Girls (Europe) (Alt)" id="83725">
+	<machine name="Vegas Girls (Europe) (Alt)" id="83725" cloneof="Vegas Girls (Europe)">
 		<category>Games</category>
 		<description>Vegas Girls (Europe) (Alt)</description>
-		<disk name="Vegas Girls (Europe) (Alt).chd" sha1="a9b1f01c2a941de81d1847471a2b2139cca94132" />
+		<disk name="Vegas Girls (Europe) (Alt).delta.chd" sha1="a9b1f01c2a941de81d1847471a2b2139cca94132" />
 	</machine>
 	<machine name="Verhalen Toverdoos - Magische Vertellingen (Netherlands)" id="82991">
 		<category>Multimedia</category>
@@ -12379,12 +12444,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Video Speedway - Grand Prix (France).chd" sha1="2571007ed6480ac61087abbdf0d35e466a39a7d1" />
 	</machine>
-	<machine name="Video Speedway - The Ultimate Racing Experience (Europe)" id="29717">
+	<machine name="Video Speedway - The Ultimate Racing Experience (Europe)" id="29717" cloneof="Video Speedway - The Ultimate Racing Experience (USA)">
 		<category>Games</category>
 		<description>Video Speedway: The Ultimate Racing Experience (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Video Speedway - The Ultimate Racing Experience (Europe).chd" sha1="e21f86210f18938f0c4b995d6ad68dba2429bda4" />
+		<disk name="Video Speedway - The Ultimate Racing Experience (Europe).delta.chd" sha1="e21f86210f18938f0c4b995d6ad68dba2429bda4" />
 	</machine>
 	<machine name="Video Speedway - The Ultimate Racing Experience (USA)" id="46992">
 		<category>Games</category>
@@ -12420,12 +12485,12 @@
 		<description>Visit to Sesame Street, A: Letters (USA)</description>
 		<disk name="Visit to Sesame Street, A - Letters (USA).chd" sha1="f50113d87f9118d789a09ee5355a881c7ac8172c" />
 	</machine>
-	<machine name="Visit to Sesame Street, A - Letters (USA, Europe) (Rev 1)" id="35059">
+	<machine name="Visit to Sesame Street, A - Letters (USA, Europe) (Rev 1)" id="35059" cloneof="Visit to Sesame Street, A - Letters (USA)">
 		<category>Educational</category>
 		<description>Visit to Sesame Street, A: Letters (USA, Europe) (Rev 1)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Visit to Sesame Street, A - Letters (USA, Europe) (Rev 1).chd" sha1="c36d382bdaf13ea4dbd455d5934d2f30066b7282" />
+		<disk name="Visit to Sesame Street, A - Letters (USA, Europe) (Rev 1).delta.chd" sha1="c36d382bdaf13ea4dbd455d5934d2f30066b7282" />
 	</machine>
 	<machine name="Visit to Sesame Street, A - Numbers (USA)" id="72885">
 		<category>Educational</category>
@@ -12434,17 +12499,17 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Visit to Sesame Street, A - Numbers (USA).chd" sha1="58b6a508852ba661e2a42b02d5c3492c496f063a" />
 	</machine>
-	<machine name="Visit to Sesame Street, A - Numbers (USA, Europe)" id="75824">
+	<machine name="Visit to Sesame Street, A - Numbers (USA, Europe)" id="75824" cloneof="Visit to Sesame Street, A - Numbers (USA)">
 		<category>Educational</category>
 		<description>Visit to Sesame Street, A: Numbers (USA, Europe)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Visit to Sesame Street, A - Numbers (USA, Europe).chd" sha1="d06900b7aee967ee2f92ae27dda7dad0c819bf7a" />
+		<disk name="Visit to Sesame Street, A - Numbers (USA, Europe).delta.chd" sha1="d06900b7aee967ee2f92ae27dda7dad0c819bf7a" />
 	</machine>
-	<machine name="Visit to the Valley of Puebla and the Amparo Museum, A (Europe) (En,Fr,De,Es)" id="76168">
+	<machine name="Visit to the Valley of Puebla and the Amparo Museum, A (Europe) (En,Fr,De,Es)" id="76168" cloneof="Visit to the Valley of Puebla and the Amparo Museum, A (USA) (En,Fr,De,Es)">
 		<category>Multimedia</category>
 		<description>Visit to the Valley of Puebla and the Amparo Museum, A (Europe) (En,Fr,De,Es)</description>
-		<disk name="Visit to the Valley of Puebla and the Amparo Museum, A (Europe) (En,Fr,De,Es).chd" sha1="47aa43a6326ae67d4cc225ed2fd6b14525fe7719" />
+		<disk name="Visit to the Valley of Puebla and the Amparo Museum, A (Europe) (En,Fr,De,Es).delta.chd" sha1="47aa43a6326ae67d4cc225ed2fd6b14525fe7719" />
 	</machine>
 	<machine name="Visit to the Valley of Puebla and the Amparo Museum, A (USA) (En,Fr,De,Es)" id="95987">
 		<category>Multimedia</category>
@@ -12849,12 +12914,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Voyeur (USA).chd" sha1="557e81e664fd11830fcfedb55f2b9326f24bba1c" />
 	</machine>
-	<machine name="Voyeur (USA) (Rev 1)" id="74532">
+	<machine name="Voyeur (USA) (Rev 1)" id="74532" cloneof="Voyeur (USA)">
 		<category>Games</category>
 		<description>Voyeur (USA) (Rev 1)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Voyeur (USA) (Rev 1).chd" sha1="90b55ad48003bb20a292d00f680b7865252302b8" />
+		<disk name="Voyeur (USA) (Rev 1).delta.chd" sha1="90b55ad48003bb20a292d00f680b7865252302b8" />
 	</machine>
 	<machine name="Voyeur (USA) (Rev 1) (Alt)" id="93284">
 		<category>Games</category>
@@ -12863,12 +12928,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Voyeur (USA) (Rev 1) (Alt).chd" sha1="a93dff003441435bb6062c6c38a71cb9ad0f22b1" />
 	</machine>
-	<machine name="Voyeur ...Don't Get Caught (Europe)" id="16098">
+	<machine name="Voyeur ...Don't Get Caught (Europe)" id="16098" cloneof="Voyeur (USA)">
 		<category>Games</category>
 		<description>Voyeur ...Don't Get Caught (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Voyeur ...Don't Get Caught (Europe).chd" sha1="659c4da10c7b9c50aa9fdbf8800346dbb3b7f5a1" />
+		<disk name="Voyeur ...Don't Get Caught (Europe).delta.chd" sha1="659c4da10c7b9c50aa9fdbf8800346dbb3b7f5a1" />
 	</machine>
 	<machine name="Voyeur ...Lass Dich Nicht Erwischen! (Germany)" id="46995">
 		<category>Games</category>
@@ -12877,12 +12942,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Voyeur ...Lass Dich Nicht Erwischen! (Germany).chd" sha1="dcf7830dea60bf5ba82e1372cb7fdee4d1fd9061" />
 	</machine>
-	<machine name="Wacky World of Miniature Golf with Eugene Levy, The (Europe)" id="82992">
+	<machine name="Wacky World of Miniature Golf with Eugene Levy, The (Europe)" id="82992" cloneof="Wacky World of Miniature Golf with Eugene Levy, The (USA)">
 		<category>Games</category>
 		<description>Wacky World of Miniature Golf with Eugene Levy, The (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Wacky World of Miniature Golf with Eugene Levy, The (Europe).chd" sha1="4facb2fdcd1864f55ffee3bb3a466e0f0d746f35" />
+		<disk name="Wacky World of Miniature Golf with Eugene Levy, The (Europe).delta.chd" sha1="4facb2fdcd1864f55ffee3bb3a466e0f0d746f35" />
 	</machine>
 	<machine name="Wacky World of Miniature Golf with Eugene Levy, The (USA)" id="42541">
 		<category>Games</category>
@@ -13002,12 +13067,12 @@
 		<description>What's That Bird? Britain and Europe (Europe) (En,Fr,De,Es,It) (Rev 2)</description>
 		<disk name="What's That Bird Britain and Europe (Europe) (En,Fr,De,Es,It) (Rev 2).chd" sha1="8f923555252ee8804149b15da99e5cf4c57f77ea" />
 	</machine>
-	<machine name="Who Shot Johnny Rock (Europe)" id="16121">
+	<machine name="Who Shot Johnny Rock (Europe)" id="16121" cloneof="Who Shot Johnny Rock (USA)">
 		<category>Games</category>
 		<description>Who Shot Johnny Rock? (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Who Shot Johnny Rock (Europe).chd" sha1="7c3f3543a42859c460190158f33c073215b1baed" />
+		<disk name="Who Shot Johnny Rock (Europe).delta.chd" sha1="7c3f3543a42859c460190158f33c073215b1baed" />
 	</machine>
 	<machine name="Who Shot Johnny Rock (Europe) (Beta) (1995-04-24)" id="83001">
 		<category>Preproduction</category>
@@ -13222,12 +13287,12 @@
 		<manufacturer>Philips</manufacturer>
 		<disk name="Zelda - Der Zauberstab von Gamelon (Germany).chd" sha1="d20b084411a82663637aa5af91e47adce5ce9b66" />
 	</machine>
-	<machine name="Zelda - The Wand of Gamelon (Europe)" id="52287">
+	<machine name="Zelda - The Wand of Gamelon (Europe)" id="52287" cloneof="Zelda - The Wand of Gamelon (USA)">
 		<category>Games</category>
 		<description>Zelda: The Wand of Gamelon (Europe)</description>
 		<year>1993</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Zelda - The Wand of Gamelon (Europe).chd" sha1="7f5c63de1ccb5db792ac8d09a7bf2bfd33a230d2" />
+		<disk name="Zelda - The Wand of Gamelon (Europe).delta.chd" sha1="7f5c63de1ccb5db792ac8d09a7bf2bfd33a230d2" />
 	</machine>
 	<machine name="Zelda - The Wand of Gamelon (France)" id="67978">
 		<category>Games</category>
@@ -13254,6 +13319,11 @@
 		<category>Preproduction</category>
 		<description>Zelda's Adventure (USA) (Beta) (1994-07-27)</description>
 		<disk name="Zelda's Adventure (USA) (Beta) (1994-07-27).chd" sha1="a55a794c2e3371a3724e020dbf96c9d68cf7a9b0" />
+	</machine>
+	<machine name="Zeneca - Quaeritur Quest (Europe)" id="138334">
+		<category>Multimedia</category>
+		<description>Zeneca: Quaeritur Quest (Europe)</description>
+		<disk name="Zeneca - Quaeritur Quest (Europe).chd" sha1="b9dd7263f13dc39feb46b62734dc1f6271751fbd" />
 	</machine>
 	<machine name="Zeneca Pharmaceuticals Group - Experts in Anti-Infectives - Pathogen Pursuit - An Interactive Medical Program (USA)" id="84713">
 		<category>Educational</category>
@@ -13311,12 +13381,12 @@
 		<description>Zombie Dinos from Planet Zeltoid (USA)</description>
 		<disk name="Zombie Dinos from Planet Zeltoid (USA).chd" sha1="1807aea6194fe93e9c15ca28ec077c9f39962062" />
 	</machine>
-	<machine name="Zombie Dinos from Planet Zeltoid (USA, Europe) (Rev 1)" id="70254">
+	<machine name="Zombie Dinos from Planet Zeltoid (USA, Europe) (Rev 1)" id="70254" cloneof="Zombie Dinos from Planet Zeltoid (USA)">
 		<category>Games</category>
 		<description>Zombie Dinos from Planet Zeltoid (USA, Europe) (Rev 1)</description>
 		<year>1992</year>
 		<manufacturer>Philips</manufacturer>
-		<disk name="Zombie Dinos from Planet Zeltoid (USA, Europe) (Rev 1).chd" sha1="793dbadd21e2284885fe3cf9a0bef8d5da3c5a06" />
+		<disk name="Zombie Dinos from Planet Zeltoid (USA, Europe) (Rev 1).delta.chd" sha1="793dbadd21e2284885fe3cf9a0bef8d5da3c5a06" />
 	</machine>
 	<machine name="Zombie Dinos van de Planeet Zeltoid (Netherlands)" id="76627">
 		<category>Games</category>

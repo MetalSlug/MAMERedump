@@ -133,23 +133,23 @@ NEC - PC-98 series|2026-11-26|143|2|32 GB|17 GB|17 GB (2)
 **NEC - PC-FX**|2026-10-23|79|0|44 GB|30 GB|
 Nintendo - GameCube|2026-11-26|2021|1|2,68 TB|1,49 TB|
 Nintendo - Wii|2026-11-26|3781|1|16,28 TB|5,89 TB|
-Philips - CD-i|2026-11-26|2419|24|1,20 TB|730 GB|687 GB (174)
+Philips - CD-i|2026-11-26|2433|10|1,21 TB|732 GB|690 GB (174)
 Photo CD|2026-11-26|250|72|98 GB|47 GB|47 GB (8)
 Sega - Dreamcast|2026-11-27|1517|4|1,59 TB|613 GB|560 GB (224)
 **Sega - Mega-CD - Sega CD**|2026-11-23|549|0|237 GB|127 GB|
 **Sega - Prologue 21 Multimedia Karaoke System**|2026-10-23|30|0|19 GB|17 GB|
-Sega - Saturn|2026-11-25|2451|13|1 TB|615 GB|
+Sega - Saturn|2026-11-25|2452|12|1 TB|615 GB|
 Sharp - X68000|2026-11-01|30|2|12 GB|6 GB|
 **SNK - Neo Geo CD**|2026-11-16|113|0|60 GB|31 GB|28 GB (9)
 Sony - PlayStation 2|2026-11-27|11841|5|25,63 TB|15,46 TB|9,83 TB (4863)
 *Sony - PlayStation 3 (Decrypted)*|2026-03-16|298|4183|2,29 TB|1,97 TB|1,09 TB (183)
-Sony - PlayStation Portable|2026-11-19|3512|34|3,07 TB|2,08 TB|1,45 TB (1626)
+Sony - PlayStation Portable|2026-11-19|3539|7|3,10 TB|2,10 TB|1,47 TB (1626)
 Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 **Tomy - Kiss-Site**|2026-10-23|30|0|3 GB|3 GB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||98746|20227|126,14 TB|89,73 TB|82,39 TB (7397)
+Total||98788|20185|126,18 TB|89,76 TB|82,42 TB (7397)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
