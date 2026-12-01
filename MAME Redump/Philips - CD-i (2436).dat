@@ -3,7 +3,7 @@
 <datafile>
 	<header>
 		<name>Philips - CD-i</name>
-		<description>MAME Redump - Philips - CD-i - Datfile (2443) (2026-11-26 01-29-34)</description>
+		<description>MAME Redump - Philips - CD-i - Datfile (2445) (2026-11-29 22-10-23)</description>
 		<version>0.290</version>
 		<date>2026-11-29</date>
 		<author>MAME Redump</author>
@@ -8310,6 +8310,20 @@
 		<description>Louis Armstrong: An American Songbook (USA) (Beta)</description>
 		<disk name="Louis Armstrong - An American Songbook (USA) (Beta).chd" sha1="86fd697ef84fe4902cbeea6c87a56493f773a54e" />
 	</machine>
+	<machine name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 1)" id="140664">
+		<category>Multimedia</category>
+		<description>Loving for a Lifetime: Sex, Lust und Leben (Germany) (Disc 1)</description>
+		<year>1994</year>
+		<manufacturer>Extraware ~ Interlance ~ Meteor Film</manufacturer>
+		<disk name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 1).chd" sha1="c46f6f651c366a2d5360e8ebdba50df3c356b7c5" />
+	</machine>
+	<machine name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 2)" id="140665">
+		<category>Multimedia</category>
+		<description>Loving for a Lifetime: Sex, Lust und Leben (Germany) (Disc 2)</description>
+		<year>1994</year>
+		<manufacturer>Extraware ~ Interlance ~ Meteor Film</manufacturer>
+		<disk name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 2).chd" sha1="0db5da24cac76bd4450712366d86ff0126c22a86" />
+	</machine>
 	<machine name="Loving for a Lifetime (Europe) (Disc 1)" id="93646">
 		<category>Multimedia</category>
 		<description>Loving for a Lifetime (Europe) (Disc 1)</description>
@@ -11960,6 +11974,11 @@
 		<category>Games</category>
 		<description>Titan (USA) (Proto) (1989-10-23)</description>
 		<disk name="Titan (USA) (Proto) (1989-10-23).chd" sha1="a4cfd3f59cd9fb5ecf814b87853721a3267d9085" />
+	</machine>
+	<machine name="Titan (USA) (Proto) (1989-10-23) (Fixed Dump)" id="138331">
+		<category>Preproduction</category>
+		<description>Titan (USA) (Proto) (1989-10-23) (Fixed Dump)</description>
+		<disk name="Titan (USA) (Proto) (1989-10-23) (Fixed Dump).chd" sha1="7cdc448ffece47f91e27b5f3fbaea04a7230d9de" />
 	</machine>
 	<machine name="Titanic - An Interactive Exploration (USA)" id="60440">
 		<category>Multimedia</category>

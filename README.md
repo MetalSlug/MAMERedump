@@ -95,7 +95,7 @@ Following Sets contains ISO Files
 |---------------------------------------------------|----------|------------------------|-----------|-------|-----------|-----------|
 **3DO Interactive Multiplayer**|2026-11-25|669|0|321 GB|188 GB|156 GB (123)
 **Acorn - Archimedes**|2026-11-15|79|0|32 GB|16 GB|
-Apple - Macintosh|2026-11-26|1179|357|928 GB|651 GB|621 GB (31)
+Apple - Macintosh|2026-11-26|1343|193|1,01 TB|722 GB|693 GB (31)
 **Apple - Pippin**|2026-11-26|34|0|16 GB|6 GB|
 **Arcade - Funworld - Photo Play**|2026-10-23|17|0|10 GB|5 GB|
 **Arcade - Incredible Technologies - Eagle**|2026-10-23|7|0|4 GB|3 GB|
@@ -131,9 +131,9 @@ IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|
 **NEC - PC-88 series**|2026-10-23|4|0|2 GB|842 MB|555 MB (1)
 NEC - PC-98 series|2026-11-26|143|2|32 GB|17 GB|17 GB (2)
 **NEC - PC-FX**|2026-10-23|79|0|44 GB|30 GB|
-Nintendo - GameCube|2026-11-26|2021|1|2,68 TB|1,49 TB|
+**Nintendo - GameCube**|2026-11-26|2022|0|2,68 TB|1,49 TB|
 Nintendo - Wii|2026-11-26|3781|1|16,28 TB|5,89 TB|
-Philips - CD-i|2026-11-26|2433|10|1,21 TB|732 GB|690 GB (174)
+Philips - CD-i|2026-11-29|2436|9|1,21 TB|733 GB|691 GB (174)
 Photo CD|2026-11-26|250|72|98 GB|47 GB|47 GB (8)
 Sega - Dreamcast|2026-11-27|1517|4|1,59 TB|613 GB|560 GB (224)
 **Sega - Mega-CD - Sega CD**|2026-11-23|549|0|237 GB|127 GB|
@@ -149,7 +149,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||98788|20185|126,18 TB|89,76 TB|82,42 TB (7397)
+Total||98956|20019|126,28 TB|89,83 TB|82,49 TB (7397)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -203,7 +203,7 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 **NEC - PC Engine CD & TurboGrafx CD**|2|157|279|34 GB|62 GB
 **NEC - PC-FX**|4|70|1|25 GB|408 MB
 **Nintendo - GameCube**|0|83|500|74 GB|680 GB
-**Philips - CD-i**|6|79|587|23 GB|143 GB
+**Philips - CD-i**|6|77|589|22 GB|144 GB
 **Sega - Dreamcast**|476|820|903|328 GB|386 GB
 **Sega - Mega-CD - Sega CD**|3|482|464|101 GB|109 GB
 **Sega - Saturn**|10|322|270|82 GB|74 GB
@@ -215,4 +215,4 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 ~VM Labs - NUON~|0|0|4||3 GB
 ~VTech - V.Flash & V.Smile Pro~|0|0|9||2 GB
 ~ZAPiT Games - Game Wave Family Entertainment System~|0|0|15||46 GB
-Total|2381|4753|4882|1,26 TB|3,43 TB
+Total|2381|4751|4884|1,26 TB|3,43 TB
