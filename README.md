@@ -95,7 +95,7 @@ Following Sets contains ISO Files
 |---------------------------------------------------|----------|------------------------|-----------|-------|-----------|-----------|
 **3DO Interactive Multiplayer**|2026-11-25|669|0|321 GB|188 GB|156 GB (123)
 **Acorn - Archimedes**|2026-11-15|79|0|32 GB|16 GB|
-Apple - Macintosh|2026-11-26|1343|193|1,01 TB|722 GB|693 GB (31)
+Apple - Macintosh|2026-11-26|1346|190|1,03 TB|742 GB|713 GB (31)
 **Apple - Pippin**|2026-11-26|34|0|16 GB|6 GB|
 **Arcade - Funworld - Photo Play**|2026-10-23|17|0|10 GB|5 GB|
 **Arcade - Incredible Technologies - Eagle**|2026-10-23|7|0|4 GB|3 GB|
@@ -149,7 +149,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||98956|20019|126,28 TB|89,83 TB|82,45 TB (7491)
+Total||98959|20016|126,30 TB|89,85 TB|82,47 TB (7491)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -182,7 +182,7 @@ Total|3057|7591|710 GB|1,79 TB
 |TOSEC ISO|Missing|Exclusive|Matched|Exclusive Size|Matched Size|
 |---------|-------|---------|-------|--------------|------------|
 **3DO Interactive Multiplayer**|9|637|33|155 GB|6 GB
-Acorn - Archimedes|0|8|0|3 GB|
+**Acorn - Archimedes**|0|1|7|323 MB|2 GB
 **Apple - Macintosh**|21|38|1|51 GB|129 MB
 Apple - Pippin|0|14|0|2 GB|
 ~Arcade - Incredible Technologies - Eagle~|0|0|1||269 MB
@@ -215,4 +215,4 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 ~VM Labs - NUON~|0|0|4||3 GB
 ~VTech - V.Flash & V.Smile Pro~|0|0|9||2 GB
 ~ZAPiT Games - Game Wave Family Entertainment System~|0|0|15||46 GB
-Total|2380|4741|4895|1,26 TB|3,43 TB
+Total|2380|4734|4902|1,26 TB|3,44 TB
