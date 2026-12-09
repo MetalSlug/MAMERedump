@@ -122,7 +122,7 @@ Fujitsu - FM Towns series|2026-11-15|947|2|300 GB|136 GB|136 GB (2)
 **Handheld - Mattel - Fisher-Price iXL**|2026-10-23|26|0|3 GB|2 GB|2 GB (2)
 Handheld - Microsoft - Pocket PC|2026-11-24|80|2|15 GB|12 GB|
 Handheld - Palm OS|2026-11-15|159|3|19 GB|14 GB|
-IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|
+IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|56,08 TB (94)
 **Mattel - HyperScan**|2026-11-20|8|0|1 GB|505 MB|294 MB (3)
 **Memorex - Visual Information System**|2026-10-23|72|0|17 GB|8 GB|8 GB (1)
 ~~Microsoft - Xbox 360~~|2026-11-26|0|3747|||
@@ -149,7 +149,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||98956|20019|126,28 TB|89,83 TB|82,49 TB (7397)
+Total||98956|20019|126,28 TB|89,83 TB|82,45 TB (7491)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -161,7 +161,7 @@ Apple - Macintosh|20|0|3 GB|
 **Commodore - Amiga CD32**|6|126|993 MB|11 GB
 **Commodore - Amiga CDTV**|20|112|4 GB|11 GB
 **Fujitsu - FM Towns series**|25|944|6 GB|137 GB
-**IBM - PC compatible**|308|308|61 GB|63 GB
+**IBM - PC compatible**|306|310|60 GB|64 GB
 **NEC - PC Engine CD & TurboGrafx CD**|481|23|103 GB|4 GB
 ~NEC - PC-88 series~|0|4||842 MB
 **NEC - PC-98 series**|112|181|24 GB|26 GB
@@ -176,7 +176,7 @@ Apple - Macintosh|20|0|3 GB|
 ~Tomy - Kiss-Site~|0|30||3 GB
 ~VM Labs - NUON~|0|8||5 GB
 ~VTech - V.Flash & V.Smile Pro~|0|33||6 GB
-Total|3059|7589|711 GB|1,79 TB
+Total|3057|7591|710 GB|1,79 TB
 
 
 |TOSEC ISO|Missing|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -197,7 +197,7 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 **Commodore - Amiga CD32**|4|498|85|46 GB|3 GB
 **Commodore - Amiga CDTV**|3|166|50|20 GB|7 GB
 **Fujitsu - FM Towns series**|0|28|2|5 GB|49 MB
-**IBM - PC compatible**|1478|127|357|34 GB|653 GB
+**IBM - PC compatible**|1477|117|368|32 GB|656 GB
 ~Mattel - HyperScan~|0|0|7||396 MB
 **Memorex - Visual Information System**|0|19|48|2 GB|6 GB
 **NEC - PC Engine CD & TurboGrafx CD**|2|157|279|34 GB|62 GB
@@ -215,4 +215,4 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 ~VM Labs - NUON~|0|0|4||3 GB
 ~VTech - V.Flash & V.Smile Pro~|0|0|9||2 GB
 ~ZAPiT Games - Game Wave Family Entertainment System~|0|0|15||46 GB
-Total|2381|4751|4884|1,26 TB|3,43 TB
+Total|2380|4741|4895|1,26 TB|3,43 TB
