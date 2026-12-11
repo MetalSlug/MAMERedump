@@ -1,0 +1,2387 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>MAME CHD</name>
+		<description>MAME Redump - MAME CHD</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="agro\agro">
+		<category>Games</category>
+		<description>agro\agro</description>
+		<disk name="agro\agro.chd" sha1="edf27fd243944c0ff1468b532874f15346f74442" />
+	</machine>
+	<machine name="aimode\nb8014">
+		<category>Games</category>
+		<description>aimode\nb8014</description>
+		<disk name="aimode\nb8014.chd" sha1="f2aea46961630328d82ffc221c4b817b20fa9f5c" />
+	</machine>
+	<machine name="atronic\atronic">
+		<category>Games</category>
+		<description>atronic\atronic</description>
+		<disk name="atronic\atronic.chd" sha1="3335e9f8f67f1b176e043f078456d2b13178b7ef" />
+	</machine>
+	<machine name="avalnc13\gdt-0010a">
+		<category>Games</category>
+		<description>avalnc13\gdt-0010a</description>
+		<disk name="avalnc13\gdt-0010a.chd" sha1="a82f803a2097890c29e44ef30d97ad1fcf550435" />
+	</machine>
+	<machine name="avalnc13\gdt-0010c">
+		<category>Games</category>
+		<description>avalnc13\gdt-0010c</description>
+		<disk name="avalnc13\gdt-0010c.chd" sha1="c7a3fdb467ccd03b5b9b9e8e290faabcbbc77546" />
+	</machine>
+	<machine name="avalnc25\gdt-0019a">
+		<category>Games</category>
+		<description>avalnc25\gdt-0019a</description>
+		<disk name="avalnc25\gdt-0019a.chd" sha1="1784a659027a4798ec4332063bd145afcecbda0e" />
+	</machine>
+	<machine name="avalnc25\gdt-0019b">
+		<category>Games</category>
+		<description>avalnc25\gdt-0019b</description>
+		<disk name="avalnc25\gdt-0019b.chd" sha1="7f978ec998a86ed9c36a495bfa72073c6d2bbe31" />
+	</machine>
+	<machine name="avalns13\gdt-0009a">
+		<category>Games</category>
+		<description>avalns13\gdt-0009a</description>
+		<disk name="avalns13\gdt-0009a.chd" sha1="abeb242cb7f55d003eb7ca6d42dccdb5d8080bf1" />
+	</machine>
+	<machine name="avalns13\gdt-0009c">
+		<category>Games</category>
+		<description>avalns13\gdt-0009c</description>
+		<disk name="avalns13\gdt-0009c.chd" sha1="b960815d85e255521fc26bd4a9e4b7e5c4469487" />
+	</machine>
+	<machine name="avalns25\gdt-0018a">
+		<category>Games</category>
+		<description>avalns25\gdt-0018a</description>
+		<disk name="avalns25\gdt-0018a.chd" sha1="548aecb062009e62c0bf97bd6b575b9ac205751f" />
+	</machine>
+	<machine name="avalns25\gdt-0018b">
+		<category>Games</category>
+		<description>avalns25\gdt-0018b</description>
+		<disk name="avalns25\gdt-0018b.chd" sha1="4cd10813e66b72021ca344886638025f979d40c0" />
+	</machine>
+	<machine name="avalon20\gdt-0017b">
+		<category>Games</category>
+		<description>avalon20\gdt-0017b</description>
+		<disk name="avalon20\gdt-0017b.chd" sha1="22827a78415c967c9b6abff5aa1037e01785a7b3" />
+	</machine>
+	<machine name="avalonc\gdt-0006a">
+		<category>Games</category>
+		<description>avalonc\gdt-0006a</description>
+		<disk name="avalonc\gdt-0006a.chd" sha1="cef39bcc6351d597474674699a193fa115a51447" />
+	</machine>
+	<machine name="avalonc\gdt-0006c">
+		<category>Games</category>
+		<description>avalonc\gdt-0006c</description>
+		<disk name="avalonc\gdt-0006c.chd" sha1="be761300165b152e2872750eea98ab3b894bddde" />
+	</machine>
+	<machine name="avalonc\gdt-0006e">
+		<category>Games</category>
+		<description>avalonc\gdt-0006e</description>
+		<disk name="avalonc\gdt-0006e.chd" sha1="59aeb7d767d390b3ee7f079d3d1a31df3e92773b" />
+	</machine>
+	<machine name="avalonc\gdt-0006f">
+		<category>Games</category>
+		<description>avalonc\gdt-0006f</description>
+		<disk name="avalonc\gdt-0006f.chd" sha1="35c98e41095273326ac0c6fe633c3f6e8b328f63" />
+	</machine>
+	<machine name="avalonc\gdt-0006g">
+		<category>Games</category>
+		<description>avalonc\gdt-0006g</description>
+		<disk name="avalonc\gdt-0006g.chd" sha1="96e1db3f395152a62d0b344c350f38306ab1e0ae" />
+	</machine>
+	<machine name="avalons\gdt-0005a">
+		<category>Games</category>
+		<description>avalons\gdt-0005a</description>
+		<disk name="avalons\gdt-0005a.chd" sha1="807ecf820e8054978dd637b413053dc3279c4bf4" />
+	</machine>
+	<machine name="avalons\gdt-0005c">
+		<category>Games</category>
+		<description>avalons\gdt-0005c</description>
+		<disk name="avalons\gdt-0005c.chd" sha1="37b848ed131e8357ba57474f7c2aa6ab51b01781" />
+	</machine>
+	<machine name="avalons\gdt-0005e">
+		<category>Games</category>
+		<description>avalons\gdt-0005e</description>
+		<disk name="avalons\gdt-0005e.chd" sha1="a888a045c323f374b53295404262a3bb80a533c0" />
+	</machine>
+	<machine name="avalons\gdt-0005f">
+		<category>Games</category>
+		<description>avalons\gdt-0005f</description>
+		<disk name="avalons\gdt-0005f.chd" sha1="3752e406a5542a912f8b1ef48096ed30e7d28279" />
+	</machine>
+	<machine name="avalons\gdt-0005g">
+		<category>Games</category>
+		<description>avalons\gdt-0005g</description>
+		<disk name="avalons\gdt-0005g.chd" sha1="f2dca7ecd6c07ff098ac91e353ffc3fd843054e3" />
+	</machine>
+	<machine name="azumanga\gdl-0018">
+		<category>Games</category>
+		<description>azumanga\gdl-0018</description>
+		<disk name="azumanga\gdl-0018.chd" sha1="749a56dd64ab697f17470d8ae797f7e20e9eb646" />
+	</machine>
+	<machine name="bam2\bam2cd">
+		<category>Games</category>
+		<description>bam2\bam2cd</description>
+		<disk name="bam2\bam2cd.chd" sha1="cdedc8f9eb67bed267c899d679f986bf1748bd00" />
+	</machine>
+	<machine name="batlgr3\batlgr3">
+		<category>Games</category>
+		<description>batlgr3\batlgr3</description>
+		<disk name="batlgr3\batlgr3.chd" sha1="69ec5c0190fc96148faf0811be235ac80a4ce659" />
+	</machine>
+	<machine name="bdrdown\gdl-0023a">
+		<category>Games</category>
+		<description>bdrdown\gdl-0023a</description>
+		<disk name="bdrdown\gdl-0023a.chd" sha1="1bd2594ca5be9423aad1a848f14d8891c0b2806a" />
+	</machine>
+	<machine name="beachspi\gds-0014">
+		<category>Games</category>
+		<description>beachspi\gds-0014</description>
+		<disk name="beachspi\gds-0014.chd" sha1="2d784ed2f5c00189af8480c9ab5ae9d8b7a152d2" />
+	</machine>
+	<machine name="bhead2k\beachhead2000_5-27-2003">
+		<category>Games</category>
+		<description>bhead2k\beachhead2000_5-27-2003</description>
+		<disk name="bhead2k\beachhead2000_5-27-2003.chd" sha1="d4473a7fb9820f2e517a1e0609ec9e12f326fc06" />
+	</machine>
+	<machine name="bhead2k2\beachhead2002_5-27-2003">
+		<category>Games</category>
+		<description>bhead2k2\beachhead2002_5-27-2003</description>
+		<disk name="bhead2k2\beachhead2002_5-27-2003.chd" sha1="c58e62363387b76b4f03432b543498d4560d27a9" />
+	</machine>
+	<machine name="bhead2k3\beachhead2003desertwar_5-27-2003">
+		<category>Games</category>
+		<description>bhead2k3\beachhead2003desertwar_5-27-2003</description>
+		<disk name="bhead2k3\beachhead2003desertwar_5-27-2003.chd" sha1="fed23a6496836050eb1d4f69b91da09adbd9d973" />
+	</machine>
+	<machine name="bhead2ka\beachhead2000_9-16-2001">
+		<category>Games</category>
+		<description>bhead2ka\beachhead2000_9-16-2001</description>
+		<disk name="bhead2ka\beachhead2000_9-16-2001.chd" sha1="2151c0aff39a5279adb422e97f00c610d21c48e8" />
+	</machine>
+	<machine name="bikiniko\nb8009">
+		<category>Games</category>
+		<description>bikiniko\nb8009</description>
+		<disk name="bikiniko\nb8009.chd" sha1="cac9a6c7fe86751c968cd15f7b779edbc14d5f0b" />
+	</machine>
+	<machine name="bm3\gc97201">
+		<category>Games</category>
+		<description>bm3\gc97201</description>
+		<disk name="bm3\gc97201.chd" sha1="216ced68f2082bf891dc3e89fb0663f559cc4915" />
+	</machine>
+	<machine name="bm36th\a21jca01">
+		<category>Games</category>
+		<description>bm36th\a21jca01</description>
+		<disk name="bm36th\a21jca01.chd" sha1="d1b888379cc0b2c2ab58fa2c5be49258043c3ea1" />
+	</machine>
+	<machine name="bm37th\gcb07jca01">
+		<category>Games</category>
+		<description>bm37th\gcb07jca01</description>
+		<disk name="bm37th\gcb07jca01.chd" sha1="f906379bdebee314e2ca97c7756259c8c25897fd" />
+	</machine>
+	<machine name="bm3core\a05jca01">
+		<category>Games</category>
+		<description>bm3core\a05jca01</description>
+		<disk name="bm3core\a05jca01.chd" sha1="b89eced8a1325b087e3f875d1a643bebe9bad5c0" />
+	</machine>
+	<machine name="bm3final\gcc01jca01">
+		<category>Games</category>
+		<description>bm3final\gcc01jca01</description>
+		<disk name="bm3final\gcc01jca01.chd" sha1="3e7af83670d791591ad838823422959987f7aab9" />
+	</machine>
+	<machine name="bmiidx\gq863a01">
+		<category>Games</category>
+		<description>bmiidx\gq863a01</description>
+		<disk name="bmiidx\gq863a01.chd" sha1="07fc467f6500504729becbaf77dabc093a134e65" />
+	</machine>
+	<machine name="bmiidx\gq863a04">
+		<category>Games</category>
+		<description>bmiidx\gq863a04</description>
+		<disk name="bmiidx\gq863a04.chd" sha1="25359f0eaff3749a6194a6b9d93f6aec67d94819" />
+	</machine>
+	<machine name="bmiidx\gq863-jab01">
+		<category>Games</category>
+		<description>bmiidx\gq863-jab01</description>
+		<disk name="bmiidx\gq863-jab01.chd" sha1="331f80b40ed560c7e017621b7daeeb8275d92b9a" />
+	</machine>
+	<machine name="bmiidx2\gc985a01">
+		<category>Games</category>
+		<description>bmiidx2\gc985a01</description>
+		<disk name="bmiidx2\gc985a01.chd" sha1="0b783f11317f64552ebf3323459139529e7f315f" />
+	</machine>
+	<machine name="bmiidx2\gc985a04">
+		<category>Games</category>
+		<description>bmiidx2\gc985a04</description>
+		<disk name="bmiidx2\gc985a04.chd" sha1="4306417f61eb1ea92894d288cdb7c385eb4610f2" />
+	</machine>
+	<machine name="bmiidx3\gc992-jaa01">
+		<category>Games</category>
+		<description>bmiidx3\gc992-jaa01</description>
+		<disk name="bmiidx3\gc992-jaa01.chd" sha1="d86dab5c8130859e73a3e2936b7fd6231e1c025d" />
+	</machine>
+	<machine name="bmiidx3\gc992-jaa04">
+		<category>Games</category>
+		<description>bmiidx3\gc992-jaa04</description>
+		<disk name="bmiidx3\gc992-jaa04.chd" sha1="66d0b9ac793ff3fdddd0aa2aa5f2809d0c295944" />
+	</machine>
+	<machine name="bmiidx3\gc992-jab01">
+		<category>Games</category>
+		<description>bmiidx3\gc992-jab01</description>
+		<disk name="bmiidx3\gc992-jab01.chd" sha1="7a5bc08e5723c2705fb7954a8bb727f96514ec2e" />
+	</machine>
+	<machine name="bmiidx3\gc992-jac01">
+		<category>Games</category>
+		<description>bmiidx3\gc992-jac01</description>
+		<disk name="bmiidx3\gc992-jac01.chd" sha1="c02d6e58439be678ec0d7171eae2dfd53a21acc7" />
+	</machine>
+	<machine name="bmiidx4\a03jaa01">
+		<category>Games</category>
+		<description>bmiidx4\a03jaa01</description>
+		<disk name="bmiidx4\a03jaa01.chd" sha1="f54fc778c2187ccd950402a159babef956b71492" />
+	</machine>
+	<machine name="bmiidx4\a03jaa02">
+		<category>Games</category>
+		<description>bmiidx4\a03jaa02</description>
+		<disk name="bmiidx4\a03jaa02.chd" sha1="d6f01d666e8de285a02215f7ef987073e2b25019" />
+	</machine>
+	<machine name="bmiidx5\a17jaa01">
+		<category>Games</category>
+		<description>bmiidx5\a17jaa01</description>
+		<disk name="bmiidx5\a17jaa01.chd" sha1="5ac46973b42b2c66ae63297d1a7fd69b33ef4d1d" />
+	</machine>
+	<machine name="bmiidx5\a17jaa02">
+		<category>Games</category>
+		<description>bmiidx5\a17jaa02</description>
+		<disk name="bmiidx5\a17jaa02.chd" sha1="cc24a4c3f5e7c77dbeee7db94c0cc8a330e2b51b" />
+	</machine>
+	<machine name="bmiidx6\b4ujaa01">
+		<category>Games</category>
+		<description>bmiidx6\b4ujaa01</description>
+		<disk name="bmiidx6\b4ujaa01.chd" sha1="22589f2a2b421e910d8dc3d98b375d7939a94921" />
+	</machine>
+	<machine name="bmiidx6\b4ujab01">
+		<category>Games</category>
+		<description>bmiidx6\b4ujab01</description>
+		<disk name="bmiidx6\b4ujab01.chd" sha1="aaae77f473c4a44ce6838da3ef6dab27e4afa0e4" />
+	</machine>
+	<machine name="bmiidx7\b44jaa01">
+		<category>Games</category>
+		<description>bmiidx7\b44jaa01</description>
+		<disk name="bmiidx7\b44jaa01.chd" sha1="57fb0312d8102e959658e48a97e46aa16e592b60" />
+	</machine>
+	<machine name="bmiidx7\b44jab01">
+		<category>Games</category>
+		<description>bmiidx7\b44jab01</description>
+		<disk name="bmiidx7\b44jab01.chd" sha1="f04411b2c7a671dc9544635b187db7a5f3eae6aa" />
+	</machine>
+	<machine name="bmiidx8\c44jaa01">
+		<category>Games</category>
+		<description>bmiidx8\c44jaa01</description>
+		<disk name="bmiidx8\c44jaa01.chd" sha1="dd2aeb925182ed75ade510ca3a0f913d667a2be2" />
+	</machine>
+	<machine name="bmiidxc\896jaabm">
+		<category>Games</category>
+		<description>bmiidxc\896jaabm</description>
+		<disk name="bmiidxc\896jaabm.chd" sha1="ea7205f86543d9273efcc226666ab530c32b23c1" />
+	</machine>
+	<machine name="bmiidxc\896jabbm">
+		<category>Games</category>
+		<description>bmiidxc\896jabbm</description>
+		<disk name="bmiidxc\896jabbm.chd" sha1="09fb638bc5b3e64af13ae3df66ba25e490440946" />
+	</machine>
+	<machine name="bmiidxc2\gc983a04">
+		<category>Games</category>
+		<description>bmiidxc2\gc983a04</description>
+		<disk name="bmiidxc2\gc983a04.chd" sha1="73454f2acb5a1e6b9e21140eb7b93a4827072d63" />
+	</machine>
+	<machine name="bmiidxc2\ge984a01,bm">
+		<category>Games</category>
+		<description>bmiidxc2\ge984a01,bm</description>
+		<disk name="bmiidxc2\ge984a01,bm.chd" sha1="03b083ba09652dfab6f328000c3c9de2a7a4e618" />
+	</machine>
+	<machine name="bmiidxs\gc983a01">
+		<category>Games</category>
+		<description>bmiidxs\gc983a01</description>
+		<disk name="bmiidxs\gc983a01.chd" sha1="7a80380f9c18c7da9643e0b9954ad8367eda5948" />
+	</machine>
+	<machine name="bmiidxs\gc983aa,a01">
+		<category>Games</category>
+		<description>bmiidxs\gc983aa,a01</description>
+		<disk name="bmiidxs\gc983aa,a01.chd" sha1="9ef5725fc79a7f4f524ef93849af42b2758102cd" />
+	</machine>
+	<machine name="btchamp\btchamp">
+		<category>Games</category>
+		<description>btchamp\btchamp</description>
+		<disk name="btchamp\btchamp.chd" sha1="c9c858e9034826e1a12c3c003dd068a49a3577e1" />
+	</machine>
+	<machine name="c3_ppays\95100315">
+		<category>Games</category>
+		<description>c3_ppays\95100315</description>
+		<disk name="c3_ppays\95100315.chd" sha1="fc76d3ab5ff38c2dc4f06399f5399a1ae3c136e9" />
+	</machine>
+	<machine name="c3_rtime\95100302">
+		<category>Games</category>
+		<description>c3_rtime\95100302</description>
+		<disk name="c3_rtime\95100302.chd" sha1="20accfe236a0c85108cd2a205399ed8959f1a638" />
+	</machine>
+	<machine name="c3_telly\95100300">
+		<category>Games</category>
+		<description>c3_telly\95100300</description>
+		<disk name="c3_telly\95100300.chd" sha1="98905cbff24c576c58210d1d003f710fa7064762" />
+	</machine>
+	<machine name="c3_tellyns\95100301">
+		<category>Games</category>
+		<description>c3_tellyns\95100301</description>
+		<disk name="c3_tellyns\95100301.chd" sha1="dbce040a6fb7916a240d24e2207cf6e1b3f572e7" />
+	</machine>
+	<machine name="c3_totp\95100307">
+		<category>Games</category>
+		<description>c3_totp\95100307</description>
+		<disk name="c3_totp\95100307.chd" sha1="27ad1565f9a153fe71b72d9c597a6e3c3f13ded0" />
+	</machine>
+	<machine name="ccfboxa\gdx-0024a">
+		<category>Games</category>
+		<description>ccfboxa\gdx-0024a</description>
+		<disk name="ccfboxa\gdx-0024a.chd" sha1="79d8c0faeec7cf6882f014760b8af938800b7e52" />
+	</machine>
+	<machine name="cfield\gdl-0025">
+		<category>Games</category>
+		<description>cfield\gdl-0025</description>
+		<disk name="cfield\gdl-0025.chd" sha1="a43ea67bcba2a32fc99dd2739653564f85f700a3" />
+	</machine>
+	<machine name="chocomk\gdl-0014a">
+		<category>Games</category>
+		<description>chocomk\gdl-0014a</description>
+		<disk name="chocomk\gdl-0014a.chd" sha1="5b7d9c091e033cbd1bb27eea7c91d54086449496" />
+	</machine>
+	<machine name="cleoftp\gdl-0012">
+		<category>Games</category>
+		<description>cleoftp\gdl-0012</description>
+		<disk name="cleoftp\gdl-0012.chd" sha1="406dfbab95070f4d4e1c4d5a933519dfee78702a" />
+	</machine>
+	<machine name="clubkcyc\gds-0029">
+		<category>Games</category>
+		<description>clubkcyc\gds-0029</description>
+		<disk name="clubkcyc\gds-0029.chd" sha1="e73317c459b7f3e966c1be8784c55cbdfe230b88" />
+	</machine>
+	<machine name="clubkcyc\gds-0029a">
+		<category>Games</category>
+		<description>clubkcyc\gds-0029a</description>
+		<disk name="clubkcyc\gds-0029a.chd" sha1="8354828a505a26da726a686828f8860b11b15da3" />
+	</machine>
+	<machine name="cndypuzl\cndypuzl">
+		<category>Games</category>
+		<description>cndypuzl\cndypuzl</description>
+		<disk name="cndypuzl\cndypuzl.chd" sha1="5f41ed3521b3e05d233ac1245b78cb0b118b2b90" />
+	</machine>
+	<machine name="confmiss\gds-0001">
+		<category>Games</category>
+		<description>confmiss\gds-0001</description>
+		<disk name="confmiss\gds-0001.chd" sha1="ccad52a642dc31ad37df90a1434e468d5386e82f" />
+	</machine>
+	<machine name="cps3boot\no-battery_multi-game_bootleg_cd_for_dead_security_cart">
+		<category>Games</category>
+		<description>cps3boot\no-battery_multi-game_bootleg_cd_for_dead_security_cart</description>
+		<disk name="cps3boot\no-battery_multi-game_bootleg_cd_for_dead_security_cart.chd" sha1="1ede2f1ba197ee787208358a13eae7185a5ae3b2" />
+	</machine>
+	<machine name="cps3boot\no-battery_multi-game_bootleg_cd_for_dead_security_cart_older">
+		<category>Games</category>
+		<description>cps3boot\no-battery_multi-game_bootleg_cd_for_dead_security_cart_older</description>
+		<disk name="cps3boot\no-battery_multi-game_bootleg_cd_for_dead_security_cart_older.chd" sha1="4b0b673b45dac94da018576c0a7f8644653fc564" />
+	</machine>
+	<machine name="cps3boot\no-battery_multi-game_bootleg_cd_for_hd6417095_sh2">
+		<category>Games</category>
+		<description>cps3boot\no-battery_multi-game_bootleg_cd_for_hd6417095_sh2</description>
+		<disk name="cps3boot\no-battery_multi-game_bootleg_cd_for_hd6417095_sh2.chd" sha1="6057cc3ec7991c0c00a7ab9da6ac2f92c9fb1aed" />
+	</machine>
+	<machine name="cps3boot\no-battery_multi-game_bootleg_cd_for_hd6417095_sh2_older">
+		<category>Games</category>
+		<description>cps3boot\no-battery_multi-game_bootleg_cd_for_hd6417095_sh2_older</description>
+		<disk name="cps3boot\no-battery_multi-game_bootleg_cd_for_hd6417095_sh2_older.chd" sha1="123f2fcb0f3dd3d6b859e82a51d0127e46763776" />
+	</machine>
+	<machine name="cps3boot\sfiii_2nd_impact_converted_for_standard_sh2_older">
+		<category>Games</category>
+		<description>cps3boot\sfiii_2nd_impact_converted_for_standard_sh2_older</description>
+		<disk name="cps3boot\sfiii_2nd_impact_converted_for_standard_sh2_older.chd" sha1="8a8e4138c3bf12435933ab9d9ace510513200843" />
+	</machine>
+	<machine name="cps3boot\sfiii_2nd_impact_converted_for_standard_sh2_v3">
+		<category>Games</category>
+		<description>cps3boot\sfiii_2nd_impact_converted_for_standard_sh2_v3</description>
+		<disk name="cps3boot\sfiii_2nd_impact_converted_for_standard_sh2_v3.chd" sha1="8f180d159e88042a1e819cefd39eef67f5e86e3d" />
+	</machine>
+	<machine name="cps3boot\unicd-cps3_for_custom_sh2_v5">
+		<category>Games</category>
+		<description>cps3boot\unicd-cps3_for_custom_sh2_v5</description>
+		<disk name="cps3boot\unicd-cps3_for_custom_sh2_v5.chd" sha1="50a5b2845d3dd3de3bce15c4f1b58500db80cabe" />
+	</machine>
+	<machine name="cps3boot\unicd-cps3_for_standard_sh2_v4">
+		<category>Games</category>
+		<description>cps3boot\unicd-cps3_for_standard_sh2_v4</description>
+		<disk name="cps3boot\unicd-cps3_for_standard_sh2_v4.chd" sha1="099c52bd38753f0f4876243e7aa87ca482a2dcb7" />
+	</machine>
+	<machine name="cregchg\611-0028a">
+		<category>Games</category>
+		<description>cregchg\611-0028a</description>
+		<disk name="cregchg\611-0028a.chd" sha1="f88d2525ed8c68b380ebd95d22fac28383a7642f" />
+	</machine>
+	<machine name="crtaxihr\gdx-0002b">
+		<category>Games</category>
+		<description>crtaxihr\gdx-0002b</description>
+		<disk name="crtaxihr\gdx-0002b.chd" sha1="e77d31aea9d4bf150e427aecf29b97855c2096f6" />
+	</machine>
+	<machine name="csplayh1\csplayh1">
+		<category>Games</category>
+		<description>csplayh1\csplayh1</description>
+		<disk name="csplayh1\csplayh1.chd" sha1="d6514882c2626e62c5079df9ac68ecb70fc33209" />
+	</machine>
+	<machine name="csplayh5\nb8004">
+		<category>Games</category>
+		<description>csplayh5\nb8004</description>
+		<disk name="csplayh5\nb8004.chd" sha1="51520ef06125b9ae45c2fb0ce0e9d554dd98bfd9" />
+	</machine>
+	<machine name="csplayh6\nb8010">
+		<category>Games</category>
+		<description>csplayh6\nb8010</description>
+		<disk name="csplayh6\nb8010.chd" sha1="5c3fab40d0cce94e80f2bdd533569d5507496ad4" />
+	</machine>
+	<machine name="csplayh7\nb8013">
+		<category>Games</category>
+		<description>csplayh7\nb8013</description>
+		<disk name="csplayh7\nb8013.chd" sha1="e559c0667e5c55518442b874f6538b937e2e84b9" />
+	</machine>
+	<machine name="cvs2\gdl-0007a">
+		<category>Games</category>
+		<description>cvs2\gdl-0007a</description>
+		<disk name="cvs2\gdl-0007a.chd" sha1="2c7969edc7ce9af1101d4803b47b321dc05503e8" />
+	</machine>
+	<machine name="cvs2\gdl-0008">
+		<category>Games</category>
+		<description>cvs2\gdl-0008</description>
+		<disk name="cvs2\gdl-0008.chd" sha1="a45c7df4ca6692ff0d1a34f8269e17760fbd3a04" />
+	</machine>
+	<machine name="cvsgd\gdl-0004">
+		<category>Games</category>
+		<description>cvsgd\gdl-0004</description>
+		<disk name="cvsgd\gdl-0004.chd" sha1="3a9c7c4a97461a354addc645a1c275ae6a17daa7" />
+	</machine>
+	<machine name="darkhleg\706jaa02">
+		<category>Games</category>
+		<description>darkhleg\706jaa02</description>
+		<disk name="darkhleg\706jaa02.chd" sha1="10101952fad80b7a10b1299158081bf86ce8cbe6" />
+	</machine>
+	<machine name="dcfish\fish_life_amazon">
+		<category>Games</category>
+		<description>dcfish\fish_life_amazon</description>
+		<disk name="dcfish\fish_life_amazon.chd" sha1="2cbba727b219bbbeddf551d0f3e80c5f8ecbe21f" />
+	</machine>
+	<machine name="ddr2m\885jaa02">
+		<category>Games</category>
+		<description>ddr2m\885jaa02</description>
+		<disk name="ddr2m\885jaa02.chd" sha1="f02bb09f41533c6ec496a662d815e85b304fcc72" />
+	</machine>
+	<machine name="ddr2m\885jab01">
+		<category>Games</category>
+		<description>ddr2m\885jab01</description>
+		<disk name="ddr2m\885jab01.chd" sha1="c2bbb9e2e6f34e07f57e7076726af81df39f55c9" />
+	</machine>
+	<machine name="ddr2m\885jac01">
+		<category>Games</category>
+		<description>ddr2m\885jac01</description>
+		<disk name="ddr2m\885jac01.chd" sha1="ed864096ee99aa813f40642b9467fe2cbb07d669" />
+	</machine>
+	<machine name="ddr2m\892jaa01">
+		<category>Games</category>
+		<description>ddr2m\892jaa01</description>
+		<disk name="ddr2m\892jaa01.chd" sha1="46ace0feef48a2a6643c3cb4ac9164ba0beeea94" />
+	</machine>
+	<machine name="ddr2m\895jaa02">
+		<category>Games</category>
+		<description>ddr2m\895jaa02</description>
+		<disk name="ddr2m\895jaa02.chd" sha1="cfe3a6f3ed62ba388b07045e29e22472d17dcfe4" />
+	</machine>
+	<machine name="ddr2m\ge984a01,ddr">
+		<category>Games</category>
+		<description>ddr2m\ge984a01,ddr</description>
+		<disk name="ddr2m\ge984a01,ddr.chd" sha1="badd15656f2316f81b0a45026b5ef10287d1480b" />
+	</machine>
+	<machine name="ddr3mk\887kaa02">
+		<category>Games</category>
+		<description>ddr3mk\887kaa02</description>
+		<disk name="ddr3mk\887kaa02.chd" sha1="d002f2c98c012d67ad0587553e1d0f45c0ae470e" />
+	</machine>
+	<machine name="ddr4m\a33aaa02">
+		<category>Games</category>
+		<description>ddr4m\a33aaa02</description>
+		<disk name="ddr4m\a33aaa02.chd" sha1="cc7349cbee37bfb101480497e99f1f52acb4ffa1" />
+	</machine>
+	<machine name="ddr4m\a33jaa02">
+		<category>Games</category>
+		<description>ddr4m\a33jaa02</description>
+		<disk name="ddr4m\a33jaa02.chd" sha1="9d9fb5e65f1532f358e9c273c56d11389d11fd79" />
+	</machine>
+	<machine name="ddr4mp\a34jaa02">
+		<category>Games</category>
+		<description>ddr4mp\a34jaa02</description>
+		<disk name="ddr4mp\a34jaa02.chd" sha1="c33e43192ce49845f8901c505f1c7867bc643a0b" />
+	</machine>
+	<machine name="ddr5m\a27jaa02">
+		<category>Games</category>
+		<description>ddr5m\a27jaa02</description>
+		<disk name="ddr5m\a27jaa02.chd" sha1="70465669dfd48abf806cb58b2410ff4f1781f5f1" />
+	</machine>
+	<machine name="ddrextrm\c36jaa02">
+		<category>Games</category>
+		<description>ddrextrm\c36jaa02</description>
+		<disk name="ddrextrm\c36jaa02.chd" sha1="edeb45fff0e66151b1ba2fd67542064ccddb031e" />
+	</machine>
+	<machine name="ddrkara\921jbb02">
+		<category>Games</category>
+		<description>ddrkara\921jbb02</description>
+		<disk name="ddrkara\921jbb02.chd" sha1="32849007fe5527245a6cc2de38e73d60ae74eff0" />
+	</machine>
+	<machine name="ddrkara2\947jaa02">
+		<category>Games</category>
+		<description>ddrkara2\947jaa02</description>
+		<disk name="ddrkara2\947jaa02.chd" sha1="c1e9ad0386b52867bdabd550b95e1651d07d972c" />
+	</machine>
+	<machine name="ddrmax\b19jaa02">
+		<category>Games</category>
+		<description>ddrmax\b19jaa02</description>
+		<disk name="ddrmax\b19jaa02.chd" sha1="fe8a6731a2163fe7864cd3c4457034768eb98caa" />
+	</machine>
+	<machine name="ddrmax2\b20jaa02">
+		<category>Games</category>
+		<description>ddrmax2\b20jaa02</description>
+		<disk name="ddrmax2\b20jaa02.chd" sha1="ef6579192b86cfea08debe82f54fc4aae5985c92" />
+	</machine>
+	<machine name="ddrs2k\905aaa02">
+		<category>Games</category>
+		<description>ddrs2k\905aaa02</description>
+		<disk name="ddrs2k\905aaa02.chd" sha1="1fc0f3fcc7d5d23711967023ff02c1fc76479024" />
+	</machine>
+	<machine name="ddrs2k\905jaa02">
+		<category>Games</category>
+		<description>ddrs2k\905jaa02</description>
+		<disk name="ddrs2k\905jaa02.chd" sha1="a78cf628fb2ba823e1ca35cbd611938273ab82ac" />
+	</machine>
+	<machine name="ddrusa\a44uaa02">
+		<category>Games</category>
+		<description>ddrusa\a44uaa02</description>
+		<disk name="ddrusa\a44uaa02.chd" sha1="2cdbe1c62d16a2be65adb7e11331fce5c8e45504" />
+	</machine>
+	<machine name="dmx2m\a39jaa02">
+		<category>Games</category>
+		<description>dmx2m\a39jaa02</description>
+		<disk name="dmx2m\a39jaa02.chd" sha1="3d021448df857c12f6d46a20e14ae0fc6d342dcc" />
+	</machine>
+	<machine name="dmx2majp\a38jaa02">
+		<category>Games</category>
+		<description>dmx2majp\a38jaa02</description>
+		<disk name="dmx2majp\a38jaa02.chd" sha1="27fbecefb634ce282ca3bf09500c0c9e8155a7ef" />
+	</machine>
+	<machine name="dncfrks\874aaa02">
+		<category>Games</category>
+		<description>dncfrks\874aaa02</description>
+		<disk name="dncfrks\874aaa02.chd" sha1="6985445a492e9d8ccd9938c7c47402c3886e2d62" />
+	</machine>
+	<machine name="dncfrks\874jaa">
+		<category>Games</category>
+		<description>dncfrks\874jaa</description>
+		<disk name="dncfrks\874jaa.chd" sha1="3338a784efdca4f8bdcc83d2c9a6bbe7f7046d5c" />
+	</machine>
+	<machine name="dncfrks\874kaa">
+		<category>Games</category>
+		<description>dncfrks\874kaa</description>
+		<disk name="dncfrks\874kaa.chd" sha1="4d1e843417ea96635eeba0cef944e83fdb72565c" />
+	</machine>
+	<machine name="doodljmp\doodlejump_recover_dvd_1_16">
+		<category>Games</category>
+		<description>doodljmp\doodlejump_recover_dvd_1_16</description>
+		<disk name="doodljmp\doodlejump_recover_dvd_1_16.chd" sha1="67f2bc3d9d71fc924f8f784e62eaf3dd39c88f45" />
+	</machine>
+	<machine name="dragntr\gds-0030a">
+		<category>Games</category>
+		<description>dragntr\gds-0030a</description>
+		<disk name="dragntr\gds-0030a.chd" sha1="fa7fb0ff09f1c7b0cfacca45495ac8c6a22cc061" />
+	</machine>
+	<machine name="dragntr\gds-0030b">
+		<category>Games</category>
+		<description>dragntr\gds-0030b</description>
+		<disk name="dragntr\gds-0030b.chd" sha1="a49e1ae2090e5d1fd4e3e10fa3b7626c23fec677" />
+	</machine>
+	<machine name="dragntr2\gds-0037a">
+		<category>Games</category>
+		<description>dragntr2\gds-0037a</description>
+		<disk name="dragntr2\gds-0037a.chd" sha1="ce65fe84cabaa1ac3f40bff9535a42c2055b5f1c" />
+	</machine>
+	<machine name="dragntr3\gds-0041a">
+		<category>Games</category>
+		<description>dragntr3\gds-0041a</description>
+		<disk name="dragntr3\gds-0041a.chd" sha1="955f6b0509aefba43048adf5f5fd6fec5024da53" />
+	</machine>
+	<machine name="dsem\936eaa">
+		<category>Games</category>
+		<description>dsem\936eaa</description>
+		<disk name="dsem\936eaa.chd" sha1="7cacc15ae065d47af31f1008374ec8241dba0d55" />
+	</machine>
+	<machine name="dsem2\c23eaa02">
+		<category>Games</category>
+		<description>dsem2\c23eaa02</description>
+		<disk name="dsem2\c23eaa02.chd" sha1="46868c97530db5be1b43ffa32744e3e12495c243" />
+	</machine>
+	<machine name="dsfdct\910jaa02">
+		<category>Games</category>
+		<description>dsfdct\910jaa02</description>
+		<disk name="dsfdct\910jaa02.chd" sha1="70851c383e3876c4a697a99706fbaae2dafcb0e0" />
+	</machine>
+	<machine name="dsfdct\910jca02">
+		<category>Games</category>
+		<description>dsfdct\910jca02</description>
+		<disk name="dsfdct\910jca02.chd" sha1="0c868f3c9f696d291e8f27687e3ad83e453a4894" />
+	</machine>
+	<machine name="dsfdr\a37jaa02">
+		<category>Games</category>
+		<description>dsfdr\a37jaa02</description>
+		<disk name="dsfdr\a37jaa02.chd" sha1="c6a23b910e884aa0d4afc388dbc8379e0d09611a" />
+	</machine>
+	<machine name="dsftkd\884jaa02">
+		<category>Games</category>
+		<description>dsftkd\884jaa02</description>
+		<disk name="dsftkd\884jaa02.chd" sha1="80f02fcb7ea5b6394a2a58f12b73d87a1826d7f4" />
+	</machine>
+	<machine name="dstage\845aaa02">
+		<category>Games</category>
+		<description>dstage\845aaa02</description>
+		<disk name="dstage\845aaa02.chd" sha1="9b786de9b1085009c088de0d40425976c1f8df7b" />
+	</machine>
+	<machine name="dstage\845jaa02">
+		<category>Games</category>
+		<description>dstage\845jaa02</description>
+		<disk name="dstage\845jaa02.chd" sha1="37ca16be25bee39a5692dee2fa5f0fa0addfaaca" />
+	</machine>
+	<machine name="dstage\845jab02">
+		<category>Games</category>
+		<description>dstage\845jab02</description>
+		<disk name="dstage\845jab02.chd" sha1="bfaeff41ec0dac281fd40567309e0bb1c22354fa" />
+	</machine>
+	<machine name="dstage\845uaa02">
+		<category>Games</category>
+		<description>dstage\845uaa02</description>
+		<disk name="dstage\845uaa02.chd" sha1="d3f9290d4dadb5e9b82ebe77abf7b99d1a89f716" />
+	</machine>
+	<machine name="dstage\gc845eba">
+		<category>Games</category>
+		<description>dstage\gc845eba</description>
+		<disk name="dstage\gc845eba.chd" sha1="0b7b100ceb37ac30cc1d309e5fe11fde5e1192d0" />
+	</machine>
+	<machine name="dygolf\gds-0009a">
+		<category>Games</category>
+		<description>dygolf\gds-0009a</description>
+		<disk name="dygolf\gds-0009a.chd" sha1="ee94d7b7f0b84517a8e1662b477be0be7e04dd1c" />
+	</machine>
+	<machine name="eldoralg\eldorado">
+		<category>Games</category>
+		<description>eldoralg\eldorado</description>
+		<disk name="eldoralg\eldorado.chd" sha1="bc1617c2e3438b729421c1d8b1bf88840b12f030" />
+	</machine>
+	<machine name="evilngt\810eaa02">
+		<category>Games</category>
+		<description>evilngt\810eaa02</description>
+		<disk name="evilngt\810eaa02.chd" sha1="d701b900eddc7674015823b2cb33e887bf107fa8" />
+	</machine>
+	<machine name="evilngt\810uba02">
+		<category>Games</category>
+		<description>evilngt\810uba02</description>
+		<disk name="evilngt\810uba02.chd" sha1="e570470c1cbfe187d5bba8125616412f386264ba" />
+	</machine>
+	<machine name="fbait2bc\865jaa02">
+		<category>Games</category>
+		<description>fbait2bc\865jaa02</description>
+		<disk name="fbait2bc\865jaa02.chd" sha1="b98d9aa54f13aa73bea580d6494cb6a7f3217be3" />
+	</machine>
+	<machine name="fbait2bc\865uab02">
+		<category>Games</category>
+		<description>fbait2bc\865uab02</description>
+		<disk name="fbait2bc\865uab02.chd" sha1="d14dc066d4c16fba1e9b31d5f042ad249c4b5137" />
+	</machine>
+	<machine name="fbaitbc\765uab02">
+		<category>Games</category>
+		<description>fbaitbc\765uab02</description>
+		<disk name="fbaitbc\765uab02.chd" sha1="07b09e763e4b90108aa924b518221b16667a7133" />
+	</machine>
+	<machine name="fbaitmc\889ea">
+		<category>Games</category>
+		<description>fbaitmc\889ea</description>
+		<disk name="fbaitmc\889ea.chd" sha1="0b567bf2f03ee8089e0b021ea502a53b3f6fe7ac" />
+	</machine>
+	<machine name="fbcrazy\95100303">
+		<category>Games</category>
+		<description>fbcrazy\95100303</description>
+		<disk name="fbcrazy\95100303.chd" sha1="9ba47c96de27ec2bea9c6624d78d309b67705406" />
+	</machine>
+	<machine name="fghtmn\918jab02">
+		<category>Games</category>
+		<description>fghtmn\918jab02</description>
+		<disk name="fghtmn\918jab02.chd" sha1="8b8cb806a4e15b4687456a5a4482ea7e1373bbf6" />
+	</machine>
+	<machine name="fghtmn\918xxb02">
+		<category>Games</category>
+		<description>fghtmn\918xxb02</description>
+		<disk name="fghtmn\918xxb02.chd" sha1="8ced8952fff3e70ce0621a491f0973af5a6ccd82" />
+	</machine>
+	<machine name="fnf\faf3.06d1">
+		<category>Games</category>
+		<description>fnf\faf3.06d1</description>
+		<disk name="fnf\faf3.06d1.chd" sha1="681ab1258349e5ceb690606e6697e5b957016446" />
+	</machine>
+	<machine name="fnf\faf3.06d2">
+		<category>Games</category>
+		<description>fnf\faf3.06d2</description>
+		<disk name="fnf\faf3.06d2.chd" sha1="183664482f6665adffc74d69e28338da740443c5" />
+	</machine>
+	<machine name="fuudol\nb8015">
+		<category>Games</category>
+		<description>fuudol\nb8015</description>
+		<disk name="fuudol\nb8015.chd" sha1="d6b5af48775304caa1d98878dc8dc154c975720e" />
+	</machine>
+	<machine name="fzeroax\gdt-0004c">
+		<category>Games</category>
+		<description>fzeroax\gdt-0004c</description>
+		<disk name="fzeroax\gdt-0004c.chd" sha1="f51691a26745afc36110e5d433eb216f108a43d4" />
+	</machine>
+	<machine name="fzeroax\gdt-0004d">
+		<category>Games</category>
+		<description>fzeroax\gdt-0004d</description>
+		<disk name="fzeroax\gdt-0004d.chd" sha1="e98498809485d0469098792e9a77aafe37c7086c" />
+	</machine>
+	<machine name="fzeroax\gdt-0004e">
+		<category>Games</category>
+		<description>fzeroax\gdt-0004e</description>
+		<disk name="fzeroax\gdt-0004e.chd" sha1="9910d321690d8e5c1927a558c23a0b3394061e4d" />
+	</machine>
+	<machine name="gammagic\99bottles">
+		<category>Games</category>
+		<description>gammagic\99bottles</description>
+		<disk name="gammagic\99bottles.chd" sha1="0b874178c8dd3cfc451deb53dc7936dc4ad5a04f" />
+	</machine>
+	<machine name="gammagic\gammagic">
+		<category>Games</category>
+		<description>gammagic\gammagic</description>
+		<disk name="gammagic\gammagic.chd" sha1="947650b13f87eea6608a32a1bae7dca19d911f15" />
+	</machine>
+	<machine name="gekpurya\gdt-0008b">
+		<category>Games</category>
+		<description>gekpurya\gdt-0008b</description>
+		<disk name="gekpurya\gdt-0008b.chd" sha1="ecbf8589fc973bf121b53c3c27122a7c6ff22d8d" />
+	</machine>
+	<machine name="gekpurya\gdt-0008c">
+		<category>Games</category>
+		<description>gekpurya\gdt-0008c</description>
+		<disk name="gekpurya\gdt-0008c.chd" sha1="722e2e2702a2f55b93cdc8b2fac3f920fbc81977" />
+	</machine>
+	<machine name="ggxx\gdl-0011">
+		<category>Games</category>
+		<description>ggxx\gdl-0011</description>
+		<disk name="ggxx\gdl-0011.chd" sha1="642177a24a14a1b9afd0aab59a3e0074dfa6e5b8" />
+	</machine>
+	<machine name="ggxxac\gdl-0041">
+		<category>Games</category>
+		<description>ggxxac\gdl-0041</description>
+		<disk name="ggxxac\gdl-0041.chd" sha1="a18b75415ef316023665fa9f5d4c95ef2ff27d7b" />
+	</machine>
+	<machine name="ggxxrl\gdl-0019">
+		<category>Games</category>
+		<description>ggxxrl\gdl-0019</description>
+		<disk name="ggxxrl\gdl-0019.chd" sha1="1915534f366934110e7cd6641bb817f47000150f" />
+	</machine>
+	<machine name="ggxxrl\gdl-0019a">
+		<category>Games</category>
+		<description>ggxxrl\gdl-0019a</description>
+		<disk name="ggxxrl\gdl-0019a.chd" sha1="95b017c2faedf19cabfd1e6cd99a67ac27d76422" />
+	</machine>
+	<machine name="ggxxsla\gdl-0033a">
+		<category>Games</category>
+		<description>ggxxsla\gdl-0033a</description>
+		<disk name="ggxxsla\gdl-0033a.chd" sha1="b156456d645512a70d89d120cc3ce427b47e9fe9" />
+	</machine>
+	<machine name="ghostsqu\gdx-0012">
+		<category>Games</category>
+		<description>ghostsqu\gdx-0012</description>
+		<disk name="ghostsqu\gdx-0012.chd" sha1="ad5d08cc3b8cfd0890feb152670b429c28659512" />
+	</machine>
+	<machine name="ghostsqu\gdx-0012a">
+		<category>Games</category>
+		<description>ghostsqu\gdx-0012a</description>
+		<disk name="ghostsqu\gdx-0012a.chd" sha1="d14adac9cdfd8095362fa9600c50bf038d4e5a99" />
+	</machine>
+	<machine name="gtfrk10m\d10jaa02">
+		<category>Games</category>
+		<description>gtfrk10m\d10jaa02</description>
+		<disk name="gtfrk10m\d10jaa02.chd" sha1="d4e4460ca3edc1b365af593757557c6cf5b7b3ec" />
+	</machine>
+	<machine name="gtfrk10m\d10jab01">
+		<category>Games</category>
+		<description>gtfrk10m\d10jab01</description>
+		<disk name="gtfrk10m\d10jab01.chd" sha1="c84858b412f0798a65cf3059c743501f32ad7280" />
+	</machine>
+	<machine name="gtfrk11m\d39jaa02">
+		<category>Games</category>
+		<description>gtfrk11m\d39jaa02</description>
+		<disk name="gtfrk11m\d39jaa02.chd" sha1="7a87ee331ba0301bb8724c398e6c77cfb9c172a7" />
+	</machine>
+	<machine name="gtfrk11m\d39jba02">
+		<category>Games</category>
+		<description>gtfrk11m\d39jba02</description>
+		<disk name="gtfrk11m\d39jba02.chd" sha1="a10225d1dd6cfd22382970099927aeba5e0c03e7" />
+	</machine>
+	<machine name="gtrfrk2m\883__a01">
+		<category>Games</category>
+		<description>gtrfrk2m\883__a01</description>
+		<disk name="gtrfrk2m\883__a01.chd" sha1="913c55a41d313e6197e0a176a2fba1461cda17f2" />
+	</machine>
+	<machine name="gtrfrk2m\929jaa02">
+		<category>Games</category>
+		<description>gtrfrk2m\929jaa02</description>
+		<disk name="gtrfrk2m\929jaa02.chd" sha1="7667f6d8eee055a12ed032ab2087db10f1d21bd4" />
+	</machine>
+	<machine name="gtrfrk2m\929jbb02">
+		<category>Games</category>
+		<description>gtrfrk2m\929jbb02</description>
+		<disk name="gtrfrk2m\929jbb02.chd" sha1="4f6bb0150ad6ed574dd7583ccd60604028663b2a" />
+	</machine>
+	<machine name="gtrfrk3m\949jac01">
+		<category>Games</category>
+		<description>gtrfrk3m\949jac01</description>
+		<disk name="gtrfrk3m\949jac01.chd" sha1="ff017dd5c0ecbdb8935d0d4656a45e9fab10ef82" />
+	</machine>
+	<machine name="gtrfrk3m\949jaz02">
+		<category>Games</category>
+		<description>gtrfrk3m\949jaz02</description>
+		<disk name="gtrfrk3m\949jaz02.chd" sha1="b0c786ba420a34fcbd16bc36a137f6ae87b7dfa8" />
+	</machine>
+	<machine name="gtrfrk5m\a26aaa02">
+		<category>Games</category>
+		<description>gtrfrk5m\a26aaa02</description>
+		<disk name="gtrfrk5m\a26aaa02.chd" sha1="79c430664b79fb8f8d78b61b0192b73e70d3f206" />
+	</machine>
+	<machine name="gtrfrk6m\b06jaa02">
+		<category>Games</category>
+		<description>gtrfrk6m\b06jaa02</description>
+		<disk name="gtrfrk6m\b06jaa02.chd" sha1="2ea53ef492da63183a28c54afde07fce323fe42e" />
+	</machine>
+	<machine name="gtrfrk7m\b17jaa02">
+		<category>Games</category>
+		<description>gtrfrk7m\b17jaa02</description>
+		<disk name="gtrfrk7m\b17jaa02.chd" sha1="daf23982abbab882882f89b3a9d985df36252cae" />
+	</machine>
+	<machine name="gtrfrk8m\c08jaa02">
+		<category>Games</category>
+		<description>gtrfrk8m\c08jaa02</description>
+		<disk name="gtrfrk8m\c08jaa02.chd" sha1="7a1d97f74ec4d643ff7d3981d66b551cbf9e57f0" />
+	</machine>
+	<machine name="gtrfrks\886__a02">
+		<category>Games</category>
+		<description>gtrfrks\886__a02</description>
+		<disk name="gtrfrks\886__a02.chd" sha1="f34f5678cfc0292e65e114480f167866664f4173" />
+	</machine>
+	<machine name="gtrfrks\886__c02">
+		<category>Games</category>
+		<description>gtrfrks\886__c02</description>
+		<disk name="gtrfrks\886__c02.chd" sha1="80293512c4b914ef98acb1bbc7e3a2ed944a0dad" />
+	</machine>
+	<machine name="gtrfrks\886__d02">
+		<category>Games</category>
+		<description>gtrfrks\886__d02</description>
+		<disk name="gtrfrks\886__d02.chd" sha1="8d6681d6cacd054a047ad984184fa0dfa383ecb9" />
+	</machine>
+	<machine name="gtrhroac\slax_restore_dvd_ver.1.0.5">
+		<category>Games</category>
+		<description>gtrhroac\slax_restore_dvd_ver.1.0.5</description>
+		<disk name="gtrhroac\slax_restore_dvd_ver.1.0.5.chd" sha1="c063c0032bf88e4ec7a3b973323e9c84a231079a" />
+	</machine>
+	<machine name="gundamos\gdx-0013">
+		<category>Games</category>
+		<description>gundamos\gdx-0013</description>
+		<disk name="gundamos\gdx-0013.chd" sha1="f97dceb9b4c4adff51d222ab2e6b9b0fe36394a8" />
+	</machine>
+	<machine name="gundcb79\cdv-10010">
+		<category>Games</category>
+		<description>gundcb79\cdv-10010</description>
+		<disk name="gundcb79\cdv-10010.chd" sha1="88b97408315515909e79d101b37f580fd1f079ce" />
+	</machine>
+	<machine name="gundcb79\cdv-10024b">
+		<category>Games</category>
+		<description>gundcb79\cdv-10024b</description>
+		<disk name="gundcb79\cdv-10024b.chd" sha1="acc344d7583df191e7c60ff968dedcfe12600018" />
+	</machine>
+	<machine name="gundcb83\cdv-10030">
+		<category>Games</category>
+		<description>gundcb83\cdv-10030</description>
+		<disk name="gundcb83\cdv-10030.chd" sha1="fc4afdd465e397a12a58714ed9c7a35863580869" />
+	</machine>
+	<machine name="gundcb83\cdv-10031">
+		<category>Games</category>
+		<description>gundcb83\cdv-10031</description>
+		<disk name="gundcb83\cdv-10031.chd" sha1="ab165b0c8753c1ab5d9cce82af7ed720a2f83c45" />
+	</machine>
+	<machine name="gundcb83\cdv-10037b">
+		<category>Games</category>
+		<description>gundcb83\cdv-10037b</description>
+		<disk name="gundcb83\cdv-10037b.chd" sha1="f25cb967127d06bef24c64c731c087fc44c1face" />
+	</machine>
+	<machine name="gundmgd\gdl-0001">
+		<category>Games</category>
+		<description>gundmgd\gdl-0001</description>
+		<disk name="gundmgd\gdl-0001.chd" sha1="0430b7c8e6cc82998ded511bc52a9fb2a10002cd" />
+	</machine>
+	<machine name="gundmxgd\gdl-0006">
+		<category>Games</category>
+		<description>gundmxgd\gdl-0006</description>
+		<disk name="gundmxgd\gdl-0006.chd" sha1="4f3e37363a8533995a4579137c7ea01252f8faca" />
+	</machine>
+	<machine name="gvrxpsup\vr_xp_system_6-11-2002">
+		<category>Games</category>
+		<description>gvrxpsup\vr_xp_system_6-11-2002</description>
+		<disk name="gvrxpsup\vr_xp_system_6-11-2002.chd" sha1="c2b586a0106632bcaddc1df8077ee9c226537d2b" />
+	</machine>
+	<machine name="gvrxpsys\globalvr_xp_system">
+		<category>Games</category>
+		<description>gvrxpsys\globalvr_xp_system</description>
+		<disk name="gvrxpsys\globalvr_xp_system.chd" sha1="83a784fe038acbd651544b3fa3b17ceb11bbeeab" />
+	</machine>
+	<machine name="haremchl\haremchl">
+		<category>Games</category>
+		<description>haremchl\haremchl</description>
+		<disk name="haremchl\haremchl.chd" sha1="abbab347c0d7c5eef0465d0eee770754a452e874" />
+	</machine>
+	<machine name="heatof11\703eaa02">
+		<category>Games</category>
+		<description>heatof11\703eaa02</description>
+		<disk name="heatof11\703eaa02.chd" sha1="f8a87eacfdbbd22659f39c7a72e3895f0a7697b7" />
+	</machine>
+	<machine name="hostinv\hostinv">
+		<category>Games</category>
+		<description>hostinv\hostinv</description>
+		<disk name="hostinv\hostinv.chd" sha1="3cb86c62e80be98a717172b717f7276a0e5f6830" />
+	</machine>
+	<machine name="hotd3\gdx-0001">
+		<category>Games</category>
+		<description>hotd3\gdx-0001</description>
+		<disk name="hotd3\gdx-0001.chd" sha1="e41a2b236ec26db2d8b07643b8222e64440d1f31" />
+	</machine>
+	<machine name="hyperath\gv021-j1">
+		<category>Games</category>
+		<description>hyperath\gv021-j1</description>
+		<disk name="hyperath\gv021-j1.chd" sha1="579442444025b18da658cd6455c51459fbc3de0e" />
+	</machine>
+	<machine name="hyperv2\hyperv2_pqi_6-12-02">
+		<category>Games</category>
+		<description>hyperv2\hyperv2_pqi_6-12-02</description>
+		<disk name="hyperv2\hyperv2_pqi_6-12-02.chd" sha1="44473f2950c0e108acb0961579a46f4765e379f7" />
+	</machine>
+	<machine name="hyperv2a\hyperv2_pqi_9-30-01">
+		<category>Games</category>
+		<description>hyperv2a\hyperv2_pqi_9-30-01</description>
+		<disk name="hyperv2a\hyperv2_pqi_9-30-01.chd" sha1="7a8c201a83a45609d0242a20441891f5204d7dd1" />
+	</machine>
+	<machine name="ikaruga\gdl-0010">
+		<category>Games</category>
+		<description>ikaruga\gdl-0010</description>
+		<disk name="ikaruga\gdl-0010.chd" sha1="58a592ba217847808940608548a1bfdf0ae9e713" />
+	</machine>
+	<machine name="inidv3cy\gds-0039a">
+		<category>Games</category>
+		<description>inidv3cy\gds-0039a</description>
+		<disk name="inidv3cy\gds-0039a.chd" sha1="44aab273f836aa81728b1a00fdfdc2561d0984aa" />
+	</machine>
+	<machine name="inidv3cy\gds-0039b">
+		<category>Games</category>
+		<description>inidv3cy\gds-0039b</description>
+		<disk name="inidv3cy\gds-0039b.chd" sha1="b5eaae06ee3c81d57c0190bd709c690372a4cca6" />
+	</machine>
+	<machine name="initd\gds-0020">
+		<category>Games</category>
+		<description>initd\gds-0020</description>
+		<disk name="initd\gds-0020.chd" sha1="e1766340da8191ab51a67477876d1806f2153a7e" />
+	</machine>
+	<machine name="initd\gds-0020b">
+		<category>Games</category>
+		<description>initd\gds-0020b</description>
+		<disk name="initd\gds-0020b.chd" sha1="08a594af2933144d341a299e3160d3c8281b7241" />
+	</machine>
+	<machine name="initdexp\gds-0025">
+		<category>Games</category>
+		<description>initdexp\gds-0025</description>
+		<disk name="initdexp\gds-0025.chd" sha1="00f4c62a16862e814798df9fa6ed0471745760b7" />
+	</machine>
+	<machine name="initdexp\gds-0025a">
+		<category>Games</category>
+		<description>initdexp\gds-0025a</description>
+		<disk name="initdexp\gds-0025a.chd" sha1="d6ec4295122e3d69b9e109778ab1cb0cb0dfc839" />
+	</machine>
+	<machine name="initdv2j\gds-0026">
+		<category>Games</category>
+		<description>initdv2j\gds-0026</description>
+		<disk name="initdv2j\gds-0026.chd" sha1="07d1dda89e7f5b5377888feaef1dff32c18e63f1" />
+	</machine>
+	<machine name="initdv2j\gds-0026a">
+		<category>Games</category>
+		<description>initdv2j\gds-0026a</description>
+		<disk name="initdv2j\gds-0026a.chd" sha1="44790194a7a32ca9faf02403821bf23015ec8f3c" />
+	</machine>
+	<machine name="initdv2j\gds-0026b">
+		<category>Games</category>
+		<description>initdv2j\gds-0026b</description>
+		<disk name="initdv2j\gds-0026b.chd" sha1="54cc643e1f850cfaea7d39f6778b662125cba111" />
+	</machine>
+	<machine name="initdv2j\gds-0027">
+		<category>Games</category>
+		<description>initdv2j\gds-0027</description>
+		<disk name="initdv2j\gds-0027.chd" sha1="c146e8c4d71d1a0cbe836a0b50dea87797869da8" />
+	</machine>
+	<machine name="initdv3e\gds-0033">
+		<category>Games</category>
+		<description>initdv3e\gds-0033</description>
+		<disk name="initdv3e\gds-0033.chd" sha1="98fb1bd119fc33ef14fcaba3eb2347836469a75b" />
+	</machine>
+	<machine name="initdv3j\gds-0032b">
+		<category>Games</category>
+		<description>initdv3j\gds-0032b</description>
+		<disk name="initdv3j\gds-0032b.chd" sha1="3b4d5686c26d07eed8c835b07516da9840c1b905" />
+	</machine>
+	<machine name="initdv3j\gds-0032c">
+		<category>Games</category>
+		<description>initdv3j\gds-0032c</description>
+		<disk name="initdv3j\gds-0032c.chd" sha1="d92bca7c8a7920c99b23710f5bdbeed1fbec12d2" />
+	</machine>
+	<machine name="jingystm\gdl-0037">
+		<category>Games</category>
+		<description>jingystm\gdl-0037</description>
+		<disk name="jingystm\gdl-0037.chd" sha1="864f3b16409730f80b132bee0ef497257bc15128" />
+	</machine>
+	<machine name="jojo\cap-jjk000">
+		<category>Games</category>
+		<description>jojo\cap-jjk000</description>
+		<disk name="jojo\cap-jjk000.chd" sha1="a24e174aaaf47f98312a38129645026a613cd344" />
+	</machine>
+	<machine name="jojo\cap-jjk-2">
+		<category>Games</category>
+		<description>jojo\cap-jjk-2</description>
+		<disk name="jojo\cap-jjk-2.chd" sha1="ce22d10f2b35a0e00f8d83642b97842c9b2327fa" />
+	</machine>
+	<machine name="jojo\cap-jjk-3">
+		<category>Games</category>
+		<description>jojo\cap-jjk-3</description>
+		<disk name="jojo\cap-jjk-3.chd" sha1="dc6e74b5e02e13f62cb8c4e234dd6061501e49c1" />
+	</machine>
+	<machine name="jojoba\cap-jjm-0">
+		<category>Games</category>
+		<description>jojoba\cap-jjm-0</description>
+		<disk name="jojoba\cap-jjm-0.chd" sha1="1651896d127dbf32af99175ae91227cd90675aaa" />
+	</machine>
+	<machine name="jojoba\cap-jjm-1">
+		<category>Games</category>
+		<description>jojoba\cap-jjm-1</description>
+		<disk name="jojoba\cap-jjm-1.chd" sha1="8628d3fa555fbd5f4121082e925c1834b76c5e65" />
+	</machine>
+	<machine name="jppyex98\811jaa02">
+		<category>Games</category>
+		<description>jppyex98\811jaa02</description>
+		<disk name="jppyex98\811jaa02.chd" sha1="e9580172d58b38841f643651ae0bcaf24fd5f118" />
+	</machine>
+	<machine name="junai\nb8003">
+		<category>Games</category>
+		<description>junai\nb8003</description>
+		<disk name="junai\nb8003.chd" sha1="098925d09cfdd2c970edf40054b36423f6e71a42" />
+	</machine>
+	<machine name="junai2\nb8005">
+		<category>Games</category>
+		<description>junai2\nb8005</description>
+		<disk name="junai2\nb8005.chd" sha1="ec11caa96833b80324e68f0345b000d702eaf6cb" />
+	</machine>
+	<machine name="karous\gdl-0040">
+		<category>Games</category>
+		<description>karous\gdl-0040</description>
+		<disk name="karous\gdl-0040.chd" sha1="16db8962307a7259e4a5321be7e3b76ac391b539" />
+	</machine>
+	<machine name="kbm\gq974-ja a02">
+		<category>Games</category>
+		<description>kbm\gq974-ja a02</description>
+		<disk name="kbm\gq974-ja a02.chd" sha1="80086676c00c9ca06ec14e305ea4523b6576e47f" />
+	</machine>
+	<machine name="kbm\gq974-ja c01">
+		<category>Games</category>
+		<description>kbm\gq974-ja c01</description>
+		<disk name="kbm\gq974-ja c01.chd" sha1="975a4a59f842b8a7edad79b307e489cc88bef24d" />
+	</machine>
+	<machine name="kbm\gu974-ka a01">
+		<category>Games</category>
+		<description>kbm\gu974-ka a01</description>
+		<disk name="kbm\gu974-ka a01.chd" sha1="07d3d6abcb13b2c2a556f2eed7e89e3d11febf1b" />
+	</machine>
+	<machine name="kbm\gu974-ka a02">
+		<category>Games</category>
+		<description>kbm\gu974-ka a02</description>
+		<disk name="kbm\gu974-ka a02.chd" sha1="9e358b0551b650a432e685ec82d3df2433e2aac3" />
+	</machine>
+	<machine name="kbm2nd\a01 ja a01">
+		<category>Games</category>
+		<description>kbm2nd\a01 ja a01</description>
+		<disk name="kbm2nd\a01 ja a01.chd" sha1="6a661dd737c83130febe771402a159859afeffba" />
+	</machine>
+	<machine name="kbm2nd\a01 ja a02">
+		<category>Games</category>
+		<description>kbm2nd\a01 ja a02</description>
+		<disk name="kbm2nd\a01 ja a02.chd" sha1="e1ffc0bd4ea169951ed9ceaf090dbb1511a46601" />
+	</machine>
+	<machine name="kbm3rd\a12jaa01">
+		<category>Games</category>
+		<description>kbm3rd\a12jaa01</description>
+		<disk name="kbm3rd\a12jaa01.chd" sha1="ea30bf1273bce772f09063bfc8a74df360c743a7" />
+	</machine>
+	<machine name="kbm3rd\a12jaa02">
+		<category>Games</category>
+		<description>kbm3rd\a12jaa02</description>
+		<disk name="kbm3rd\a12jaa02.chd" sha1="6bf7adbd637a0ce0c19b57187d3e46fabea99363" />
+	</machine>
+	<machine name="kdeadeye\054uaa01">
+		<category>Games</category>
+		<description>kdeadeye\054uaa01</description>
+		<disk name="kdeadeye\054uaa01.chd" sha1="a05079e4e5024ca66b7f6b81de74695d86c62dd8" />
+	</machine>
+	<machine name="keyboard\gds-0017">
+		<category>Games</category>
+		<description>keyboard\gds-0017</description>
+		<disk name="keyboard\gds-0017.chd" sha1="89457044e9dbed792d4081b85f24d75d0f4d75a7" />
+	</machine>
+	<machine name="kokoroj2\cdp-00146">
+		<category>Games</category>
+		<description>kokoroj2\cdp-00146</description>
+		<disk name="kokoroj2\cdp-00146.chd" sha1="0b37e0ea2380ecd9abef2ccd6a8096d76d2ba344" />
+	</machine>
+	<machine name="konam80s\826eaa01">
+		<category>Games</category>
+		<description>konam80s\826eaa01</description>
+		<disk name="konam80s\826eaa01.chd" sha1="be5f8b31fd18ba631fe98c2132c56abf20193419" />
+	</machine>
+	<machine name="konhaji\nb8019">
+		<category>Games</category>
+		<description>konhaji\nb8019</description>
+		<disk name="konhaji\nb8019.chd" sha1="a7b6dc0374b374b02e4a4eaf706330f961ebb563" />
+	</machine>
+	<machine name="kurucham\gdl-0034">
+		<category>Games</category>
+		<description>kurucham\gdl-0034</description>
+		<disk name="kurucham\gdl-0034.chd" sha1="48a7d20811a6658d749c495db8aa802d1172a8db" />
+	</machine>
+	<machine name="lacrazyc\gv027-a1">
+		<category>Games</category>
+		<description>lacrazyc\gv027-a1</description>
+		<disk name="lacrazyc\gv027-a1.chd" sha1="840d0d4876cf1b814c9d8db975aa6c92e1fe4039" />
+	</machine>
+	<machine name="lacrazyc\gv027j1">
+		<category>Games</category>
+		<description>lacrazyc\gv027j1</description>
+		<disk name="lacrazyc\gv027j1.chd" sha1="e7e6749ac65de7771eb8fed7d5eefaec3f902255" />
+	</machine>
+	<machine name="lasstixx\lasstixx">
+		<category>Games</category>
+		<description>lasstixx\lasstixx</description>
+		<disk name="lasstixx\lasstixx.chd" sha1="b8f6138e1f1840c193e786c56dab03c512f3e21f" />
+	</machine>
+	<machine name="lsrquiz\lsrquiz">
+		<category>Games</category>
+		<description>lsrquiz\lsrquiz</description>
+		<disk name="lsrquiz\lsrquiz.chd" sha1="41fb6cd0c9d36bd77e9c3db69d36801edc791e96" />
+	</machine>
+	<machine name="lsrquiz2i\lsrquiz2">
+		<category>Games</category>
+		<description>lsrquiz2i\lsrquiz2</description>
+		<disk name="lsrquiz2i\lsrquiz2.chd" sha1="78e261df1c548fa492e6cf37a9469640bb8816bf" />
+	</machine>
+	<machine name="lsrquizg\laserquizgreek2pro">
+		<category>Games</category>
+		<description>lsrquizg\laserquizgreek2pro</description>
+		<disk name="lsrquizg\laserquizgreek2pro.chd" sha1="8538915b4a0078f19197a5562e37ed3e6d0429a4" />
+	</machine>
+	<machine name="lupinsho\gds-0018">
+		<category>Games</category>
+		<description>lupinsho\gds-0018</description>
+		<disk name="lupinsho\gds-0018.chd" sha1="3b7d5dd917b9a2cc9b7b51aad22f8e75383c3301" />
+	</machine>
+	<machine name="lupinsho\gds-0018a">
+		<category>Games</category>
+		<description>lupinsho\gds-0018a</description>
+		<disk name="lupinsho\gds-0018a.chd" sha1="c4ed336d4be039bd6673fccd097579f3500d6eca" />
+	</machine>
+	<machine name="luptype\gds-0021a">
+		<category>Games</category>
+		<description>luptype\gds-0021a</description>
+		<disk name="luptype\gds-0021a.chd" sha1="48eee537035359745c697cc511a2639da467af91" />
+	</machine>
+	<machine name="meltyb\gdl-0039">
+		<category>Games</category>
+		<description>meltyb\gdl-0039</description>
+		<disk name="meltyb\gdl-0039.chd" sha1="f78ba3b0c6c75fc5a1447a1e6cb13168974c5416" />
+	</machine>
+	<machine name="meltyb\gdl-0039a">
+		<category>Games</category>
+		<description>meltyb\gdl-0039a</description>
+		<disk name="meltyb\gdl-0039a.chd" sha1="5a405492fbb77f7b7ba1ba14f0e19e19fcce571e" />
+	</machine>
+	<machine name="meltybld\gdl-0028">
+		<category>Games</category>
+		<description>meltybld\gdl-0028</description>
+		<disk name="meltybld\gdl-0028.chd" sha1="203eb63166cc71d734288ea58799425c7feb07cc" />
+	</machine>
+	<machine name="meltybld\gdl-0028c">
+		<category>Games</category>
+		<description>meltybld\gdl-0028c</description>
+		<disk name="meltybld\gdl-0028c.chd" sha1="9759abdb822b5bff8ad064ebf3a79417c128d377" />
+	</machine>
+	<machine name="mgnumber\magicnumber">
+		<category>Games</category>
+		<description>mgnumber\magicnumber</description>
+		<disk name="mgnumber\magicnumber.chd" sha1="60e1fadc42694742d19cc0ac2b6e99e9e33faa3d" />
+	</machine>
+	<machine name="mgprem11\mgprem11">
+		<category>Games</category>
+		<description>mgprem11\mgprem11</description>
+		<disk name="mgprem11\mgprem11.chd" sha1="7808db33d5949f6c86d12b32bc388c12377e7038" />
+	</machine>
+	<machine name="mj2\gdx-0006c">
+		<category>Games</category>
+		<description>mj2\gdx-0006c</description>
+		<disk name="mj2\gdx-0006c.chd" sha1="545ef902833d53822a8544dfc3f7538ee6025c9e" />
+	</machine>
+	<machine name="mj2\gdx-0006f">
+		<category>Games</category>
+		<description>mj2\gdx-0006f</description>
+		<disk name="mj2\gdx-0006f.chd" sha1="d3900ca5135f9001e642c78b4d323d353880b41b" />
+	</machine>
+	<machine name="mj2\gdx-0006g">
+		<category>Games</category>
+		<description>mj2\gdx-0006g</description>
+		<disk name="mj2\gdx-0006g.chd" sha1="b8c8b440d4cd2488be78e3a002058ea5b176a1f2" />
+	</machine>
+	<machine name="mj3\gdx-0017c">
+		<category>Games</category>
+		<description>mj3\gdx-0017c</description>
+		<disk name="mj3\gdx-0017c.chd" sha1="72545708369aefe8fac82fb0b67774390bb956c6" />
+	</machine>
+	<machine name="mj3\gdx-0017d">
+		<category>Games</category>
+		<description>mj3\gdx-0017d</description>
+		<disk name="mj3\gdx-0017d.chd" sha1="d90e06bd1e4c637cb9949d411da11537e72ac3d2" />
+	</machine>
+	<machine name="mj3\gdx-0017f">
+		<category>Games</category>
+		<description>mj3\gdx-0017f</description>
+		<disk name="mj3\gdx-0017f.chd" sha1="8641be9b2e1d8eb33cf27d3444956c0117debc2f" />
+	</machine>
+	<machine name="mj3evo\gdx-0021a">
+		<category>Games</category>
+		<description>mj3evo\gdx-0021a</description>
+		<disk name="mj3evo\gdx-0021a.chd" sha1="02c67e8f618b6f4de54898b0c0033b4e0077f2b5" />
+	</machine>
+	<machine name="mj3evo\gdx-0021b">
+		<category>Games</category>
+		<description>mj3evo\gdx-0021b</description>
+		<disk name="mj3evo\gdx-0021b.chd" sha1="c97d1dc95cdf1b4bd5d7cf6b4db0757f3d6bd723" />
+	</machine>
+	<machine name="mj3evoup\gdx-0023">
+		<category>Games</category>
+		<description>mj3evoup\gdx-0023</description>
+		<disk name="mj3evoup\gdx-0023.chd" sha1="fd88b7abff4f0932ac650d103e52ac598e82e5fb" />
+	</machine>
+	<machine name="mj3up\gdx-0019">
+		<category>Games</category>
+		<description>mj3up\gdx-0019</description>
+		<disk name="mj3up\gdx-0019.chd" sha1="39ac33e857a6f66814c8fc5487705dbf43d47888" />
+	</machine>
+	<machine name="mjgalpri\nb8001">
+		<category>Games</category>
+		<description>mjgalpri\nb8001</description>
+		<disk name="mjgalpri\nb8001.chd" sha1="7860688f8152ba7fdaeef5fec9eeb8e85c90b9a5" />
+	</machine>
+	<machine name="mjmania\nb8007">
+		<category>Games</category>
+		<description>mjmania\nb8007</description>
+		<disk name="mjmania\nb8007.chd" sha1="777668854058b1586f599d266d1cea55c35aa30d" />
+	</machine>
+	<machine name="moeru\gdl-0013">
+		<category>Games</category>
+		<description>moeru\gdl-0013</description>
+		<disk name="moeru\gdl-0013.chd" sha1="12108adc8292e145aeb6b68c8450f6a626bda5ee" />
+	</machine>
+	<machine name="mogitate\nb8006">
+		<category>Games</category>
+		<description>mogitate\nb8006</description>
+		<disk name="mogitate\nb8006.chd" sha1="334c37710affc852bec750721280488530b3d1e0" />
+	</machine>
+	<machine name="mok\gds-0022">
+		<category>Games</category>
+		<description>mok\gds-0022</description>
+		<disk name="mok\gds-0022.chd" sha1="ddd6bf6a93f44f04199b278149ded19b26cdcab4" />
+	</machine>
+	<machine name="monkeyba\gds-0008">
+		<category>Games</category>
+		<description>monkeyba\gds-0008</description>
+		<disk name="monkeyba\gds-0008.chd" sha1="91d28f2e304d390f27f3b8a651d53ddd48d6169d" />
+	</machine>
+	<machine name="mrtlbeat\b47jxb02">
+		<category>Games</category>
+		<description>mrtlbeat\b47jxb02</description>
+		<disk name="mrtlbeat\b47jxb02.chd" sha1="6bbe8d6169ef692bd8995da564bd5a97b6bf0b31" />
+	</machine>
+	<machine name="mtchxl5k\r5b">
+		<category>Games</category>
+		<description>mtchxl5k\r5b</description>
+		<disk name="mtchxl5k\r5b.chd" sha1="37c2562053f0f4ed18c72a8ea04be371a6ac8413" />
+	</machine>
+	<machine name="mtchxl5k\r5e">
+		<category>Games</category>
+		<description>mtchxl5k\r5e</description>
+		<disk name="mtchxl5k\r5e.chd" sha1="a07dc6da346bee999f822a3517ea1d65a68dd4a2" />
+	</machine>
+	<machine name="mtchxl5k\r5i">
+		<category>Games</category>
+		<description>mtchxl5k\r5i</description>
+		<disk name="mtchxl5k\r5i.chd" sha1="e776a842b557f402e179862397b2ded5cf926702" />
+	</machine>
+	<machine name="mtchxl6k\r02">
+		<category>Games</category>
+		<description>mtchxl6k\r02</description>
+		<disk name="mtchxl6k\r02.chd" sha1="eaaf26d2b700f16138090de7f372b40b93e8dba9" />
+	</machine>
+	<machine name="mtchxl6k\r04">
+		<category>Games</category>
+		<description>mtchxl6k\r04</description>
+		<disk name="mtchxl6k\r04.chd" sha1="c4a40bb84de4a54fd4ee6f5d2179a1cb9fac2b09" />
+	</machine>
+	<machine name="mtchxl6k\r07">
+		<category>Games</category>
+		<description>mtchxl6k\r07</description>
+		<disk name="mtchxl6k\r07.chd" sha1="95599e181d9249db09464420522180d753857f3b" />
+	</machine>
+	<machine name="mtchxlgld\r00">
+		<category>Games</category>
+		<description>mtchxlgld\r00</description>
+		<disk name="mtchxlgld\r00.chd" sha1="635e267f1abea060ce813eb7e78b88d57ea3f951" />
+	</machine>
+	<machine name="mtchxlgld\r01">
+		<category>Games</category>
+		<description>mtchxlgld\r01</description>
+		<disk name="mtchxlgld\r01.chd" sha1="9946bb14d3f77eadbbc606ca9c79f233e402189b" />
+	</machine>
+	<machine name="mtouchxl\r1">
+		<category>Games</category>
+		<description>mtouchxl\r1</description>
+		<disk name="mtouchxl\r1.chd" sha1="874545bfc48eacba4c4887d1c45a40ebc7da456a" />
+	</machine>
+	<machine name="nagano98\720jaa01">
+		<category>Games</category>
+		<description>nagano98\720jaa01</description>
+		<disk name="nagano98\720jaa01.chd" sha1="437160996551ef4dfca43899d1d14beca62eb4c9" />
+	</machine>
+	<machine name="nagano98\nagano98">
+		<category>Games</category>
+		<description>nagano98\nagano98</description>
+		<disk name="nagano98\nagano98.chd" sha1="1be7bd4531f249ff2233dd40a206c8d60054a8c6" />
+	</machine>
+	<machine name="ndcfboxa\gds-0042a">
+		<category>Games</category>
+		<description>ndcfboxa\gds-0042a</description>
+		<disk name="ndcfboxa\gds-0042a.chd" sha1="a6f9d402c9f57fc8a5378090e6ff7d2d58810454" />
+	</machine>
+	<machine name="netchu02c\npy1cd0c">
+		<category>Games</category>
+		<description>netchu02c\npy1cd0c</description>
+		<disk name="netchu02c\npy1cd0c.chd" sha1="6b7a85dfdc90080a876e973b1c782a31491362d7" />
+	</machine>
+	<machine name="nfsgt\need for speed gt disk 1 1.1.0 rev c">
+		<category>Games</category>
+		<description>nfsgt\need for speed gt disk 1 1.1.0 rev c</description>
+		<disk name="nfsgt\need for speed gt disk 1 1.1.0 rev c.chd" sha1="49d967a808f415d3ceb59a5758ee5b3fc4cfb551" />
+	</machine>
+	<machine name="nfsgt\need for speed gt disk 2 1.1.0 rev c">
+		<category>Games</category>
+		<description>nfsgt\need for speed gt disk 2 1.1.0 rev c</description>
+		<disk name="nfsgt\need for speed gt disk 2 1.1.0 rev c.chd" sha1="abbae9e61936079112c25c2b7bf2bbb608345ed2" />
+	</machine>
+	<machine name="nfsug\nfsug1_1-disc1">
+		<category>Games</category>
+		<description>nfsug\nfsug1_1-disc1</description>
+		<disk name="nfsug\nfsug1_1-disc1.chd" sha1="25a9f0606ac3909bd7c4f3f3a59c6782e3c84712" />
+	</machine>
+	<machine name="nfsug\nfsug1_1-disc2">
+		<category>Games</category>
+		<description>nfsug\nfsug1_1-disc2</description>
+		<disk name="nfsug\nfsug1_1-disc2.chd" sha1="5b0be45eb3fcd27ba513baca1da633f9e9a4c5ef" />
+	</machine>
+	<machine name="nfsug\nfsug-recovery">
+		<category>Games</category>
+		<description>nfsug\nfsug-recovery</description>
+		<disk name="nfsug\nfsug-recovery.chd" sha1="e306bacb3498582a025706ff81a665776b8a18da" />
+	</machine>
+	<machine name="ngdup23a\gds-0023a">
+		<category>Games</category>
+		<description>ngdup23a\gds-0023a</description>
+		<disk name="ngdup23a\gds-0023a.chd" sha1="3a306c90ff2ecb9858578a96429097295cc3e284" />
+	</machine>
+	<machine name="ngdup23c\gds-0023c">
+		<category>Games</category>
+		<description>ngdup23c\gds-0023c</description>
+		<disk name="ngdup23c\gds-0023c.chd" sha1="a2885169cb5bedbf2352e9f34947e40a8ec93552" />
+	</machine>
+	<machine name="ngdup23e\gds-0023e">
+		<category>Games</category>
+		<description>ngdup23e\gds-0023e</description>
+		<disk name="ngdup23e\gds-0023e.chd" sha1="ec5d6dea6ca7b0e461f4d4571ece40cb755b9249" />
+	</machine>
+	<machine name="nichisel\nb80sp">
+		<category>Games</category>
+		<description>nichisel\nb80sp</description>
+		<disk name="nichisel\nb80sp.chd" sha1="3bf53fef4b002bfd8515e4133f636e1c9b031931" />
+	</machine>
+	<machine name="nuretemi\nb8016">
+		<category>Games</category>
+		<description>nuretemi\nb8016</description>
+		<disk name="nuretemi\nb8016.chd" sha1="76c7257e6c98e9dd8c594489c3104b2d032a9099" />
+	</machine>
+	<machine name="odeontw\twister32_17_3">
+		<category>Games</category>
+		<description>odeontw\twister32_17_3</description>
+		<disk name="odeontw\twister32_17_3.chd" sha1="a40ec484708e22059f7186415283084ebf01323e" />
+	</machine>
+	<machine name="odeontw2\odeontw2">
+		<category>Games</category>
+		<description>odeontw2\odeontw2</description>
+		<disk name="odeontw2\odeontw2.chd" sha1="f39e09f35b65a6ae9f1eba4a22f970626b7d3b71" />
+	</machine>
+	<machine name="ollie\gdx-0007">
+		<category>Games</category>
+		<description>ollie\gdx-0007</description>
+		<disk name="ollie\gdx-0007.chd" sha1="0a3ceb57f1c53154d8b449c38d0546cf35342a50" />
+	</machine>
+	<machine name="outr2\gdx-0004a">
+		<category>Games</category>
+		<description>outr2\gdx-0004a</description>
+		<disk name="outr2\gdx-0004a.chd" sha1="055a13a5dc4f54e6b6bdf5ce29dbda14cc9741d7" />
+	</machine>
+	<machine name="outr2st\gdx-0011">
+		<category>Games</category>
+		<description>outr2st\gdx-0011</description>
+		<disk name="outr2st\gdx-0011.chd" sha1="b2cc163109c7f218ce83c76cd995c34e5d2f2812" />
+	</machine>
+	<machine name="outr2st\gdx-0011a">
+		<category>Games</category>
+		<description>outr2st\gdx-0011a</description>
+		<disk name="outr2st\gdx-0011a.chd" sha1="097c0c746f3bd2b926a7a9a03f868d99b8f77b09" />
+	</machine>
+	<machine name="outr2st\gdx-0014">
+		<category>Games</category>
+		<description>outr2st\gdx-0014</description>
+		<disk name="outr2st\gdx-0014.chd" sha1="95fa57242e3b708c134c2a34616b745d96c6c811" />
+	</machine>
+	<machine name="outr2st\gdx-0014a">
+		<category>Games</category>
+		<description>outr2st\gdx-0014a</description>
+		<disk name="outr2st\gdx-0014a.chd" sha1="ed60aa1a402bcb01229b18987af199566b930b0b" />
+	</machine>
+	<machine name="pcnfrk\881jaa02">
+		<category>Games</category>
+		<description>pcnfrk\881jaa02</description>
+		<disk name="pcnfrk\881jaa02.chd" sha1="dad3eab14bb4535dd52885fef022720caf280e2b" />
+	</machine>
+	<machine name="pcnfrk\881xxb02">
+		<category>Games</category>
+		<description>pcnfrk\881xxb02</description>
+		<disk name="pcnfrk\881xxb02.chd" sha1="9252ff1841584c06506f58c9a9cefbc82b32187d" />
+	</machine>
+	<machine name="pcnfrk10m\d40aaa02">
+		<category>Games</category>
+		<description>pcnfrk10m\d40aaa02</description>
+		<disk name="pcnfrk10m\d40aaa02.chd" sha1="638c19588c5f9967eb5623a3a979ac68e7c96dae" />
+	</machine>
+	<machine name="pcnfrk10m\d40aca02">
+		<category>Games</category>
+		<description>pcnfrk10m\d40aca02</description>
+		<disk name="pcnfrk10m\d40aca02.chd" sha1="3a23808e13b689f3ed2a1fa1ce541a4b82765d97" />
+	</machine>
+	<machine name="pcnfrk2m\912aaa02">
+		<category>Games</category>
+		<description>pcnfrk2m\912aaa02</description>
+		<disk name="pcnfrk2m\912aaa02.chd" sha1="0abc1c32c71c535ee2deb3e1fa574f1e723b97b0" />
+	</machine>
+	<machine name="pcnfrk2m\912kaa02">
+		<category>Games</category>
+		<description>pcnfrk2m\912kaa02</description>
+		<disk name="pcnfrk2m\912kaa02.chd" sha1="f817054453b7d66260813fe823f348280b4e9902" />
+	</machine>
+	<machine name="pcnfrk3m\a23aaa02">
+		<category>Games</category>
+		<description>pcnfrk3m\a23aaa02</description>
+		<disk name="pcnfrk3m\a23aaa02.chd" sha1="aab3b2e1167f0b4ab101d77fa3bb25db8ab01437" />
+	</machine>
+	<machine name="pcnfrk3m\a23jaa02">
+		<category>Games</category>
+		<description>pcnfrk3m\a23jaa02</description>
+		<disk name="pcnfrk3m\a23jaa02.chd" sha1="89e365f61a4db889621d7d9d9917bcfa2c09704e" />
+	</machine>
+	<machine name="pcnfrk3m\a23kaa02">
+		<category>Games</category>
+		<description>pcnfrk3m\a23kaa02</description>
+		<disk name="pcnfrk3m\a23kaa02.chd" sha1="5b853cc25eb583ed36d8cd402235b4f5c9ce065a" />
+	</machine>
+	<machine name="pcnfrk4m\a25aaa02">
+		<category>Games</category>
+		<description>pcnfrk4m\a25aaa02</description>
+		<disk name="pcnfrk4m\a25aaa02.chd" sha1="cea168d38a4052ef5f30dc00a80529bbd8a31097" />
+	</machine>
+	<machine name="pcnfrk4m\a25aba02">
+		<category>Games</category>
+		<description>pcnfrk4m\a25aba02</description>
+		<disk name="pcnfrk4m\a25aba02.chd" sha1="eb8eed41c715f39a426433224671adc36d4b0262" />
+	</machine>
+	<machine name="pcnfrk4m\a25jaa02">
+		<category>Games</category>
+		<description>pcnfrk4m\a25jaa02</description>
+		<disk name="pcnfrk4m\a25jaa02.chd" sha1="8a0b761d1c282d927e2daf92519654a1c91ee1ab" />
+	</machine>
+	<machine name="pcnfrk4m\a25jba02">
+		<category>Games</category>
+		<description>pcnfrk4m\a25jba02</description>
+		<disk name="pcnfrk4m\a25jba02.chd" sha1="5f4aae359da610352c1004cfa1a32064d8f55d0e" />
+	</machine>
+	<machine name="pcnfrk4m\a25kaa02">
+		<category>Games</category>
+		<description>pcnfrk4m\a25kaa02</description>
+		<disk name="pcnfrk4m\a25kaa02.chd" sha1="6c9084773c6964e794bd096822da4413aa7305ef" />
+	</machine>
+	<machine name="pcnfrk5m\b05aaa02">
+		<category>Games</category>
+		<description>pcnfrk5m\b05aaa02</description>
+		<disk name="pcnfrk5m\b05aaa02.chd" sha1="71e244ba03d6e761921c24f2a2ae5835f0a69021" />
+	</machine>
+	<machine name="pcnfrk5m\b05jaa02">
+		<category>Games</category>
+		<description>pcnfrk5m\b05jaa02</description>
+		<disk name="pcnfrk5m\b05jaa02.chd" sha1="7a6e7940d1441cff1d9be1bc3affc029fe6dc9e4" />
+	</machine>
+	<machine name="pcnfrk5m\b05jba02">
+		<category>Games</category>
+		<description>pcnfrk5m\b05jba02</description>
+		<disk name="pcnfrk5m\b05jba02.chd" sha1="822149db553ca78ad8174719a657dbbd2776b922" />
+	</machine>
+	<machine name="pcnfrk5m\b05kaa02">
+		<category>Games</category>
+		<description>pcnfrk5m\b05kaa02</description>
+		<disk name="pcnfrk5m\b05kaa02.chd" sha1="10e7ca2b0d8ed29f5882cccd735b6d1cb13aca21" />
+	</machine>
+	<machine name="pcnfrk6m\b16aaa02">
+		<category>Games</category>
+		<description>pcnfrk6m\b16aaa02</description>
+		<disk name="pcnfrk6m\b16aaa02.chd" sha1="d268548e7cbfb22a8127509aeb84b4487b0e7460" />
+	</machine>
+	<machine name="pcnfrk7m\c07aaa02">
+		<category>Games</category>
+		<description>pcnfrk7m\c07aaa02</description>
+		<disk name="pcnfrk7m\c07aaa02.chd" sha1="3edb219d5fd7cf25c851fa02c7c1926c9e2baa02" />
+	</machine>
+	<machine name="pcnfrk7m\c07jaa02">
+		<category>Games</category>
+		<description>pcnfrk7m\c07jaa02</description>
+		<disk name="pcnfrk7m\c07jaa02.chd" sha1="96c410745d1fd14059bf11987655ed998a9b79dd" />
+	</machine>
+	<machine name="pcnfrk7m\c07jba02">
+		<category>Games</category>
+		<description>pcnfrk7m\c07jba02</description>
+		<disk name="pcnfrk7m\c07jba02.chd" sha1="25e1a3ff7886c409d16e40ca1798b01b11546755" />
+	</machine>
+	<machine name="pcnfrk7m\c07jca02">
+		<category>Games</category>
+		<description>pcnfrk7m\c07jca02</description>
+		<disk name="pcnfrk7m\c07jca02.chd" sha1="a81a35360933ab8a7630cf5e8a8c6988714cfa0d" />
+	</machine>
+	<machine name="pcnfrk7m\c07jda02">
+		<category>Games</category>
+		<description>pcnfrk7m\c07jda02</description>
+		<disk name="pcnfrk7m\c07jda02.chd" sha1="7c22ebbda11bdaf85c3441d7a6f3497994cd957f" />
+	</machine>
+	<machine name="pcnfrk8m\c38aaa02">
+		<category>Games</category>
+		<description>pcnfrk8m\c38aaa02</description>
+		<disk name="pcnfrk8m\c38aaa02.chd" sha1="df1699e6216cfccf5ff0cad8ad2b66a8c4c8cfc9" />
+	</machine>
+	<machine name="pcnfrk9m\d09aaa02">
+		<category>Games</category>
+		<description>pcnfrk9m\d09aaa02</description>
+		<disk name="pcnfrk9m\d09aaa02.chd" sha1="593706872e3a541acfe4d9527c3a5e89cc193e98" />
+	</machine>
+	<machine name="pcnfrk9m\d09aba02">
+		<category>Games</category>
+		<description>pcnfrk9m\d09aba02</description>
+		<disk name="pcnfrk9m\d09aba02.chd" sha1="a817d1c7fdb354b7d2d5c08f92a352c76a2b1a72" />
+	</machine>
+	<machine name="pnchmn2\a09jaa02">
+		<category>Games</category>
+		<description>pnchmn2\a09jaa02</description>
+		<disk name="pnchmn2\a09jaa02.chd" sha1="b085fbe76d5ef87578744b45b874b5f79147e586" />
+	</machine>
+	<machine name="pokoachu\nb8012">
+		<category>Games</category>
+		<description>pokoachu\nb8012</description>
+		<disk name="pokoachu\nb8012.chd" sha1="be6450351d6da4c96cbff353d587980a2728e306" />
+	</machine>
+	<machine name="polystar\623jaa02">
+		<category>Games</category>
+		<description>polystar\623jaa02</description>
+		<disk name="polystar\623jaa02.chd" sha1="e7d9e628a3e0e085e084e4e3630fa5e3a7345547" />
+	</machine>
+	<machine name="popn4\gq986jaa01">
+		<category>Games</category>
+		<description>popn4\gq986jaa01</description>
+		<disk name="popn4\gq986jaa01.chd" sha1="e5368ac029b0bdf29943ae66677b5521ae1176e1" />
+	</machine>
+	<machine name="popn6\gqa16jaa01">
+		<category>Games</category>
+		<description>popn6\gqa16jaa01</description>
+		<disk name="popn6\gqa16jaa01.chd" sha1="7a7e475d06c74a273f821fdfde0743b33d566e4c" />
+	</machine>
+	<machine name="popn7\b00jab01">
+		<category>Games</category>
+		<description>popn7\b00jab01</description>
+		<disk name="popn7\b00jab01.chd" sha1="259c733ca4d30281205b46b7bf8d60c9d01aa818" />
+	</machine>
+	<machine name="popn8\gqb30jaa02">
+		<category>Games</category>
+		<description>popn8\gqb30jaa02</description>
+		<disk name="popn8\gqb30jaa02.chd" sha1="69d26af2bd85a5a510049fd2f6e36bcabee81fd1" />
+	</machine>
+	<machine name="popnanm\gq987jaa01">
+		<category>Games</category>
+		<description>popnanm\gq987jaa01</description>
+		<disk name="popnanm\gq987jaa01.chd" sha1="ee1f9cf480c01ef356451cec30e5303d6c433758" />
+	</machine>
+	<machine name="popnanm\gq987jaa02">
+		<category>Games</category>
+		<description>popnanm\gq987jaa02</description>
+		<disk name="popnanm\gq987jaa02.chd" sha1="47f90cc940af50c8d91751ec27b45070a95d4d58" />
+	</machine>
+	<machine name="popnanm2\a02jaa01">
+		<category>Games</category>
+		<description>popnanm2\a02jaa01</description>
+		<disk name="popnanm2\a02jaa01.chd" sha1="9f66a62bbe49f77254f24fb8759f78d078250bbf" />
+	</machine>
+	<machine name="popnanm2\a02jac01">
+		<category>Games</category>
+		<description>popnanm2\a02jac01</description>
+		<disk name="popnanm2\a02jac01.chd" sha1="e81203b6812336c4d00476377193340031ef11b1" />
+	</machine>
+	<machine name="popnanm2\gea02jaa02">
+		<category>Games</category>
+		<description>popnanm2\gea02jaa02</description>
+		<disk name="popnanm2\gea02jaa02.chd" sha1="b482d0898cafeafcb020d81d40bd8915c0440f1e" />
+	</machine>
+	<machine name="popnmt\976jaa01">
+		<category>Games</category>
+		<description>popnmt\976jaa01</description>
+		<disk name="popnmt\976jaa01.chd" sha1="622a9350107e9fb17609ea1a234ca35489915da7" />
+	</machine>
+	<machine name="popnmt\976jaa02">
+		<category>Games</category>
+		<description>popnmt\976jaa02</description>
+		<disk name="popnmt\976jaa02.chd" sha1="8a5fda9d98fbf7c9d702bf650fb131a89925eb2b" />
+	</machine>
+	<machine name="popnmt\976jba01">
+		<category>Games</category>
+		<description>popnmt\976jba01</description>
+		<disk name="popnmt\976jba01.chd" sha1="f8a70ca0718dc222cebbef238b5954494503d315" />
+	</machine>
+	<machine name="powyak96\powyak96">
+		<category>Games</category>
+		<description>powyak96\powyak96</description>
+		<disk name="powyak96\powyak96.chd" sha1="ebd0ea18ff9ce300ea1e30d66a739a96acfb0621" />
+	</machine>
+	<machine name="powyakex\802jab02">
+		<category>Games</category>
+		<description>powyakex\802jab02</description>
+		<disk name="powyakex\802jab02.chd" sha1="460cc9f0b2514ec1da06b0a1d7b52fe43220d181" />
+	</machine>
+	<machine name="ppd\977kaa01">
+		<category>Games</category>
+		<description>ppd\977kaa01</description>
+		<disk name="ppd\977kaa01.chd" sha1="7af9f4949ffa10ea5fc18b6c88c2abc710df3cf9" />
+	</machine>
+	<machine name="ppd\977kaa02">
+		<category>Games</category>
+		<description>ppd\977kaa02</description>
+		<disk name="ppd\977kaa02.chd" sha1="0feb5ac56269ad4a8401fcfe3bb98b01a0169177" />
+	</machine>
+	<machine name="ppp\977jaa01">
+		<category>Games</category>
+		<description>ppp\977jaa01</description>
+		<disk name="ppp\977jaa01.chd" sha1="59c03d8eb366167feef741d42d9d8b54bfeb3c1e" />
+	</machine>
+	<machine name="ppp\977jaa02">
+		<category>Games</category>
+		<description>ppp\977jaa02</description>
+		<disk name="ppp\977jaa02.chd" sha1="bd07c25ee3e1edc962997f6a5bb1700897231fb2" />
+	</machine>
+	<machine name="ppp\a11jaa01">
+		<category>Games</category>
+		<description>ppp\a11jaa01</description>
+		<disk name="ppp\a11jaa01.chd" sha1="539ec6f1c1d198b0d6ce5543eadcbb4d9917fa42" />
+	</machine>
+	<machine name="ppp\a11jaa02">
+		<category>Games</category>
+		<description>ppp\a11jaa02</description>
+		<disk name="ppp\a11jaa02.chd" sha1="575069570cb4a2b58b199a1329d45b189a20fcc9" />
+	</machine>
+	<machine name="ppp11\gc977jaa01">
+		<category>Games</category>
+		<description>ppp11\gc977jaa01</description>
+		<disk name="ppp11\gc977jaa01.chd" sha1="7ed1f4b55105c93fec74468436bfb1d540bce944" />
+	</machine>
+	<machine name="ppp11\gc977jaa02">
+		<category>Games</category>
+		<description>ppp11\gc977jaa02</description>
+		<disk name="ppp11\gc977jaa02.chd" sha1="74ce8c90575fd562807def7d561392d0f91f2bc6" />
+	</machine>
+	<machine name="przonegd\prizezonegold_201">
+		<category>Games</category>
+		<description>przonegd\prizezonegold_201</description>
+		<disk name="przonegd\prizezonegold_201.chd" sha1="54eec0d7b8629f8e8a4c9b99184ece0be0e8eb06" />
+	</machine>
+	<machine name="psyvar2\gdl-0024">
+		<category>Games</category>
+		<description>psyvar2\gdl-0024</description>
+		<disk name="psyvar2\gdl-0024.chd" sha1="4898b21fb1f44f34fcf1730f64cb0491e9195327" />
+	</machine>
+	<machine name="pumpit1\19990930">
+		<category>Games</category>
+		<description>pumpit1\19990930</description>
+		<disk name="pumpit1\19990930.chd" sha1="a848061806c56ba30c75a24233300f175fb3eb9d" />
+	</machine>
+	<machine name="puyofev\gds-0031">
+		<category>Games</category>
+		<description>puyofev\gds-0031</description>
+		<disk name="puyofev\gds-0031.chd" sha1="500146b9023522fd2798e3e72de4ebfa54e9bf32" />
+	</machine>
+	<machine name="puyofev\gds-0034">
+		<category>Games</category>
+		<description>puyofev\gds-0034</description>
+		<disk name="puyofev\gds-0034.chd" sha1="a051dc280c2d8f67a2d5ca1ecded4354edf0ef36" />
+	</machine>
+	<machine name="qofd3\cdp-10062">
+		<category>Games</category>
+		<description>qofd3\cdp-10062</description>
+		<disk name="qofd3\cdp-10062.chd" sha1="abe337cb8782155c4cb92895ba22454a175d479d" />
+	</machine>
+	<machine name="qofd3\cdv-10026d">
+		<category>Games</category>
+		<description>qofd3\cdv-10026d</description>
+		<disk name="qofd3\cdv-10026d.chd" sha1="b079778f7837100a9b4fa2a536a4efc7817dd2d2" />
+	</machine>
+	<machine name="qofd3\cdv-10028">
+		<category>Games</category>
+		<description>qofd3\cdv-10028</description>
+		<disk name="qofd3\cdv-10028.chd" sha1="9f0f64cb4278cf51a42a21f880cda82b585c63f6" />
+	</machine>
+	<machine name="qofdtbk\cdp-10078">
+		<category>Games</category>
+		<description>qofdtbk\cdp-10078</description>
+		<disk name="qofdtbk\cdp-10078.chd" sha1="f7dde6a95c8b9087f984f92248c22a3b148ef645" />
+	</machine>
+	<machine name="qofdtbk\cdp-10136">
+		<category>Games</category>
+		<description>qofdtbk\cdp-10136</description>
+		<disk name="qofdtbk\cdp-10136.chd" sha1="3bfb6258bf9c08e1c8056183d02fe8aa3b65db49" />
+	</machine>
+	<machine name="qofdtbk\cdv-10035b">
+		<category>Games</category>
+		<description>qofdtbk\cdv-10035b</description>
+		<disk name="qofdtbk\cdv-10035b.chd" sha1="710776b88e7403193c1e0889bbd2d15fc8a92880" />
+	</machine>
+	<machine name="questofd\cdv-10005c">
+		<category>Games</category>
+		<description>questofd\cdv-10005c</description>
+		<disk name="questofd\cdv-10005c.chd" sha1="b30238cf8697fb7313fedbe75b70641e9418090f" />
+	</machine>
+	<machine name="questofd\cdv-10018">
+		<category>Games</category>
+		<description>questofd\cdv-10018</description>
+		<disk name="questofd\cdv-10018.chd" sha1="46b00118450f68d5e9319ee3111db47efe3c3098" />
+	</machine>
+	<machine name="quizard\quizard12">
+		<category>Games</category>
+		<description>quizard\quizard12</description>
+		<disk name="quizard\quizard12.chd" sha1="6e41683b96b74e903040842aeb18437ad7813c82" />
+	</machine>
+	<machine name="quizard4\quizard4r40">
+		<category>Games</category>
+		<description>quizard4\quizard4r40</description>
+		<disk name="quizard4\quizard4r40.chd" sha1="288cc37a994e4f1cbd47aa8c92342879c6fc0b87" />
+	</machine>
+	<machine name="quizardff\quizardff">
+		<category>Games</category>
+		<description>quizardff\quizardff</description>
+		<disk name="quizardff\quizardff.chd" sha1="ac533040379c1350066e778e3a86d1beb11c6f71" />
+	</machine>
+	<machine name="quizqgd\gdl-0017">
+		<category>Games</category>
+		<description>quizqgd\gdl-0017</description>
+		<disk name="quizqgd\gdl-0017.chd" sha1="2cdf36ca3a1bd25aa1f68240da3e318df375c652" />
+	</machine>
+	<machine name="radirgy\gdl-0032">
+		<category>Games</category>
+		<description>radirgy\gdl-0032</description>
+		<disk name="radirgy\gdl-0032.chd" sha1="d6078b8ab91afad5d7da13b39fbb09ab1865cce2" />
+	</machine>
+	<machine name="radirgy\gdl-0032a">
+		<category>Games</category>
+		<description>radirgy\gdl-0032a</description>
+		<disk name="radirgy\gdl-0032a.chd" sha1="9316e0ff90fab69f57b23afbb60de7e6344c2a45" />
+	</machine>
+	<machine name="redearth\cap-wzd-3">
+		<category>Games</category>
+		<description>redearth\cap-wzd-3</description>
+		<disk name="redearth\cap-wzd-3.chd" sha1="a6ff67093db6bc80ee5fc46e4300e0177b213a52" />
+	</machine>
+	<machine name="renaimj\nb8008">
+		<category>Games</category>
+		<description>renaimj\nb8008</description>
+		<disk name="renaimj\nb8008.chd" sha1="8dd445030e287f9e4380277d2163c4163182ab51" />
+	</machine>
+	<machine name="scg05nt\gdx-0010b">
+		<category>Games</category>
+		<description>scg05nt\gdx-0010b</description>
+		<disk name="scg05nt\gdx-0010b.chd" sha1="8da05ff36679f45b2b43d9c5ca3177b8a9e76af5" />
+	</machine>
+	<machine name="scg05nt\gdx-0010c">
+		<category>Games</category>
+		<description>scg05nt\gdx-0010c</description>
+		<disk name="scg05nt\gdx-0010c.chd" sha1="ef3d7577960a21cc71b4523fa26880f7897b628c" />
+	</machine>
+	<machine name="scg06nt\gdx-0018a">
+		<category>Games</category>
+		<description>scg06nt\gdx-0018a</description>
+		<disk name="scg06nt\gdx-0018a.chd" sha1="3c10775aefc5e3e49837bf473fb32e94507ee892" />
+	</machine>
+	<machine name="sengomjk\nb8002">
+		<category>Games</category>
+		<description>sengomjk\nb8002</description>
+		<disk name="sengomjk\nb8002.chd" sha1="0fac6bbe52bc7ed56ce786ed0690f7e150fc4f3e" />
+	</machine>
+	<machine name="senko\gdl-0030">
+		<category>Games</category>
+		<description>senko\gdl-0030</description>
+		<disk name="senko\gdl-0030.chd" sha1="2ea7d93343b2826a25363642bc4d378dca531638" />
+	</machine>
+	<machine name="senko\gdl-0030a">
+		<category>Games</category>
+		<description>senko\gdl-0030a</description>
+		<disk name="senko\gdl-0030a.chd" sha1="50813f6bde947c5b045a67827ba86b6ab0c29f5c" />
+	</machine>
+	<machine name="senkosp\gdl-0038">
+		<category>Games</category>
+		<description>senkosp\gdl-0038</description>
+		<disk name="senkosp\gdl-0038.chd" sha1="15955788d403a1991aa1be26ed9ace60fd909622" />
+	</machine>
+	<machine name="sfiii\cap-sf3-3">
+		<category>Games</category>
+		<description>sfiii\cap-sf3-3</description>
+		<disk name="sfiii\cap-sf3-3.chd" sha1="20aa46f8ffeb235205dc95cfd8fba42c7d102355" />
+	</machine>
+	<machine name="sfiii3\cap-33s-2">
+		<category>Games</category>
+		<description>sfiii3\cap-33s-2</description>
+		<disk name="sfiii3\cap-33s-2.chd" sha1="5a090956fc6d68e496ac42854199059898f2fe16" />
+	</machine>
+	<machine name="sfish2\cdp-00386b">
+		<category>Games</category>
+		<description>sfish2\cdp-00386b</description>
+		<disk name="sfish2\cdp-00386b.chd" sha1="2cb357a930bb7fa668949717ec6daaad2669d137" />
+	</machine>
+	<machine name="sfish2\cdp-00428">
+		<category>Games</category>
+		<description>sfish2\cdp-00428</description>
+		<disk name="sfish2\cdp-00428.chd" sha1="166cb5518fa5e0ab15d40dade70fa8913089dcd2" />
+	</machine>
+	<machine name="sfz3ugd\gdl-0002">
+		<category>Games</category>
+		<description>sfz3ugd\gdl-0002</description>
+		<disk name="sfz3ugd\gdl-0002.chd" sha1="fceb1014a1c673c91a4529fff75aebfd734d5f4e" />
+	</machine>
+	<machine name="shaktam\gds-0002b">
+		<category>Games</category>
+		<description>shaktam\gds-0002b</description>
+		<disk name="shaktam\gds-0002b.chd" sha1="c656497b44d5ca4743aa1a8d836af2bfa3484dd5" />
+	</machine>
+	<machine name="shaktamb\gds-0016">
+		<category>Games</category>
+		<description>shaktamb\gds-0016</description>
+		<disk name="shaktamb\gds-0016.chd" sha1="c44f50ded8054d7d89b00c720120ccc6dd9686e0" />
+	</machine>
+	<machine name="shaktmsp\gds-0013">
+		<category>Games</category>
+		<description>shaktmsp\gds-0013</description>
+		<disk name="shaktmsp\gds-0013.chd" sha1="5a40ba644ffb7650e8f9774a9d583b30874e9dee" />
+	</machine>
+	<machine name="shambros\sb01-100">
+		<category>Games</category>
+		<description>shambros\sb01-100</description>
+		<disk name="shambros\sb01-100.chd" sha1="abd1d61871bcb4635acc691e35ec386823763ba2" />
+	</machine>
+	<machine name="shikgam2\gdl-0021">
+		<category>Games</category>
+		<description>shikgam2\gdl-0021</description>
+		<disk name="shikgam2\gdl-0021.chd" sha1="c88bfabcd6ec74fa99c7a6e5cec50f526f074ed2" />
+	</machine>
+	<machine name="simpbowl\829uaa02">
+		<category>Games</category>
+		<description>simpbowl\829uaa02</description>
+		<disk name="simpbowl\829uaa02.chd" sha1="2ec4cc608d5582e478ee047b60ccee67b52f060c" />
+	</machine>
+	<machine name="slashout\gds-0004">
+		<category>Games</category>
+		<description>slashout\gds-0004</description>
+		<disk name="slashout\gds-0004.chd" sha1="afcaa4f5efaf9ffad3a687d1d5bd9270bbf94281" />
+	</machine>
+	<machine name="spkrbtl\gds-0005">
+		<category>Games</category>
+		<description>spkrbtl\gds-0005</description>
+		<disk name="spkrbtl\gds-0005.chd" sha1="a3abd6df5cbe3ec4eadf54c8471caee31dd8c452" />
+	</machine>
+	<machine name="sprtjam\gds-0003">
+		<category>Games</category>
+		<description>sprtjam\gds-0003</description>
+		<disk name="sprtjam\gds-0003.chd" sha1="79a0d8e1aa3e6f660ef4f302d9d54c1a6d2057e3" />
+	</machine>
+	<machine name="ss2005\gdl-0031">
+		<category>Games</category>
+		<description>ss2005\gdl-0031</description>
+		<disk name="ss2005\gdl-0031.chd" sha1="1fdc3084b95bfdb64a77461f34b471e464573160" />
+	</machine>
+	<machine name="ss2005\gdl-0031a">
+		<category>Games</category>
+		<description>ss2005\gdl-0031a</description>
+		<disk name="ss2005\gdl-0031a.chd" sha1="6702a3a67c3e40217e382578e4eb8d0ddc5dbbe4" />
+	</machine>
+	<machine name="starseek\gdl-0005">
+		<category>Games</category>
+		<description>starseek\gdl-0005</description>
+		<disk name="starseek\gdl-0005.chd" sha1="04bb039110950a5ec99f79a3a2e114fe3cbb86a6" />
+	</machine>
+	<machine name="taiko11\t11100-1-na-dvd0-a">
+		<category>Games</category>
+		<description>taiko11\t11100-1-na-dvd0-a</description>
+		<disk name="taiko11\t11100-1-na-dvd0-a.chd" sha1="5d06c17582db871a6430397e465914afbf1840a5" />
+	</machine>
+	<machine name="taiko2\nm-002">
+		<category>Games</category>
+		<description>taiko2\nm-002</description>
+		<disk name="taiko2\nm-002.chd" sha1="cede127f3d87f894ccaa1d77c8b279f209f6a8e4" />
+	</machine>
+	<machine name="taiko3\nm-003">
+		<category>Games</category>
+		<description>taiko3\nm-003</description>
+		<disk name="taiko3\nm-003.chd" sha1="9af3491c7fae51a311ff37657410145e67a3046a" />
+	</machine>
+	<machine name="taiko4\tk-41">
+		<category>Games</category>
+		<description>taiko4\tk-41</description>
+		<disk name="taiko4\tk-41.chd" sha1="6a5b960e792e4b291cdcc9e5ac4bcf84967e30e7" />
+	</machine>
+	<machine name="taiko5\tk-5">
+		<category>Games</category>
+		<description>taiko5\tk-5</description>
+		<disk name="taiko5\tk-5.chd" sha1="7e1b66d3f5d51faecdcd0f70cf3969ef6e6dca0d" />
+	</machine>
+	<machine name="taiko6\tk-6">
+		<category>Games</category>
+		<description>taiko6\tk-6</description>
+		<disk name="taiko6\tk-6.chd" sha1="ca8b8dfccc2022094c428b5e0b6391a77ec351f4" />
+	</machine>
+	<machine name="taiko7\tk71_cd01">
+		<category>Games</category>
+		<description>taiko7\tk71_cd01</description>
+		<disk name="taiko7\tk71_cd01.chd" sha1="f2a88cfcc3cf8691987bed27c3e20a7fc828a7db" />
+	</machine>
+	<machine name="taiko8\tk8100-1-na-dvd0-a">
+		<category>Games</category>
+		<description>taiko8\tk8100-1-na-dvd0-a</description>
+		<disk name="taiko8\tk8100-1-na-dvd0-a.chd" sha1="a06b32741b3eb61084d8176306005d08d36eb987" />
+	</machine>
+	<machine name="taikort\tk-n">
+		<category>Games</category>
+		<description>taikort\tk-n</description>
+		<disk name="taikort\tk-n.chd" sha1="3987d163a47dd8616b7c15dbbbaea75f0762cce3" />
+	</machine>
+	<machine name="takoron\gdl-0042">
+		<category>Games</category>
+		<description>takoron\gdl-0042</description>
+		<disk name="takoron\gdl-0042.chd" sha1="ca5235d12a677c1ad02f57529c33d221d43e6b07" />
+	</machine>
+	<machine name="tcfboxa\gdt-0022a">
+		<category>Games</category>
+		<description>tcfboxa\gdt-0022a</description>
+		<disk name="tcfboxa\gdt-0022a.chd" sha1="14973058d87eff93782f59878ec856a7be994b6e" />
+	</machine>
+	<machine name="tetkiwam\gdl-0020">
+		<category>Games</category>
+		<description>tetkiwam\gdl-0020</description>
+		<disk name="tetkiwam\gdl-0020.chd" sha1="55813b6487b303da544611f16b9d74b23184590c" />
+	</machine>
+	<machine name="tfupdate\gdt-0011">
+		<category>Games</category>
+		<description>tfupdate\gdt-0011</description>
+		<disk name="tfupdate\gdt-0011.chd" sha1="fbfd7960ca7070721e25c08ccc428a2e0cf4766f" />
+	</machine>
+	<machine name="thenanpa\nb8011">
+		<category>Games</category>
+		<description>thenanpa\nb8011</description>
+		<disk name="thenanpa\nb8011.chd" sha1="730848295802b8596929ffd22b81712ec4ea30a6" />
+	</machine>
+	<machine name="tmosh\673jaa01">
+		<category>Games</category>
+		<description>tmosh\673jaa01</description>
+		<disk name="tmosh\673jaa01.chd" sha1="eaa76073749f9db48c1bee3dff9bea955683c8a8" />
+	</machine>
+	<machine name="tmoshs\755jaa01">
+		<category>Games</category>
+		<description>tmoshs\755jaa01</description>
+		<disk name="tmoshs\755jaa01.chd" sha1="fc742a0b763ba38350ba7eb5d775948632aafd9d" />
+	</machine>
+	<machine name="tmoshsp\756jaa01">
+		<category>Games</category>
+		<description>tmoshsp\756jaa01</description>
+		<disk name="tmoshsp\756jaa01.chd" sha1="5e6d349ad1a22c0dbb1ec26aa05febc830254339" />
+	</machine>
+	<machine name="tmoshsp\756jab01">
+		<category>Games</category>
+		<description>tmoshsp\756jab01</description>
+		<disk name="tmoshsp\756jab01.chd" sha1="b2c59b9801debccbbd986728152f314535c67e53" />
+	</machine>
+	<machine name="torarech\nb8018">
+		<category>Games</category>
+		<description>torarech\nb8018</description>
+		<disk name="torarech\nb8018.chd" sha1="b6cf54735bf6fded2ffb17e6fac84ae9a86ccaf2" />
+	</machine>
+	<machine name="totlvice\639eba01">
+		<category>Games</category>
+		<description>totlvice\639eba01</description>
+		<disk name="totlvice\639eba01.chd" sha1="d95c13575e015169b126f7e8492d150bd7e5ebda" />
+	</machine>
+	<machine name="totlvice\639jad01">
+		<category>Games</category>
+		<description>totlvice\639jad01</description>
+		<disk name="totlvice\639jad01.chd" sha1="39d41d5a9d1c40636d174c8bb8172b1121e313f8" />
+	</machine>
+	<machine name="totlvice\639uac01">
+		<category>Games</category>
+		<description>totlvice\639uac01</description>
+		<disk name="totlvice\639uac01.chd" sha1="88431b8a0ce83c156c8b19efbba1af901b859404" />
+	</machine>
+	<machine name="trgheart\gdl-0036">
+		<category>Games</category>
+		<description>trgheart\gdl-0036</description>
+		<disk name="trgheart\gdl-0036.chd" sha1="ad13054ced0932faddd919c638b88ff135b97ef7" />
+	</machine>
+	<machine name="trgheart\gdl-0036a">
+		<category>Games</category>
+		<description>trgheart\gdl-0036a</description>
+		<disk name="trgheart\gdl-0036a.chd" sha1="05b0d6fde7282db97fb58ad941090e356e02934c" />
+	</machine>
+	<machine name="trizeal\gdl-0026">
+		<category>Games</category>
+		<description>trizeal\gdl-0026</description>
+		<disk name="trizeal\gdl-0026.chd" sha1="9288904f376a07177975b7c453e2ad2bf491c3e2" />
+	</machine>
+	<machine name="tropchnc\gc968_ver_01">
+		<category>Games</category>
+		<description>tropchnc\gc968_ver_01</description>
+		<disk name="tropchnc\gc968_ver_01.chd" sha1="e96731a68e306876b9665cb9c1d69b9aa38acc3b" />
+	</machine>
+	<machine name="truckk\tkk2-a">
+		<category>Games</category>
+		<description>truckk\tkk2-a</description>
+		<disk name="truckk\tkk2-a.chd" sha1="6b7c3686b22a508c44f67295b188504b757dd482" />
+	</machine>
+	<machine name="tsuwaku\nb8017">
+		<category>Games</category>
+		<description>tsuwaku\nb8017</description>
+		<disk name="tsuwaku\nb8017.chd" sha1="0db86e6157b4bd402f0c41d0d69c1a80d2156b27" />
+	</machine>
+	<machine name="ujlnow\ul1-a">
+		<category>Games</category>
+		<description>ujlnow\ul1-a</description>
+		<disk name="ujlnow\ul1-a.chd" sha1="676f2c530f8d422ab9895ea04a43b2e9272fb8f8" />
+	</machine>
+	<machine name="undefeat\gdl-0035">
+		<category>Games</category>
+		<description>undefeat\gdl-0035</description>
+		<disk name="undefeat\gdl-0035.chd" sha1="cee38c3953fad9f05dbbc669eebb465fc4c9db8b" />
+	</machine>
+	<machine name="usagiym\gdl-0022">
+		<category>Games</category>
+		<description>usagiym\gdl-0022</description>
+		<disk name="usagiym\gdl-0022.chd" sha1="8e65d1821e0907ead1e81d97e4685a01e24b2053" />
+	</machine>
+	<machine name="vathlete\gds-0019">
+		<category>Games</category>
+		<description>vathlete\gds-0019</description>
+		<disk name="vathlete\gds-0019.chd" sha1="ab062cfc0e731ddb1c6bb3acf83650b20b3f7b4a" />
+	</machine>
+	<machine name="vcop3\gdx-0003a">
+		<category>Games</category>
+		<description>vcop3\gdx-0003a</description>
+		<disk name="vcop3\gdx-0003a.chd" sha1="04cd12bec50a9e9f1f05e7b7c2ef396800a385dd" />
+	</machine>
+	<machine name="vcop3\gdx-0003b">
+		<category>Games</category>
+		<description>vcop3\gdx-0003b</description>
+		<disk name="vcop3\gdx-0003b.chd" sha1="4268aadb83c880d4f3dab1d43ddd0a3a2f8befa2" />
+	</machine>
+	<machine name="vf4\gds-0012">
+		<category>Games</category>
+		<description>vf4\gds-0012</description>
+		<disk name="vf4\gds-0012.chd" sha1="da231483b5351ab9f9eb0e6e8cd6c2a26d1f8f72" />
+	</machine>
+	<machine name="vf4\gds-0012b">
+		<category>Games</category>
+		<description>vf4\gds-0012b</description>
+		<disk name="vf4\gds-0012b.chd" sha1="700bd2389b6dd9d8a78abc0289bbd241093a0260" />
+	</machine>
+	<machine name="vf4\gds-0012c">
+		<category>Games</category>
+		<description>vf4\gds-0012c</description>
+		<disk name="vf4\gds-0012c.chd" sha1="dcaeddea0dc089eadda8ba4579328aca3a613c4b" />
+	</machine>
+	<machine name="vf4evo\gds-0024a">
+		<category>Games</category>
+		<description>vf4evo\gds-0024a</description>
+		<disk name="vf4evo\gds-0024a.chd" sha1="92fa11005708d7b1c1d2608dfc3033c30a885b47" />
+	</machine>
+	<machine name="vf4evo\gds-0024b">
+		<category>Games</category>
+		<description>vf4evo\gds-0024b</description>
+		<disk name="vf4evo\gds-0024b.chd" sha1="42fba5d95454750ad80df2ce0db2996f71307914" />
+	</machine>
+	<machine name="vf4evo\gds-0024c">
+		<category>Games</category>
+		<description>vf4evo\gds-0024c</description>
+		<disk name="vf4evo\gds-0024c.chd" sha1="0509863a8ab2080abd004510b381037e1891e37b" />
+	</machine>
+	<machine name="vf4tuned\gds-0036a">
+		<category>Games</category>
+		<description>vf4tuned\gds-0036a</description>
+		<disk name="vf4tuned\gds-0036a.chd" sha1="b6c9cbe09b4cbe0faefe0bb09f429a6856663eaa" />
+	</machine>
+	<machine name="vf4tuned\gds-0036d">
+		<category>Games</category>
+		<description>vf4tuned\gds-0036d</description>
+		<disk name="vf4tuned\gds-0036d.chd" sha1="2a2737e035f690946897bbb25943f2c5230eca99" />
+	</machine>
+	<machine name="vf4tuned\gds-0036f">
+		<category>Games</category>
+		<description>vf4tuned\gds-0036f</description>
+		<disk name="vf4tuned\gds-0036f.chd" sha1="68edece4239e5adfef9df143defb711ff2b4db72" />
+	</machine>
+	<machine name="vnight\vpn1cd0">
+		<category>Games</category>
+		<description>vnight\vpn1cd0</description>
+		<disk name="vnight\vpn1cd0.chd" sha1="714bd19eee3b31a060223003e4567e405ce04cd7" />
+	</machine>
+	<machine name="vs2002ex\gdt-0002">
+		<category>Games</category>
+		<description>vs2002ex\gdt-0002</description>
+		<disk name="vs2002ex\gdt-0002.chd" sha1="e7bd72799b26900db77a545e0823c2dd607c5bd1" />
+	</machine>
+	<machine name="vs2002j\gdt-0001">
+		<category>Games</category>
+		<description>vs2002j\gdt-0001</description>
+		<disk name="vs2002j\gdt-0001.chd" sha1="6c513f45561ccb8a76a7dbef38de7dbae83d6925" />
+	</machine>
+	<machine name="vs2002t3\gdt-0012">
+		<category>Games</category>
+		<description>vs2002t3\gdt-0012</description>
+		<disk name="vs2002t3\gdt-0012.chd" sha1="d533b99edea5814d446e80744166f3f1630c9d98" />
+	</machine>
+	<machine name="vs4\gdt-0014">
+		<category>Games</category>
+		<description>vs4\gdt-0014</description>
+		<disk name="vs4\gdt-0014.chd" sha1="e7f7304b1c9075f37b8fed4e8d3f22f7fc0ae5ab" />
+	</machine>
+	<machine name="vs4\gdt-0014b">
+		<category>Games</category>
+		<description>vs4\gdt-0014b</description>
+		<disk name="vs4\gdt-0014b.chd" sha1="5d038a76a101fafcab5a514d3911f727becd7091" />
+	</machine>
+	<machine name="vs4\gdt-0015">
+		<category>Games</category>
+		<description>vs4\gdt-0015</description>
+		<disk name="vs4\gdt-0015.chd" sha1="3fa43fdab579b657cb8aeebb315d98cf0d24f921" />
+	</machine>
+	<machine name="vs4\gdt-0015a">
+		<category>Games</category>
+		<description>vs4\gdt-0015a</description>
+		<disk name="vs4\gdt-0015a.chd" sha1="471cdaa3a14c37249f2dd47f6a661e325dd1cf8f" />
+	</machine>
+	<machine name="vs42006\gdt-0020b">
+		<category>Games</category>
+		<description>vs42006\gdt-0020b</description>
+		<disk name="vs42006\gdt-0020b.chd" sha1="ac875c5d8da72e75186790acf839e775050d3591" />
+	</machine>
+	<machine name="vs42006\gdt-0020d">
+		<category>Games</category>
+		<description>vs42006\gdt-0020d</description>
+		<disk name="vs42006\gdt-0020d.chd" sha1="09000f5b6ef680c603a16ea8028414aec0cc05f2" />
+	</machine>
+	<machine name="vs42k6ex\gdt-0021">
+		<category>Games</category>
+		<description>vs42k6ex\gdt-0021</description>
+		<disk name="vs42k6ex\gdt-0021.chd" sha1="fa1511d3a0f7755df77ec535f78beff0c5a7fcbe" />
+	</machine>
+	<machine name="vs4j\gdt-0013c">
+		<category>Games</category>
+		<description>vs4j\gdt-0013c</description>
+		<disk name="vs4j\gdt-0013c.chd" sha1="b6483c83973bacb8b66bbeff4c26ae37b2b28ca9" />
+	</machine>
+	<machine name="vs4j\gdt-0013e">
+		<category>Games</category>
+		<description>vs4j\gdt-0013e</description>
+		<disk name="vs4j\gdt-0013e.chd" sha1="8f839d3ade4019131f18bb327e69087ed52e1cc4" />
+	</machine>
+	<machine name="vstrik3\gds-0006">
+		<category>Games</category>
+		<description>vstrik3\gds-0006</description>
+		<disk name="vstrik3\gds-0006.chd" sha1="44bfd24f44272c8fd7f5f9294005c6cc53222ef3" />
+	</machine>
+	<machine name="vtennis2\gds-0015a">
+		<category>Games</category>
+		<description>vtennis2\gds-0015a</description>
+		<disk name="vtennis2\gds-0015a.chd" sha1="5db1ef70b6db63f8a15e1d64cdf0170e80209eb4" />
+	</machine>
+	<machine name="vtennisg\gds-0011">
+		<category>Games</category>
+		<description>vtennisg\gds-0011</description>
+		<disk name="vtennisg\gds-0011.chd" sha1="5ae669832805139f973dc86ab7cab66aa8166ac0" />
+	</machine>
+	<machine name="wanganmd\wmn1-a">
+		<category>Games</category>
+		<description>wanganmd\wmn1-a</description>
+		<disk name="wanganmd\wmn1-a.chd" sha1="4254e987e71d0d4038a87f11dc1a304396b3dffc" />
+	</machine>
+	<machine name="wanganmr\wmr1-a">
+		<category>Games</category>
+		<description>wanganmr\wmr1-a</description>
+		<disk name="wanganmr\wmr1-a.chd" sha1="02feab4380dcc2dd95c85b209192f858bafc721e" />
+	</machine>
+	<machine name="wangmid\gdx-0008b">
+		<category>Games</category>
+		<description>wangmid\gdx-0008b</description>
+		<disk name="wangmid\gdx-0008b.chd" sha1="ddf8bde014fee2f0a8a320e4ce19a1729b487e48" />
+	</machine>
+	<machine name="wangmid\gdx-0009b">
+		<category>Games</category>
+		<description>wangmid\gdx-0009b</description>
+		<disk name="wangmid\gdx-0009b.chd" sha1="6fcbebb95b53eaabbc5da6ee08fbe15c2922b8d4" />
+	</machine>
+	<machine name="wangmid2\gdx-0015">
+		<category>Games</category>
+		<description>wangmid2\gdx-0015</description>
+		<disk name="wangmid2\gdx-0015.chd" sha1="489bdb96cecaa8c45908a630f64b3cf10e433619" />
+	</machine>
+	<machine name="wangmid2\gdx-0015a">
+		<category>Games</category>
+		<description>wangmid2\gdx-0015a</description>
+		<disk name="wangmid2\gdx-0015a.chd" sha1="0c8e5170e178fcc25acd93a4c2ae79c1e4688f85" />
+	</machine>
+	<machine name="wangmid2\gdx-0016">
+		<category>Games</category>
+		<description>wangmid2\gdx-0016</description>
+		<disk name="wangmid2\gdx-0016.chd" sha1="a373e3af96bbeea00a44bbe3adfd863d5a94aed9" />
+	</machine>
+	<machine name="wangmid2\gdx-0016a">
+		<category>Games</category>
+		<description>wangmid2\gdx-0016a</description>
+		<disk name="wangmid2\gdx-0016a.chd" sha1="1cbc5e3e9ef1ab26468b9f4ee0fc32a0a320afe7" />
+	</machine>
+	<machine name="wccf116\cdp-10001c">
+		<category>Games</category>
+		<description>wccf116\cdp-10001c</description>
+		<disk name="wccf116\cdp-10001c.chd" sha1="efa6ef20f278c99efbf7c3630b1c8e2cad0a05c0" />
+	</machine>
+	<machine name="wccf1dup\cdp-10003">
+		<category>Games</category>
+		<description>wccf1dup\cdp-10003</description>
+		<disk name="wccf1dup\cdp-10003.chd" sha1="13064b6e03527f1222b6bd01c0ba9a063d7be949" />
+	</machine>
+	<machine name="wccf212e\cdv-10002">
+		<category>Games</category>
+		<description>wccf212e\cdv-10002</description>
+		<disk name="wccf212e\cdv-10002.chd" sha1="66b383d764eff39687de123e3e0833171c35e3b0" />
+	</machine>
+	<machine name="wccf234j\cdv-10008">
+		<category>Games</category>
+		<description>wccf234j\cdv-10008</description>
+		<disk name="wccf234j\cdv-10008.chd" sha1="80f73b07fca1979e0161f670147d5f8a37dbeda8" />
+	</machine>
+	<machine name="wccf2chk\cdv-10007">
+		<category>Games</category>
+		<description>wccf2chk\cdv-10007</description>
+		<disk name="wccf2chk\cdv-10007.chd" sha1="6c5994c9b5ba5719569c541fabdd71a7ff1275aa" />
+	</machine>
+	<machine name="wccf310j\cdv-10013">
+		<category>Games</category>
+		<description>wccf310j\cdv-10013</description>
+		<disk name="wccf310j\cdv-10013.chd" sha1="4d58b44e39659d816d25d295ad2a1d4ec0ee0ab1" />
+	</machine>
+	<machine name="wccf322e\cdv-10015">
+		<category>Games</category>
+		<description>wccf322e\cdv-10015</description>
+		<disk name="wccf322e\cdv-10015.chd" sha1="46228791b59441d02d1170bc319b4643fad862c3" />
+	</machine>
+	<machine name="wccf322e\cdv-10015p">
+		<category>Games</category>
+		<description>wccf322e\cdv-10015p</description>
+		<disk name="wccf322e\cdv-10015p.chd" sha1="5187b442b42fc10cd6565176563e4b709d28b749" />
+	</machine>
+	<machine name="wccf341j\cdv-10020">
+		<category>Games</category>
+		<description>wccf341j\cdv-10020</description>
+		<disk name="wccf341j\cdv-10020.chd" sha1="7ef0e3ec987f28a7bf06ef12f488c30cde397ced" />
+	</machine>
+	<machine name="wccf341j\cdv-10021">
+		<category>Games</category>
+		<description>wccf341j\cdv-10021</description>
+		<disk name="wccf341j\cdv-10021.chd" sha1="22a23a2afa13920ed6044beec34e7616371477cc" />
+	</machine>
+	<machine name="wccf400j\cdv-10025">
+		<category>Games</category>
+		<description>wccf400j\cdv-10025</description>
+		<disk name="wccf400j\cdv-10025.chd" sha1="897fb72a0a581cf9ff462ae1b370ec7e06c8f408" />
+	</machine>
+	<machine name="wccf420e\cdv-10027">
+		<category>Games</category>
+		<description>wccf420e\cdv-10027</description>
+		<disk name="wccf420e\cdv-10027.chd" sha1="c7d94f2134798efea5feb2a1b494f308fc0b81be" />
+	</machine>
+	<machine name="weddingr\weddingr">
+		<category>Games</category>
+		<description>weddingr\weddingr</description>
+		<disk name="weddingr\weddingr.chd" sha1="4e7122b191747ab7220fe4ce1b4483d62ab579af" />
+	</machine>
+	<machine name="wsbbgd\gds-0010">
+		<category>Games</category>
+		<description>wsbbgd\gds-0010</description>
+		<disk name="wsbbgd\gds-0010.chd" sha1="581a44fb2afab1f8a384ed58559fd6308e787864" />
+	</machine>
+</datafile>

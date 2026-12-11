@@ -1,0 +1,32 @@
+﻿<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Konami - Python 2</name>
+		<description>Arcade - Konami - Python 2</description>
+		<version>0.281</version>
+		<date>2024-03-22</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Dancing Stage SuperNova (Europe) (Install Disk)" type="dvd" sha1="27ef2ed97ed38047b423b03ab37dede5ec159225" size="3973628837" crc="39ca6710" fullsha1="f9e4962068308c7559423527219f2c196c75bff2" datasha1="8e2799b9316367f3fb10b1e5bc4a6cc9ff1bcb2a">
+		<category>Games</category>
+		<description>Dancing Stage SuperNova (Europe) (Install Disk)</description>
+		<rom name="Dancing Stage SuperNova (Europe) (Install Disk).bin" size="4002709504" crc="95e713bb" md5="49db9be25831e87140f2fd67ecd7e99b" sha1="8e2799b9316367f3fb10b1e5bc4a6cc9ff1bcb2a"/>
+	</game>
+	<game name="DrumMania V2 (Japan)" type="dvd" sha1="72e0af5f783cbd36c5dc4008dff8325ebc42f2b1" size="1940916173" crc="2d270665" fullsha1="b64a4ba47286a0bf9b8e2b6be9af19e9e6c36695" datasha1="9709ca3568307f1ee9de4e7c6d6327822d66f04d">
+		<category>Games</category>
+		<description>DrumMania V2 (Japan)</description>
+		<rom name="DrumMania V2 (Japan).bin" size="1963196416" crc="c03db223" md5="87b396f9eb247dc86487bc5648f1a995" sha1="9709ca3568307f1ee9de4e7c6d6327822d66f04d"/>
+	</game>
+	<game name="DrumMania V3 (Japan)" type="dvd" sha1="33d4976ce692e5014c4b6b0c58ee523ff5631a27" size="3781582721" crc="ba80748e" fullsha1="f8162037cf7645d1e9787636ce2b583176e920df" datasha1="e835a905f7ee5fe557b1cbeaba64098428cbc1d2">
+		<category>Games</category>
+		<description>DrumMania V3 (Japan)</description>
+		<rom name="DrumMania V3 (Japan).bin" size="3802136576" crc="0bbc4e58" md5="00928bb7acbd1cfd6a7e86e9fc1d7f26" sha1="e835a905f7ee5fe557b1cbeaba64098428cbc1d2"/>
+	</game>
+	<game name="GuitarFreaks V2 (Japan)" type="dvd" sha1="88bc03c2bf9548d5bf3b89367cd0bbb21a3d9731" size="1940916173" crc="bafd14eb" fullsha1="c934b5b1ca3f81d9845f4473911065c78b8137e6" datasha1="410764602cddb55527620460289bfbb984ba52cc">
+		<category>Games</category>
+		<description>GuitarFreaks V2 (Japan)</description>
+		<rom name="GuitarFreaks V2 (Japan).bin" size="1963196416" crc="cfca3113" md5="b0bbd460c36939fba6282cd4505bd7b8" sha1="410764602cddb55527620460289bfbb984ba52cc"/>
+	</game>
+</datafile>

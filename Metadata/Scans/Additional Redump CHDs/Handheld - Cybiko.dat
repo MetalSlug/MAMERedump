@@ -1,0 +1,23 @@
+﻿<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Handheld - Cybiko</name>
+		<description>Handheld - Cybiko</description>
+		<version>0.281</version>
+		<date>2024-03-22</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Cybiko Game CD - Volume I (USA)" type="cd" sha1="468dd20a7a6964fd70d0d5440c8cc42737321613" size="42699067" crc="55517801" fullsha1="78aa49cade93a0191c653a7636a27b1d5aa1329c" datasha1="e3fa83b66cb245384bd9ae723a19c9feb5080b32" rawdatasha1="12a5f76943ecf5774387abf7c49db368d89769c7" rawdatasize="124371408">
+		<category>Games</category>
+		<description>Cybiko Game CD - Volume I (USA)</description>
+		<rom name="Cybiko Game CD - Volume I (USA) (Track 01).bin" size="124371408" crc="8bbb2494" md5="67c2fa1682e20079e3d41a00a204f0ec" sha1="12a5f76943ecf5774387abf7c49db368d89769c7" datasha1="febdf586ee1ee9497436f98a0503fb0bf846b65a" datasize="108296192"/>
+	</game>
+	<game name="Cybiko Xtreme Installation CD (USA)" type="cd" sha1="0ff35e6a530866cac54eff47d67bbb6bef121b9a" size="28521207" crc="97d3cac3" fullsha1="cae38539d5b80bba05196ffb0a6f32bb7d055672" datasha1="cf984672dd5b84fdc5cfad16e924ffa805e5404f" rawdatasha1="3abdefc7f9a28eb8330c34dd293e403f90bcb466" rawdatasize="38822112">
+		<category>Games</category>
+		<description>Cybiko Xtreme Installation CD (USA)</description>
+		<rom name="Cybiko Xtreme Installation CD (USA) (Track 01).bin" size="851424" crc="22e21232" md5="75cf42889246e05e40921daf9ab144df" sha1="08d636036b97278cb0f462d5d076eb91ba018d77" datasha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" datasize="0"/>
+		<rom name="Cybiko Xtreme Installation CD (USA) (Track 02).bin" size="37970688" crc="eea64f24" md5="a7fb1639c421b92bb1a7f05e25addbc5" sha1="99d26017bab26c2b4006f55bfec2ac1639b82e82" datasha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" datasize="0"/>
+	</game>
+</datafile>

@@ -112,7 +112,9 @@ Arcade - Sega - Naomi|2026-11-25|34|18|38 GB|4 GB|4 GB (5)
 Arcade - Sega - RingEdge 2|2026-11-16|36|9|166 GB|166 GB|
 Arcade - Sega - RingEdge|2026-10-26|28|27|127 GB|126 GB|
 **Arcade - TAB-Austria - Quizard**|2026-10-23|10|0|3 GB|1 GB|
+Arcade|2026-10-23|461|169|1 TB|865 GB|840 GB (35)
 Atari - Jaguar CD Interactive Multimedia System|2026-10-23|35|5|10 GB|6 GB|6 GB (6)
+*Audio CD*|2026-11-27|758|7184|376 GB|217 GB|
 Bandai - Playdia Quick Interactive System|2026-10-23|37|1|24 GB|18 GB|
 **Commodore - Amiga CD**|2026-11-24|605|0|348 GB|210 GB|209 GB (3)
 **Commodore - Amiga CD32**|2026-10-23|208|0|47 GB|24 GB|24 GB (5)
@@ -149,7 +151,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||98959|20016|126,30 TB|89,85 TB|82,47 TB (7491)
+Total||100178|27369|127,65 TB|90,90 TB|83,50 TB (7526)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -157,6 +159,7 @@ Total||98959|20016|126,30 TB|89,85 TB|82,47 TB (7491)
 ~3DO Interactive Multiplayer~|0|5||2 GB
 Apple - Macintosh|20|0|3 GB|
 **Apple - Pippin**|61|30|14 GB|6 GB
+**Arcade**|475|68|152 GB|19 GB
 **Commodore - Amiga CD**|1|21|16 MB|5 GB
 **Commodore - Amiga CD32**|6|126|993 MB|11 GB
 **Commodore - Amiga CDTV**|20|112|4 GB|11 GB
@@ -176,7 +179,7 @@ Apple - Macintosh|20|0|3 GB|
 ~Tomy - Kiss-Site~|0|30||3 GB
 ~VM Labs - NUON~|0|8||5 GB
 ~VTech - V.Flash & V.Smile Pro~|0|33||6 GB
-Total|3057|7591|710 GB|1,79 TB
+Total|3532|7659|862 GB|1,81 TB
 
 
 |TOSEC ISO|Missing|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -191,6 +194,7 @@ Arcade - Namco - Sega - Nintendo - Triforce|0|10|0|3 GB|
 Arcade - Sega - Chihiro|0|11|0|7 GB|
 Arcade - Sega - Naomi 2|0|17|0|4 GB|
 Arcade - Sega - Naomi|0|48|0|6 GB|
+**Arcade**|3|91|9|20 GB|1 GB
 Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 **Bandai - Playdia Quick Interactive System**|0|22|17|11 GB|9 GB
 **Commodore - Amiga CD**|5|449|413|134 GB|159 GB
@@ -215,4 +219,4 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 ~VM Labs - NUON~|0|0|4||3 GB
 ~VTech - V.Flash & V.Smile Pro~|0|0|9||2 GB
 ~ZAPiT Games - Game Wave Family Entertainment System~|0|0|15||46 GB
-Total|2380|4734|4902|1,26 TB|3,44 TB
+Total|2383|4825|4911|1,28 TB|3,44 TB

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Purikura</name>
+		<description>MAME Redump - Arcade - Purikura - Datfile (19) (2026-11-22 20-08-54)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Katy - Kinkyuuyou Disc (Japan) (FuRyu)" id="134685">
+		<category>Applications</category>
+		<description>Katy: Kinkyuuyou Disc (Japan) (FuRyu)</description>
+		<disk name="Katy - Kinkyuuyou Disc (Japan) (FuRyu).chd" sha1="cee4d1c76f7d1dc1c61c63c5db19017e07e4cc26" />
+	</machine>
+	<machine name="Katy 2 - Version Up Disc (Japan) (FuRyu)" id="134686">
+		<category>Applications</category>
+		<description>Katy 2: Version Up Disc (Japan) (FuRyu)</description>
+		<disk name="Katy 2 - Version Up Disc (Japan) (FuRyu).chd" sha1="33611a9925c75f6d8ece997d5c09d7f3e75cfd80" />
+	</machine>
+	<machine name="Katy 3 - Version Up Disc (Japan) (FuRyu)" id="134687">
+		<category>Applications</category>
+		<description>Katy 3: Version Up Disc (Japan) (FuRyu)</description>
+		<disk name="Katy 3 - Version Up Disc (Japan) (FuRyu).chd" sha1="7f13f111eb9ba01d6fb01fac8378f16f4e577576" />
+	</machine>
+	<machine name="Katy 4 - I Love You - Version Up Disc (Japan) (FuRyu)" id="134688">
+		<category>Applications</category>
+		<description>Katy 4: I Love You: Version Up Disc (Japan) (FuRyu)</description>
+		<disk name="Katy 4 - I Love You - Version Up Disc (Japan) (FuRyu).chd" sha1="007e0e8437b420df08fefe8020d0c9bfae100c76" />
+	</machine>
+</datafile>

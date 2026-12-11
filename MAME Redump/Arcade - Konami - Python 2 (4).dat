@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Konami - Python 2</name>
+		<description>MAME Redump - Arcade - Konami - Python 2 - Datfile (4) (2026-10-23 10-16-51)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Dancing Stage SuperNova (Europe) (Install Disk)" id="134576">
+		<category>Games</category>
+		<description>Dancing Stage SuperNova (Europe) (Install Disk)</description>
+		<disk name="Dancing Stage SuperNova (Europe) (Install Disk).chd" sha1="f9e4962068308c7559423527219f2c196c75bff2" />
+	</machine>
+	<machine name="DrumMania V2 (Japan)" id="134571">
+		<category>Games</category>
+		<description>DrumMania V2 (Japan)</description>
+		<disk name="DrumMania V2 (Japan).chd" sha1="b64a4ba47286a0bf9b8e2b6be9af19e9e6c36695" />
+	</machine>
+	<machine name="DrumMania V3 (Japan)" id="134574">
+		<category>Games</category>
+		<description>DrumMania V3 (Japan)</description>
+		<disk name="DrumMania V3 (Japan).chd" sha1="f8162037cf7645d1e9787636ce2b583176e920df" />
+	</machine>
+	<machine name="GuitarFreaks V2 (Japan)" id="134575">
+		<category>Games</category>
+		<description>GuitarFreaks V2 (Japan)</description>
+		<disk name="GuitarFreaks V2 (Japan).chd" sha1="c934b5b1ca3f81d9845f4473911065c78b8137e6" />
+	</machine>
+</datafile>

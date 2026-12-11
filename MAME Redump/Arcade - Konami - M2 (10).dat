@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Konami - M2</name>
+		<description>MAME Redump - Arcade - Konami - M2 - Datfile (10) (2026-10-23 10-16-51)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Battle Tryst (Asia) (AAA)" id="127856">
+		<category>Games</category>
+		<description>Battle Tryst (Asia) (AAA)</description>
+		<disk name="Battle Tryst (Asia) (AAA).chd" sha1="03d357d6070c94c9e558e1be28a5066efe845106" />
+	</machine>
+	<machine name="Battle Tryst (Japan) (JAA)" id="58036">
+		<category>Games</category>
+		<description>Battle Tryst (Japan) (JAA)</description>
+		<disk name="Battle Tryst (Japan) (JAA).chd" sha1="6862ba6d48a519ce4a387972004b4e1f81df807b" />
+	</machine>
+	<machine name="Battle Tryst (Japan) (JAC)" id="61209">
+		<category>Games</category>
+		<description>Battle Tryst (Japan) (JAC)</description>
+		<disk name="Battle Tryst (Japan) (JAC).chd" sha1="6e92e97af15da158c582837359dd9d7b7b9ffa01" />
+	</machine>
+	<machine name="Evil Night (USA)" id="130819">
+		<category>Games</category>
+		<description>Evil Night (USA)</description>
+		<disk name="Evil Night (USA).chd" sha1="eff605bce0f791d40017a339bb7ac3697bd46ca3" />
+	</machine>
+	<machine name="Heat of Eleven '98 (Europe)" id="64968">
+		<category>Games</category>
+		<description>Heat of Eleven '98 (Europe)</description>
+		<disk name="Heat of Eleven '98 (Europe).chd" sha1="679315f1ec6630b3cb5b8061cfcc534e31be1ffa" />
+	</machine>
+	<machine name="Hell Night (Europe)" id="63179">
+		<category>Games</category>
+		<description>Hell Night (Europe)</description>
+		<disk name="Hell Night (Europe).chd" sha1="92c016ab883d915d102dfcd9099701047963995f" />
+	</machine>
+	<machine name="Tobe! Polystars (Japan)" id="61107">
+		<category>Games</category>
+		<description>Tobe! Polystars (Japan)</description>
+		<disk name="Tobe! Polystars (Japan).chd" sha1="2aca2f21d9d3c0742f09593655f8ac35ee84c510" />
+	</machine>
+	<machine name="Total Vice (Asia) (AAB)" id="61579">
+		<category>Games</category>
+		<description>Total Vice (Asia) (AAB)</description>
+		<disk name="Total Vice (Asia) (AAB).chd" sha1="34f34b26399cc04ffb0207df69f52eba42892eb6" />
+	</machine>
+	<machine name="Total Vice (Europe) (EAD)" id="67478">
+		<category>Games</category>
+		<description>Total Vice (Europe) (EAD)</description>
+		<disk name="Total Vice (Europe) (EAD).chd" sha1="64be14eec8e95f6e46e299beb0cadd3afc0a508a" />
+	</machine>
+	<machine name="Total Vice (Japan) (JAD)" id="116529">
+		<category>Games</category>
+		<description>Total Vice (Japan) (JAD)</description>
+		<disk name="Total Vice (Japan) (JAD).chd" sha1="4236328d3c2e8cdc9d72e150923129736af31e46" />
+	</machine>
+</datafile>

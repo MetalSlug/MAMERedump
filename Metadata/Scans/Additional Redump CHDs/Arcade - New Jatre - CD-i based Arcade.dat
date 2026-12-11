@@ -1,0 +1,42 @@
+﻿<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - New Jatre - CD-i based Arcade</name>
+		<description>Arcade - New Jatre - CD-i based Arcade</description>
+		<version>0.281</version>
+		<date>2024-03-22</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Yakyuuken, The - Super Part I (Japan) (Blue Disc)" type="cd" sha1="8bcbaef578b72dcf05bd107d019a1a815abb638b" size="583440514" crc="0002f986" fullsha1="7e8fb54dd30ee884da80c3bde1bc11c22cef7234" datasha1="691bf259975150cf5642936a12ea83d844ec5481" rawdatasha1="4eaacb63ba6faea494f3bca6953ebfc93c741e1b" rawdatasize="648665136">
+		<category>Games</category>
+		<description>Yakyuuken, The - Super Part I (Japan) (Blue Disc)</description>
+		<rom name="Yakyuuken, The - Super Part I (Japan) (Blue Disc) (Track 01).bin" size="642801600" crc="8b9d9f9f" md5="ba25929382825e099d25f9cde51b3f8d" sha1="6fcc03b368ff9c19800e9179710e2513385c187d" datasha1="0486e8163afd05eb9c86d93cd1532e2aa3b2e4a6" datasize="630601656"/>
+		<rom name="Yakyuuken, The - Super Part I (Japan) (Blue Disc) (Track 02).bin" size="5863536" crc="9bd25fb9" md5="db11da86a5c470d405fb898b6ddb5090" sha1="8ce95eaf6891716db2d29f40f4f7b055a8c3b85b" datasha1="bfd4006517ac3c4f1c92615a9cd9e38f112959e3" datasize="5231016"/>
+	</game>
+	<game name="Yakyuuken, The - Super Part I (Japan) (Red Disc)" type="cd" sha1="8d6e4d9256e91f98d2fe9ae9ba440956a0a6fba3" size="583440498" crc="b806166c" fullsha1="2b6cab2782aa93f57adecc568e6a4e2ed4b9d4ea" datasha1="8e00c44a20d6e6745b69edb0aa6f085076091d95" rawdatasha1="0d4ab8fbb30495e4c6ace5c5fac75bb7da5c3852" rawdatasize="648665136">
+		<category>Games</category>
+		<description>Yakyuuken, The - Super Part I (Japan) (Red Disc)</description>
+		<rom name="Yakyuuken, The - Super Part I (Japan) (Red Disc) (Track 01).bin" size="642801600" crc="274d02cf" md5="010cefacbb3eddc9d1477b766f002d0e" sha1="738ab42378b82aa5892362a7e77140e39577f550" datasha1="12345bb8ae0a144c52e495bd98563ccfd952c6b1" datasize="630601656"/>
+		<rom name="Yakyuuken, The - Super Part I (Japan) (Red Disc) (Track 02).bin" size="5863536" crc="9bd25fb9" md5="db11da86a5c470d405fb898b6ddb5090" sha1="8ce95eaf6891716db2d29f40f4f7b055a8c3b85b" datasha1="bfd4006517ac3c4f1c92615a9cd9e38f112959e3" datasize="5231016"/>
+	</game>
+	<game name="Yakyuuken, The - Super Part II (Japan)" type="cd" sha1="c6e558513dd881e26157405e6c1527a5909dec72" size="583008887" crc="c5219fa8" fullsha1="5501dcaf3093dca876510a9c286420ad2621547e" datasha1="359252db92f02d78070e33eff470e03462435be1" rawdatasha1="26849dcd203488465bb316f296ed40493a90341d" rawdatasize="649723536">
+		<category>Games</category>
+		<description>Yakyuuken, The - Super Part II (Japan)</description>
+		<rom name="Yakyuuken, The - Super Part II (Japan) (Track 01).bin" size="643860000" crc="7b85a918" md5="6b10fd8814e14079a31e1dc591b5171e" sha1="8d4ca50a2550bc6b5e3552de60766d3c77104e1d" datasha1="1a58e04eb471eae29e8cf07b795fe4a28ee8b93d" datasize="631618992"/>
+		<rom name="Yakyuuken, The - Super Part II (Japan) (Track 02).bin" size="5863536" crc="516ed401" md5="178f954d3584068fed77689158db2a85" sha1="cc35a7f113c6c2e95b6632b65f5f0eef7ce4e249" datasha1="bfd4006517ac3c4f1c92615a9cd9e38f112959e3" datasize="5231016"/>
+	</game>
+	<game name="Yakyuuken, The - Super Part III (Japan)" type="cd" sha1="51f272ac07c505df68ad63a384268c1cad58e443" size="583647864" crc="9dbb52bb" fullsha1="25336fb9d455613c518013e614aac3b46d6ed51a" datasha1="a967a0852f0d4006b1acf73903f4f978d468a32c" rawdatasha1="f64a1786d1138d70f4318f80911d129ea3a1e101" rawdatasize="649723536">
+		<category>Games</category>
+		<description>Yakyuuken, The - Super Part III (Japan)</description>
+		<rom name="Yakyuuken, The - Super Part III (Japan) (Track 01).bin" size="643860000" crc="877ad867" md5="ee66eac96164a678438fd0467ee15914" sha1="1a518d77c089741fbdc3ad63f152afd6d136a62a" datasha1="06c18d09dc37c9d95717b4bf7932b92b3d602537" datasize="631618992"/>
+		<rom name="Yakyuuken, The - Super Part III (Japan) (Track 02).bin" size="5863536" crc="516ed401" md5="178f954d3584068fed77689158db2a85" sha1="cc35a7f113c6c2e95b6632b65f5f0eef7ce4e249" datasha1="bfd4006517ac3c4f1c92615a9cd9e38f112959e3" datasize="5231016"/>
+	</game>
+	<game name="Yakyuuken, The - Super Part IV (Japan)" type="cd" sha1="9dcd59b85fe1c1da3e6313d4f199ef92b45830ca" size="581534628" crc="dfdfe904" fullsha1="bb200c90b848014cfad4c84b0f615b19c5ded6cb" datasha1="e4efc775c38fdd3b610fcc4b911b10de791c8b95" rawdatasha1="369c88900517b4a3d4ed07abcf13628b2643346d" rawdatasize="649749408">
+		<category>Games</category>
+		<description>Yakyuuken, The - Super Part IV (Japan)</description>
+		<rom name="Yakyuuken, The - Super Part IV (Japan) (Track 01).bin" size="643864704" crc="5319d0bd" md5="239d23ef3dac3d84635dad64be166684" sha1="210df3fc080f3b929664bcb005da75812a7cab5c" datasha1="4ce203cace81659b687b3d6929ac622666e9ffad" datasize="631616664"/>
+		<rom name="Yakyuuken, The - Super Part IV (Japan) (Track 02).bin" size="5884704" crc="aaebab27" md5="06711ef90c14b064c13064d71b5b61a8" sha1="31241e5e21926e99f1368d6c2db1378ee7c1edde" datasha1="f9f12d3a4ec1a78eaae4b1c6e76fa5bb54696b23" datasize="5244984"/>
+	</game>
+</datafile>

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Sega - Nu 1</name>
+		<description>Arcade - Sega - Nu 1</description>
+		<version>0.281</version>
+		<date>2024-03-22</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Chunithm (Japan)" type="dvd" sha1="7e231005799d094b654e10724bbace2e43246f1b" size="2041393482" crc="0ce77c7e" fullsha1="f37461f1a1078d1282fa9520fbd8a5d894f53bbb" datasha1="58f80ce0b8796723d5973c8c91186d29df7d98a8">
+		<category>Games</category>
+		<description>Chunithm (Japan)</description>
+		<rom name="Chunithm (Japan).bin" size="2092554240" crc="2e31ab19" md5="5ed783eb6a95887bfbe883693d371c31" sha1="58f80ce0b8796723d5973c8c91186d29df7d98a8"/>
+	</game>
+	<game name="Chunithm (Japan) (Rev B)" type="dvd" sha1="d25768659f4a753c2111b89098559d956949c715" size="2654402713" crc="fa4e899a" fullsha1="fc4d0123833614783300bd78b8f8adb35b41834a" datasha1="a6a078f7dc60359fe99c2c793bfc395514ce137a">
+		<category>Games</category>
+		<description>Chunithm (Japan) (Rev B)</description>
+		<rom name="Chunithm (Japan) (Rev B).bin" size="3037845504" crc="096c6690" md5="f3c41804703f99a32f2080d0a012b2a5" sha1="a6a078f7dc60359fe99c2c793bfc395514ce137a"/>
+	</game>
+	<game name="Chunithm Air Plus (Japan) (Rev E)" type="dvd" sha1="e8e06d1584fa6ccc2a4a7d24795b0199f99a17ee" size="3736720263" crc="82efce69" fullsha1="ce40e0dc73b5166f12cda1fd0a7b746ab0a15b7c" datasha1="e74823a86398409c1faafe0abe4386e28a1c5b07">
+		<category>Games</category>
+		<description>Chunithm Air Plus (Japan) (Rev E)</description>
+		<rom name="Chunithm Air Plus (Japan) (Rev E).bin" size="3791247360" crc="ecef9564" md5="f9021401acb7a587aabece23a6b3522e" sha1="e74823a86398409c1faafe0abe4386e28a1c5b07"/>
+	</game>
+	<game name="Chunithm Crystal (Japan) (Rev K)" type="dvd" sha1="f5c43bcb8a20cd5b6e45d1eaa21d42a9e31042a3" size="6607286550" crc="c3022522" fullsha1="d49348c1aa9e5113f2ca9dca36e2d62c12f4a84e" datasha1="eae40e7c36f12ef9a1823cfc09b8e846e0a43724">
+		<category>Games</category>
+		<description>Chunithm Crystal (Japan) (Rev K)</description>
+		<rom name="Chunithm Crystal (Japan) (Rev K).bin" size="6700007424" crc="e9c9f7ea" md5="7b57c3e11d6ce78cdbff8429f5c410cf" sha1="eae40e7c36f12ef9a1823cfc09b8e846e0a43724"/>
+	</game>
+	<game name="Chunithm Paradise (Japan) (Rev N)" type="dvd" sha1="c417e544200e976ffa4251f8097b54c8966598d6" size="7890600585" crc="23a8470e" fullsha1="ec364adb9d117c2449c0146fb558cda5e9890646" datasha1="341acb1e0d8f72b4731a10305ba1275bab6e78bb">
+		<category>Games</category>
+		<description>Chunithm Paradise (Japan) (Rev N)</description>
+		<rom name="Chunithm Paradise (Japan) (Rev N).bin" size="7988183040" crc="7380a865" md5="02dc4f24f143da1c27b523cb0ab800b5" sha1="341acb1e0d8f72b4731a10305ba1275bab6e78bb"/>
+	</game>
+	<game name="Chunithm Star (Japan) (Rev F)" type="dvd" sha1="e514924eccd40a8c4287ba33fb73f03191dedb82" size="4316792428" crc="457437c8" fullsha1="7c956dca294cc87246fae2ead6d835953a283a2d" datasha1="05d9ddedde5b3c7e75498ca201d4852af092288f">
+		<category>Games</category>
+		<description>Chunithm Star (Japan) (Rev F)</description>
+		<rom name="Chunithm Star (Japan) (Rev F).bin" size="4372158464" crc="b4fa62ee" md5="3f8bcaebfe4489d8771961d95743ab21" sha1="05d9ddedde5b3c7e75498ca201d4852af092288f"/>
+	</game>
+	<game name="KanColle Arcade (Japan) (Disc 1) (Rev AE)" type="dvd" sha1="1fc874111905856e03be1e38011871f31f8e7db6" size="8294557059" crc="5397df5d" fullsha1="bb673dad22537981699a5756d96b7879db02df10" datasha1="09072f961f6e69808eed2c4832ee04d0863b9655">
+		<category>Games</category>
+		<description>KanColle Arcade (Japan) (Disc 1) (Rev AE)</description>
+		<rom name="KanColle Arcade (Japan) (Disc 1) (Rev AE).bin" size="8386936832" crc="b697284c" md5="f148373b9122131c61433026e9ccc76d" sha1="09072f961f6e69808eed2c4832ee04d0863b9655"/>
+	</game>
+	<game name="KanColle Arcade (Japan) (Disc 2) (Rev BM)" type="dvd" sha1="8baa643296ad4243e14b67649201dcdb3bb7eb67" size="8390612371" crc="890be367" fullsha1="b885a19e7c7eb5e41b3f0655e3d78ba69cb1ebb9" datasha1="788505781579dc88ecf6eab6092b374bd42de19c">
+		<category>Games</category>
+		<description>KanColle Arcade (Japan) (Disc 2) (Rev BM)</description>
+		<rom name="KanColle Arcade (Japan) (Disc 2) (Rev BM).bin" size="8387166208" crc="c56c8fb5" md5="e5ee6ad2932ee3d8f81158dbcdfc95d8" sha1="788505781579dc88ecf6eab6092b374bd42de19c"/>
+	</game>
+	<game name="KanColle Arcade (Japan) (Disc 3) (Rev BM)" type="dvd" sha1="bb243e9190ba76f69e528417a73dbcc895f9c100" size="1345458722" crc="636fe5fb" fullsha1="c08ad31fba4c0c316c647d324dae3d41a3e8199e" datasha1="7d3272a6897fdc3d9f64d9ed29fdf314a36c25e9">
+		<category>Games</category>
+		<description>KanColle Arcade (Japan) (Disc 3) (Rev BM)</description>
+		<rom name="KanColle Arcade (Japan) (Disc 3) (Rev BM).bin" size="1345454080" crc="7701d8b9" md5="d229476583481ca015eae327f6cf1f5f" sha1="7d3272a6897fdc3d9f64d9ed29fdf314a36c25e9"/>
+	</game>
+</datafile>

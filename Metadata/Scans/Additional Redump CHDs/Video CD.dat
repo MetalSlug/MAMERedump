@@ -1,0 +1,22 @@
+﻿<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Video CD</name>
+		<description>Video CD</description>
+		<version>0.281</version>
+		<date>2024-03-22</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Cranberries, The - Doors and Windows (USA) (Fixed Dump)" type="cd" sha1="52ef7934a920d66aa9548bf2db654bedc86197f9" size="443557128" crc="6e05820c" fullsha1="7088d9cead7c658279a362e97caa55e0ee9f07a2" datasha1="af796e4fb004e20c0ca70157ea5c2601d021b929" rawdatasha1="7cd6ab433802eb35f09cbce3c6af040aac0cb5b9" rawdatasize="770381136">
+		<category>Games</category>
+		<description>Cranberries, The - Doors and Windows (USA) (Fixed Dump)</description>
+		<rom name="Cranberries, The - Doors and Windows (USA) (Fixed Dump) (Track 01).bin" size="553665504" crc="499dc148" md5="ec76c5c41095ce953509bbfb889dd95a" sha1="d2c7a2f71feb216e91e7aa06ce9ec42902287479" datasha1="6d6d66e20728aff3ecec33844fba5c1e7aea8ec8" datasize="450414456"/>
+		<rom name="Cranberries, The - Doors and Windows (USA) (Fixed Dump) (Track 02).bin" size="44528064" crc="ff10d7d3" md5="b66710e4192053062aa80ecf6ea3c1e5" sha1="a850e09a91ca23a42929a2b63fa52b1a580006d6" wavesha1="e36c8bdc99d5426e2ecf51a6325d8cd28e0be6a7" offsetsha1="2859f5eed54f88127131e5ea943cb9406411b128" offset="1" offsetsize="44520899"/>
+		<rom name="Cranberries, The - Doors and Windows (USA) (Fixed Dump) (Track 03).bin" size="50516256" crc="aed80da5" md5="07876717d36fa90bdb6e55bbb0b06fc6" sha1="67c0a4db7dde07ce9b0f45d78d41812cb1b8d1f1" wavesha1="0c005c9379ba0070876079a8ee8f8ff19623d0b6" offsetsha1="140591233f633b944292e48009e3f1979f052592" offset="393104" offsetsize="50094812"/>
+		<rom name="Cranberries, The - Doors and Windows (USA) (Fixed Dump) (Track 04).bin" size="28405104" crc="8b042db3" md5="39d672dbc91e5c6e44a5a0d8e0f852d1" sha1="298a9ad28946f886fa415fd826454a4178d7baae" wavesha1="60c31e1b75d4e1288e83e04d89bfc9fc1cd0080f" offsetsha1="e0e5230daefbd137ac4ac5a2909cdabb89821449" offset="350402" offsetsize="28047562"/>
+		<rom name="Cranberries, The - Doors and Windows (USA) (Fixed Dump) (Track 05).bin" size="37269792" crc="26ed1a0d" md5="99afa04401a863b4238425848954a2a1" sha1="5415974d94d62f60d90e190477084ca86d7bdc2e" wavesha1="3c8853d3aa03194d7bb25e139052abd20c9fb8ee" offsetsha1="68dd1b652cb4f4c7fdc2eb394c0fe9dbfd86363d" offset="350392" offsetsize="36912284"/>
+		<rom name="Cranberries, The - Doors and Windows (USA) (Fixed Dump) (Track 06).bin" size="55996416" crc="4e78455b" md5="fca6e7e070cfb63d59e5872bd1692034" sha1="6cae7be0edab93d83cf13da23a98c29ee9438b54" wavesha1="5b308025b0d9da1b4033357bde9f56fb312403bb" offsetsha1="340652a2d237ac32e6da82d9964a8a0bd802b3b9" offset="519400" offsetsize="55433798"/>
+	</game>
+</datafile>

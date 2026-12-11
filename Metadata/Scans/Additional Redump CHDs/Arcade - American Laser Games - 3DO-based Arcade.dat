@@ -1,0 +1,32 @@
+﻿<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - American Laser Games - 3DO-based Arcade</name>
+		<description>Arcade - American Laser Games - 3DO-based Arcade</description>
+		<version>0.281</version>
+		<date>2024-03-22</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Crime Patrol (USA)" type="cd" sha1="5d88add667fe1eae1a629de0dcbd74edb7e6fdbd" size="377884782" crc="bd377ca0" fullsha1="674ef07dbb0c2df3c65741ba81bee80cfb929748" datasha1="587abd97282f6565df45822dcfc4c625f6264814" rawdatasha1="dccba406624db2d24a0ab5a973d173f12015a8bd" rawdatasize="657360480">
+		<category>Games</category>
+		<description>Crime Patrol (USA)</description>
+		<rom name="Crime Patrol (USA) (Track 01).bin" size="657360480" crc="c56c89f0" md5="ce4b8ca7e1407d2859e7db452e87ca20" sha1="dccba406624db2d24a0ab5a973d173f12015a8bd" datasha1="b29e12c8a91f74f0324cff57bb5b12530cd3b0da" datasize="572395520"/>
+	</game>
+	<game name="Mad Dog II - The Lost Gold (USA)" type="cd" sha1="5276d325e45857c755cdfb23be8fec1ec6b91b89" size="370404492" crc="8383e34c" fullsha1="db45a7210c6c685197ccf214ea290a997497c052" datasha1="a9f9c41dfd4d3293303d64fb45453ebedc447c5e" rawdatasha1="621dcea07582ed4e4480943b6f2c8d7e27436022" rawdatasize="647726688">
+		<category>Games</category>
+		<description>Mad Dog II - The Lost Gold (USA)</description>
+		<rom name="Mad Dog II - The Lost Gold (USA) (Track 01).bin" size="647726688" crc="a6c8cc2a" md5="660e316c948c6f89b07ba42389dab8f2" sha1="621dcea07582ed4e4480943b6f2c8d7e27436022" datasha1="10d3fb3b00ef62939da29db1ac5752e89e765833" datasize="564006912"/>
+	</game>
+	<game name="Orbatak (USA)" type="cd" sha1="96f3cfd9de6e538c8597632b16fc485126a7a92f" size="82845004" crc="583f1567" fullsha1="d5fa32defc1f9618f8c61ba69822e1fa157a4332" datasha1="3d3ea16f0fbf7b78a1bb7c365b59fb2c7a22c57d" rawdatasha1="fd0debe9743791d28cd426724b72f1fba3b4090d" rawdatasize="139544160">
+		<category>Games</category>
+		<description>Orbatak (USA)</description>
+		<rom name="Orbatak (USA) (Track 01).bin" size="139544160" crc="9dc08632" md5="a95d16e5965d85364d17636f27442a68" sha1="fd0debe9743791d28cd426724b72f1fba3b4090d" datasha1="369c43efad43fbb687a2023f3b4c99e0510dc805" datasize="121507840"/>
+	</game>
+	<game name="Shootout at Old Tucson (USA) (RE3)" type="cd" sha1="4f78fe329ffc9492cb1537392a82ba1f65405045" size="49519142" crc="05f79727" fullsha1="62fde33351548b35a4d39d54f98f2c8328f59b7b" datasha1="438697c5a73da7a675c4747d4a09bd8ba6e97a92" rawdatasha1="32c161a8819ac7145fbe815588daef71d5505847" rawdatasize="145565280">
+		<category>Games</category>
+		<description>Shootout at Old Tucson (USA) (RE3)</description>
+		<rom name="Shootout at Old Tucson (USA) (RE3) (Track 01).bin" size="145565280" crc="bc59f97d" md5="18dcdbb18f2fa99bc0c5ec6a887f8021" sha1="32c161a8819ac7145fbe815588daef71d5505847" datasha1="c07e99ca896df2e84120daa51e4a710ef422693d" datasize="126750720"/>
+	</game>
+</datafile>

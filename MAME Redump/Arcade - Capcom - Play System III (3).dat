@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Capcom - Play System III</name>
+		<description>MAME Redump - Arcade - Capcom - Play System III - Datfile (3) (2026-10-23 10-16-42)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Street Fighter III - 2nd Impact - Giant Attack (Japan) (En,Ja,Es)" id="134586">
+		<category>Games</category>
+		<description>Street Fighter III: 2nd Impact: Giant Attack (Japan) (En,Ja,Es)</description>
+		<disk name="Street Fighter III - 2nd Impact - Giant Attack (Japan) (En,Ja,Es).chd" sha1="a0c11a5c3057dc1ad3962aa38adf95acb3430bec" />
+	</machine>
+	<machine name="Street Fighter III - 3rd Strike - Fight for the Future (Japan) (En,Ja)" id="134587">
+		<category>Games</category>
+		<description>Street Fighter III: 3rd Strike: Fight for the Future (Japan) (En,Ja)</description>
+		<disk name="Street Fighter III - 3rd Strike - Fight for the Future (Japan) (En,Ja).chd" sha1="92e146fea751404077919da91f4c5112742627ed" />
+	</machine>
+	<machine name="War-Zard (Japan) (En,Ja)" id="134588">
+		<category>Games</category>
+		<description>War-Zard (Japan) (En,Ja)</description>
+		<disk name="War-Zard (Japan) (En,Ja).chd" sha1="034c375c3f2f68723eef530b40da909a7be7b556" />
+	</machine>
+</datafile>

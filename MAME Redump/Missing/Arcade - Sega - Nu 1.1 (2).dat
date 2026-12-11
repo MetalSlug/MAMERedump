@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Sega - Nu 1.1</name>
+		<description>MAME Redump - Arcade - Sega - Nu 1.1 - Datfile (11) (2026-10-23 10-16-55)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Chunithm Amazon (Japan) (Rev H)" id="134769">
+		<category>Games</category>
+		<description>Chunithm Amazon (Japan) (Rev H)</description>
+		<rom name="Chunithm Amazon (Japan) (Rev H).iso" size="5448794112" crc="17c50ced" md5="82fabfebe45500b6ae95872bc4ca28dc" sha1="e88e9f344bc1772d7effa7647205240a8fb66c8d"/>
+	</game>
+	<game name="Chunithm Amazon Plus (Japan) (Rev J)" id="134770">
+		<category>Games</category>
+		<description>Chunithm Amazon Plus (Japan) (Rev J)</description>
+		<rom name="Chunithm Amazon Plus (Japan) (Rev J).iso" size="6042288128" crc="948ed96d" md5="ce94be660a4147cf9bf25807e5fb8309" sha1="e2141874e2d9e3b008ea62a64b0a3ada315a200b"/>
+	</game>
+</datafile>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Merit Industries - Megatouch ION</name>
+		<description>MAME Redump - Arcade - Merit Industries - Megatouch ION - Datfile (2) (2026-10-23 10-16-54)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Megatouch Ion 2014 (USA) (Installation Disc 1)" id="134578">
+		<category>Games</category>
+		<description>Megatouch Ion 2014 (USA) (Installation Disc 1)</description>
+		<disk name="Megatouch Ion 2014 (USA) (Installation Disc 1).chd" sha1="ca4ef3a68462b6826111731352bcf317270a889a" />
+	</machine>
+	<machine name="Megatouch Ion 2014 (USA) (Installation Disc 2)" id="134579">
+		<category>Games</category>
+		<description>Megatouch Ion 2014 (USA) (Installation Disc 2)</description>
+		<disk name="Megatouch Ion 2014 (USA) (Installation Disc 2).chd" sha1="724e024aef84d87577363f353687b8e34f680290" />
+	</machine>
+</datafile>

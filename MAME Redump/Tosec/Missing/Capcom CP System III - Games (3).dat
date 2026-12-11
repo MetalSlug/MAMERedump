@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Capcom CP System III - Games</name>
+		<description>MAME Redump - Capcom CP System III - Games (TOSEC-v2012-07-22)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="JoJo's Venture (1998)(Capcom)(JP-US)[JoJo's Bizarre Adventure][CAP-JJK-140]">
+		<description>JoJo's Venture (1998)(Capcom)(JP-US)[JoJo's Bizarre Adventure][CAP-JJK-140]</description>
+		<rom name="JoJo's Venture (1998)(Capcom)(JP-US)[JoJo's Bizarre Adventure][CAP-JJK-140].ccd" size="751" crc="a3c82588" md5="d2d62c8f7df7259d815ee56056bca0bf" sha1="cdc4ea8cb834400c5a5b394b2d751f4476bb2645"/>
+		<rom name="JoJo's Venture (1998)(Capcom)(JP-US)[JoJo's Bizarre Adventure][CAP-JJK-140].img" size="63240576" crc="beb952ae" md5="bc8d82848c59c68a776075100ac4e486" sha1="fbe80bcf3521259be6dbc6890780a419d87ccdbb"/>
+		<rom name="JoJo's Venture (1998)(Capcom)(JP-US)[JoJo's Bizarre Adventure][CAP-JJK-140].sub" size="2581248" crc="7f0e8636" md5="c3525d8e4d546b1d3cc2085c767fd041" sha1="4783f4bdaab0c72bd5084efc0a8f0a3bbb0184b7"/>
+	</game>
+	<game name="JoJo's Venture (1998)(Capcom)(US)[CAP-JJK-160]">
+		<description>JoJo's Venture (1998)(Capcom)(US)[CAP-JJK-160]</description>
+		<rom name="JoJo's Venture (1998)(Capcom)(US)[CAP-JJK-160].ccd" size="751" crc="a3c82588" md5="d2d62c8f7df7259d815ee56056bca0bf" sha1="cdc4ea8cb834400c5a5b394b2d751f4476bb2645"/>
+		<rom name="JoJo's Venture (1998)(Capcom)(US)[CAP-JJK-160].img" size="63240576" crc="615a12ff" md5="4c9f84eb23ed8983fb76dfe3545adb0b" sha1="d960c6d4a54916e9ecd1810f48bf454194f9070f"/>
+		<rom name="JoJo's Venture (1998)(Capcom)(US)[CAP-JJK-160].sub" size="2581248" crc="12be242f" md5="66336c42681aec8cbcf51c342cc0890b" sha1="1ea5c065ac31e039e87a2c192f6034bc6f7a6d13"/>
+	</game>
+	<game name="Street Fighter III - New Generation (1997)(Capcom)(US)[CAP-SF3-3]">
+		<description>Street Fighter III - New Generation (1997)(Capcom)(US)[CAP-SF3-3]</description>
+		<rom name="Street Fighter III - New Generation (1997)(Capcom)(US)[CAP-SF3-3].ccd" size="751" crc="08d8c882" md5="36447a4d86ce63cd65845d67c80e6fec" sha1="4f9f9a9ff07dcc6e5c0fa44c3c6ed26a44d26482"/>
+		<rom name="Street Fighter III - New Generation (1997)(Capcom)(US)[CAP-SF3-3].img" size="53606784" crc="6e72edcc" md5="510c9aea53bfffb903c02de6e1a58b97" sha1="dc46e22e9f04d1a5940dfdd81d011a2d7e5aa571"/>
+		<rom name="Street Fighter III - New Generation (1997)(Capcom)(US)[CAP-SF3-3].sub" size="2188032" crc="5ba99dca" md5="af70e4323a60583753ff66b223f5f9cf" sha1="3f9f7c5568758d34ae83bccd3d49364104fdbac6"/>
+	</game>
+</datafile>

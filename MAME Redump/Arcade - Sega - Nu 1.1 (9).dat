@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Sega - Nu 1.1</name>
+		<description>MAME Redump - Arcade - Sega - Nu 1.1 - Datfile (11) (2026-10-23 10-16-55)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Chunithm (Japan)" id="134760">
+		<category>Games</category>
+		<description>Chunithm (Japan)</description>
+		<disk name="Chunithm (Japan).chd" sha1="f37461f1a1078d1282fa9520fbd8a5d894f53bbb" />
+	</machine>
+	<machine name="Chunithm (Japan) (Rev B)" id="134761">
+		<category>Games</category>
+		<description>Chunithm (Japan) (Rev B)</description>
+		<disk name="Chunithm (Japan) (Rev B).chd" sha1="fc4d0123833614783300bd78b8f8adb35b41834a" />
+	</machine>
+	<machine name="Chunithm Air Plus (Japan) (Rev E)" id="134762">
+		<category>Games</category>
+		<description>Chunithm Air Plus (Japan) (Rev E)</description>
+		<disk name="Chunithm Air Plus (Japan) (Rev E).chd" sha1="ce40e0dc73b5166f12cda1fd0a7b746ab0a15b7c" />
+	</machine>
+	<machine name="Chunithm Crystal (Japan) (Rev K)" id="134771">
+		<category>Games</category>
+		<description>Chunithm Crystal (Japan) (Rev K)</description>
+		<disk name="Chunithm Crystal (Japan) (Rev K).chd" sha1="d49348c1aa9e5113f2ca9dca36e2d62c12f4a84e" />
+	</machine>
+	<machine name="Chunithm Paradise (Japan) (Rev N)" id="134772">
+		<category>Games</category>
+		<description>Chunithm Paradise (Japan) (Rev N)</description>
+		<disk name="Chunithm Paradise (Japan) (Rev N).chd" sha1="ec364adb9d117c2449c0146fb558cda5e9890646" />
+	</machine>
+	<machine name="Chunithm Star (Japan) (Rev F)" id="134763">
+		<category>Games</category>
+		<description>Chunithm Star (Japan) (Rev F)</description>
+		<disk name="Chunithm Star (Japan) (Rev F).chd" sha1="7c956dca294cc87246fae2ead6d835953a283a2d" />
+	</machine>
+	<machine name="KanColle Arcade (Japan) (Disc 1) (Rev AE)" id="134691">
+		<category>Games</category>
+		<description>KanColle Arcade (Japan) (Disc 1) (Rev AE)</description>
+		<disk name="KanColle Arcade (Japan) (Disc 1) (Rev AE).chd" sha1="bb673dad22537981699a5756d96b7879db02df10" />
+	</machine>
+	<machine name="KanColle Arcade (Japan) (Disc 2) (Rev BM)" id="134692">
+		<category>Games</category>
+		<description>KanColle Arcade (Japan) (Disc 2) (Rev BM)</description>
+		<disk name="KanColle Arcade (Japan) (Disc 2) (Rev BM).chd" sha1="b885a19e7c7eb5e41b3f0655e3d78ba69cb1ebb9" />
+	</machine>
+	<machine name="KanColle Arcade (Japan) (Disc 3) (Rev BM)" id="134693">
+		<category>Games</category>
+		<description>KanColle Arcade (Japan) (Disc 3) (Rev BM)</description>
+		<disk name="KanColle Arcade (Japan) (Disc 3) (Rev BM).chd" sha1="c08ad31fba4c0c316c647d324dae3d41a3e8199e" />
+	</machine>
+</datafile>

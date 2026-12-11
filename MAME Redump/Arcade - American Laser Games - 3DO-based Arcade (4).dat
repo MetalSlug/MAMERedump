@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - American Laser Games - 3DO-based Arcade</name>
+		<description>MAME Redump - Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Crime Patrol (USA)" id="118129">
+		<category>Games</category>
+		<description>Crime Patrol (USA)</description>
+		<disk name="Crime Patrol (USA).chd" sha1="674ef07dbb0c2df3c65741ba81bee80cfb929748" />
+	</machine>
+	<machine name="Mad Dog II - The Lost Gold (USA)" id="105593">
+		<category>Games</category>
+		<description>Mad Dog II: The Lost Gold (USA)</description>
+		<disk name="Mad Dog II - The Lost Gold (USA).chd" sha1="db45a7210c6c685197ccf214ea290a997497c052" />
+	</machine>
+	<machine name="Orbatak (USA)" id="118130">
+		<category>Games</category>
+		<description>Orbatak (USA)</description>
+		<disk name="Orbatak (USA).chd" sha1="d5fa32defc1f9618f8c61ba69822e1fa157a4332" />
+	</machine>
+	<machine name="Shootout at Old Tucson (USA) (RE3)" id="121045">
+		<category>Games</category>
+		<description>Shootout at Old Tucson (USA) (RE3)</description>
+		<disk name="Shootout at Old Tucson (USA) (RE3).chd" sha1="62fde33351548b35a4d39d54f98f2c8328f59b7b" />
+	</machine>
+</datafile>

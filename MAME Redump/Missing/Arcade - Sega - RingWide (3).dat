@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Arcade - Sega - RingWide</name>
+		<description>MAME Redump - Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="Chaos Code (Japan)" id="128869">
+		<category>Games</category>
+		<description>Chaos Code (Japan)</description>
+		<rom name="Chaos Code (Japan).iso" size="2227175424" crc="7f6cdd95" md5="212cda14d02c7ec48a10cbccd185f2c2" sha1="64daa7bbdc00340955ef2ed059d49d3f58f7174d"/>
+	</game>
+	<game name="Medal no Gunman (Japan) (Rev B)" id="126141">
+		<category>Games</category>
+		<description>Medal no Gunman (Japan) (Rev B)</description>
+		<rom name="Medal no Gunman (Japan) (Rev B).iso" size="915144704" crc="34fa33ef" md5="a6df9c2432dd96a7356250156dd80269" sha1="0825a15435842db0f26437fbe49a801946ca42c8"/>
+	</game>
+	<game name="Souzou Kids - Let's Go Safari (Japan)" id="135477">
+		<category>Games</category>
+		<description>Souzou Kids: Let's Go Safari (Japan)</description>
+		<rom name="Souzou Kids - Let's Go Safari (Japan).iso" size="1947074560" crc="55cc3224" md5="d0c3cfdd01246f114a627cb456c0c675" sha1="3bd555d99ae961e9087a55305ddb446ecce6219a"/>
+	</game>
+</datafile>
