@@ -97,21 +97,6 @@ Following Sets contains ISO Files
 **Acorn - Archimedes**|2026-11-15|79|0|32 GB|16 GB|
 Apple - Macintosh|2026-11-26|1346|190|1,03 TB|742 GB|713 GB (31)
 **Apple - Pippin**|2026-11-26|34|0|16 GB|6 GB|
-**Arcade - Funworld - Photo Play**|2026-10-23|17|0|10 GB|5 GB|
-**Arcade - Incredible Technologies - Eagle**|2026-10-23|7|0|4 GB|3 GB|
-Arcade - Konami - e-Amusement|2026-10-23|27|22|31 GB|26 GB|
-**Arcade - Konami - FireBeat**|2026-10-23|10|0|15 GB|8 GB|7 GB (1)
-**Arcade - Konami - System 573**|2026-10-23|44|0|11 GB|8 GB|8 GB (1)
-Arcade - Konami - System GV|2026-10-23|2|1|985 MB|641 MB|321 MB (1)
-**Arcade - Namco - Sega - Nintendo - Triforce**|2026-11-20|22|0|24 GB|7 GB|5 GB (9)
-**Arcade - Namco - System 246**|2026-10-23|11|0|25 GB|6 GB|
-Arcade - Sega - Chihiro|2026-10-23|17|2|19 GB|11 GB|9 GB (5)
-Arcade - Sega - Lindbergh|2026-10-23|69|2|184 GB|175 GB|155 GB (10)
-**Arcade - Sega - Naomi 2**|2026-10-29|13|0|14 GB|3 GB|2 GB (3)
-Arcade - Sega - Naomi|2026-11-25|34|18|38 GB|4 GB|4 GB (5)
-Arcade - Sega - RingEdge 2|2026-11-16|36|9|166 GB|166 GB|
-Arcade - Sega - RingEdge|2026-10-26|28|27|127 GB|126 GB|
-**Arcade - TAB-Austria - Quizard**|2026-10-23|10|0|3 GB|1 GB|
 Arcade|2026-10-23|461|169|1 TB|865 GB|840 GB (35)
 Atari - Jaguar CD Interactive Multimedia System|2026-10-23|35|5|10 GB|6 GB|6 GB (6)
 *Audio CD*|2026-11-27|758|7184|376 GB|217 GB|
@@ -151,7 +136,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||100178|27369|127,65 TB|90,90 TB|83,50 TB (7526)
+Total||99831|27288|126,99 TB|90,37 TB|82,99 TB (7491)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
@@ -188,12 +173,6 @@ Total|3532|7659|862 GB|1,81 TB
 **Acorn - Archimedes**|0|1|7|323 MB|2 GB
 **Apple - Macintosh**|21|38|1|51 GB|129 MB
 Apple - Pippin|0|14|0|2 GB|
-~Arcade - Incredible Technologies - Eagle~|0|0|1||269 MB
-**Arcade - Konami - System 573**|0|4|5|283 MB|619 MB
-Arcade - Namco - Sega - Nintendo - Triforce|0|10|0|3 GB|
-Arcade - Sega - Chihiro|0|11|0|7 GB|
-Arcade - Sega - Naomi 2|0|17|0|4 GB|
-Arcade - Sega - Naomi|0|48|0|6 GB|
 **Arcade**|3|91|9|20 GB|1 GB
 Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 **Bandai - Playdia Quick Interactive System**|0|22|17|11 GB|9 GB
@@ -219,4 +198,4 @@ Atari - Jaguar CD Interactive Multimedia System|16|14|0|3 GB|
 ~VM Labs - NUON~|0|0|4||3 GB
 ~VTech - V.Flash & V.Smile Pro~|0|0|9||2 GB
 ~ZAPiT Games - Game Wave Family Entertainment System~|0|0|15||46 GB
-Total|2383|4825|4911|1,28 TB|3,44 TB
+Total|2383|4735|4905|1,26 TB|3,44 TB
