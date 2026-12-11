@@ -109,7 +109,7 @@ Fujitsu - FM Towns series|2026-11-15|947|2|300 GB|136 GB|136 GB (2)
 **Handheld - Mattel - Fisher-Price iXL**|2026-10-23|26|0|3 GB|2 GB|2 GB (2)
 Handheld - Microsoft - Pocket PC|2026-11-24|80|2|15 GB|12 GB|
 Handheld - Palm OS|2026-11-15|159|3|19 GB|14 GB|
-IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|56,08 TB (94)
+IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|55,95 TB (327)
 **Mattel - HyperScan**|2026-11-20|8|0|1 GB|505 MB|294 MB (3)
 **Memorex - Visual Information System**|2026-10-23|72|0|17 GB|8 GB|8 GB (1)
 ~~Microsoft - Xbox 360~~|2026-11-26|0|3747|||
@@ -136,7 +136,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||99831|27288|126,99 TB|90,37 TB|82,99 TB (7491)
+Total||99831|27288|126,99 TB|90,37 TB|82,87 TB (7724)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|

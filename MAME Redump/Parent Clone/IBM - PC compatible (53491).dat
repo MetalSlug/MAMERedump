@@ -44,40 +44,40 @@
 		<description>007: Kvant Miloserdiya (Russia)</description>
 		<disk name="007 - Kvant Miloserdiya (Russia).chd" sha1="a7fcbef22c887a9afcb5a3a6744318accd23e3ba" />
 	</machine>
-	<machine name="007 - Nightfire (Europe) (Disc 1)" id="31553">
+	<machine name="007 - Nightfire (Europe) (Disc 1)" id="31553" cloneof="007 - Nightfire (USA) (Disc 1)">
 		<category>Games</category>
 		<description>007: Nightfire (Europe) (Disc 1)</description>
-		<disk name="007 - Nightfire (Europe) (Disc 1).chd" sha1="e3a4aea8399be2577444a174c2e39de184bfe303" />
+		<disk name="007 - Nightfire (Europe) (Disc 1).delta.chd" sha1="e3a4aea8399be2577444a174c2e39de184bfe303" />
 	</machine>
 	<machine name="007 - Nightfire (France) (Disc 1)" id="102097">
 		<category>Games</category>
 		<description>007: Nightfire (France) (Disc 1)</description>
 		<disk name="007 - Nightfire (France) (Disc 1).chd" sha1="5e25369f70a103a19a05265604b863b4dfe9f769" />
 	</machine>
-	<machine name="007 - Nightfire (France) (Disc 2)" id="102098">
+	<machine name="007 - Nightfire (France) (Disc 2)" id="102098" cloneof="007 - Nightfire (USA, Europe) (Disc 2)">
 		<category>Games</category>
 		<description>007: Nightfire (France) (Disc 2)</description>
-		<disk name="007 - Nightfire (France) (Disc 2).chd" sha1="9a21398bbe8770a3adf30aedb606caf2709d19fc" />
+		<disk name="007 - Nightfire (France) (Disc 2).delta.chd" sha1="9a21398bbe8770a3adf30aedb606caf2709d19fc" />
 	</machine>
 	<machine name="007 - Nightfire (Germany) (Disc 1)" id="48575">
 		<category>Games</category>
 		<description>007: Nightfire (Germany) (Disc 1)</description>
 		<disk name="007 - Nightfire (Germany) (Disc 1).chd" sha1="9841ab160455fc2897e092d9e366c02d71d75910" />
 	</machine>
-	<machine name="007 - Nightfire (Germany) (Disc 2)" id="48576">
+	<machine name="007 - Nightfire (Germany) (Disc 2)" id="48576" cloneof="007 - Nightfire (USA, Europe) (Disc 2)">
 		<category>Games</category>
 		<description>007: Nightfire (Germany) (Disc 2)</description>
-		<disk name="007 - Nightfire (Germany) (Disc 2).chd" sha1="49174af437d6eed586079a9234f0f50c035446d6" />
+		<disk name="007 - Nightfire (Germany) (Disc 2).delta.chd" sha1="49174af437d6eed586079a9234f0f50c035446d6" />
 	</machine>
 	<machine name="007 - Nightfire (Spain) (Disco 1)" id="128508">
 		<category>Games</category>
 		<description>007: Nightfire (Spain) (Disco 1)</description>
 		<disk name="007 - Nightfire (Spain) (Disco 1).chd" sha1="97399948ff70987945ce5fbd5ad4cae48e5e675f" />
 	</machine>
-	<machine name="007 - Nightfire (Spain) (Disco 2)" id="128509">
+	<machine name="007 - Nightfire (Spain) (Disco 2)" id="128509" cloneof="007 - Nightfire (USA, Europe) (Disc 2)">
 		<category>Games</category>
 		<description>007: Nightfire (Spain) (Disco 2)</description>
-		<disk name="007 - Nightfire (Spain) (Disco 2).chd" sha1="7729db1e9c5cc3c5c8dd7bf9f2bacafa7e390dc7" />
+		<disk name="007 - Nightfire (Spain) (Disco 2).delta.chd" sha1="7729db1e9c5cc3c5c8dd7bf9f2bacafa7e390dc7" />
 	</machine>
 	<machine name="007 - Nightfire (USA) (Demo)" id="107588">
 		<category>Demos</category>
@@ -89,10 +89,10 @@
 		<description>007: Nightfire (USA) (Disc 1)</description>
 		<disk name="007 - Nightfire (USA) (Disc 1).chd" sha1="b578693fbd54e5665ab4a354661f1516a4da88d5" />
 	</machine>
-	<machine name="007 - Nightfire (USA) (Disc 1) (Alt)" id="58987">
+	<machine name="007 - Nightfire (USA) (Disc 1) (Alt)" id="58987" cloneof="007 - Nightfire (USA) (Disc 1)">
 		<category>Games</category>
 		<description>007: Nightfire (USA) (Disc 1) (Alt)</description>
-		<disk name="007 - Nightfire (USA) (Disc 1) (Alt).chd" sha1="ee7c83b02b04c0efe7d3209bba45885d14c9f5e3" />
+		<disk name="007 - Nightfire (USA) (Disc 1) (Alt).delta.chd" sha1="ee7c83b02b04c0efe7d3209bba45885d14c9f5e3" />
 	</machine>
 	<machine name="007 - Nightfire (USA) (Disc 1) (Rerelease)" id="12829">
 		<category>Games</category>
@@ -306,15 +306,15 @@
 		<description>1000 Best Solitaire Games (USA) (Rev 1)</description>
 		<disk name="1000 Best Solitaire Games (USA) (Rev 1).chd" sha1="97216f0085d3dd737b580c39f21b6922737b0f64" />
 	</machine>
-	<machine name="1000 Best Solitaire Games (USA) (Rev 1) (Alt)" id="117746">
+	<machine name="1000 Best Solitaire Games (USA) (Rev 1) (Alt)" id="117746" cloneof="1000 Best Solitaire Games (USA) (Rev 1)">
 		<category>Demos</category>
 		<description>1000 Best Solitaire Games (USA) (Rev 1) (Alt)</description>
-		<disk name="1000 Best Solitaire Games (USA) (Rev 1) (Alt).chd" sha1="4b6a19a631afc5851a85f3931b52666f69e8de68" />
+		<disk name="1000 Best Solitaire Games (USA) (Rev 1) (Alt).delta.chd" sha1="4b6a19a631afc5851a85f3931b52666f69e8de68" />
 	</machine>
-	<machine name="1000 Best Solitaire Games (USA) (Rev 2)" id="81252">
+	<machine name="1000 Best Solitaire Games (USA) (Rev 2)" id="81252" cloneof="1000 Best Solitaire Games (USA) (Rev 1)">
 		<category>Demos</category>
 		<description>1000 Best Solitaire Games (USA) (Rev 2)</description>
-		<disk name="1000 Best Solitaire Games (USA) (Rev 2).chd" sha1="4f596cfa8c55e91043c884d19b908ecfa533e831" />
+		<disk name="1000 Best Solitaire Games (USA) (Rev 2).delta.chd" sha1="4f596cfa8c55e91043c884d19b908ecfa533e831" />
 	</machine>
 	<machine name="1000 Best Windows Games (USA)" id="123248">
 		<category>Demos</category>
@@ -501,10 +501,10 @@
 		<description>11th Hour, The (Europe) (Disc 1)</description>
 		<disk name="11th Hour, The (Europe) (Disc 1).chd" sha1="4dea898de615985e6acd0e4a343e4ed7f4995a56" />
 	</machine>
-	<machine name="11th Hour, The (Europe) (Disc 1) (Alt)" id="124460">
+	<machine name="11th Hour, The (Europe) (Disc 1) (Alt)" id="124460" cloneof="11th Hour, The (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>11th Hour, The (Europe) (Disc 1) (Alt)</description>
-		<disk name="11th Hour, The (Europe) (Disc 1) (Alt).chd" sha1="21b2acf0b60cf8ff63e60bd2e8600cab9bdeea48" />
+		<disk name="11th Hour, The (Europe) (Disc 1) (Alt).delta.chd" sha1="21b2acf0b60cf8ff63e60bd2e8600cab9bdeea48" />
 	</machine>
 	<machine name="11th Hour, The (Europe) (Disc 1) (Rerelease)" id="71262">
 		<category>Games</category>
@@ -521,10 +521,10 @@
 		<description>11th Hour, The (Europe) (Disc 3)</description>
 		<disk name="11th Hour, The (Europe) (Disc 3).chd" sha1="b929329d30c887b843fcedb88c2ceefc442d6f36" />
 	</machine>
-	<machine name="11th Hour, The (Europe) (Disc 3) (Alt)" id="124461">
+	<machine name="11th Hour, The (Europe) (Disc 3) (Alt)" id="124461" cloneof="11th Hour, The (Europe) (Disc 3)">
 		<category>Games</category>
 		<description>11th Hour, The (Europe) (Disc 3) (Alt)</description>
-		<disk name="11th Hour, The (Europe) (Disc 3) (Alt).chd" sha1="348ebd3b7afe703b1b8dc5c37c736fcddc25f1bd" />
+		<disk name="11th Hour, The (Europe) (Disc 3) (Alt).delta.chd" sha1="348ebd3b7afe703b1b8dc5c37c736fcddc25f1bd" />
 	</machine>
 	<machine name="11th Hour, The (Europe) (Disc 4) (Alt)" id="71175">
 		<category>Games</category>
@@ -551,50 +551,50 @@
 		<description>11th Hour, The (France) (Disc 4)</description>
 		<disk name="11th Hour, The (France) (Disc 4).chd" sha1="add16a3b15e707e993f7bb7836a4fcb95774cf0f" />
 	</machine>
-	<machine name="11th Hour, The (Germany) (Disc 1)" id="53007">
+	<machine name="11th Hour, The (Germany) (Disc 1)" id="53007" cloneof="11th Hour, The (France) (Disc 1)">
 		<category>Games</category>
 		<description>11th Hour, The (Germany) (Disc 1)</description>
-		<disk name="11th Hour, The (Germany) (Disc 1).chd" sha1="874020dc7f5e9252c863d70d576393b521912b7b" />
+		<disk name="11th Hour, The (Germany) (Disc 1).delta.chd" sha1="874020dc7f5e9252c863d70d576393b521912b7b" />
 	</machine>
-	<machine name="11th Hour, The (Germany) (Disc 2)" id="53008">
+	<machine name="11th Hour, The (Germany) (Disc 2)" id="53008" cloneof="11th Hour, The (France) (Disc 2)">
 		<category>Games</category>
 		<description>11th Hour, The (Germany) (Disc 2)</description>
-		<disk name="11th Hour, The (Germany) (Disc 2).chd" sha1="07d613e20acb29fbe047e6e2774ee02618aeab6d" />
+		<disk name="11th Hour, The (Germany) (Disc 2).delta.chd" sha1="07d613e20acb29fbe047e6e2774ee02618aeab6d" />
 	</machine>
-	<machine name="11th Hour, The (Germany) (Disc 3)" id="53009">
+	<machine name="11th Hour, The (Germany) (Disc 3)" id="53009" cloneof="11th Hour, The (France) (Disc 3)">
 		<category>Games</category>
 		<description>11th Hour, The (Germany) (Disc 3)</description>
-		<disk name="11th Hour, The (Germany) (Disc 3).chd" sha1="2569712ddadc1a0cc009ebde918fae0f10188ceb" />
+		<disk name="11th Hour, The (Germany) (Disc 3).delta.chd" sha1="2569712ddadc1a0cc009ebde918fae0f10188ceb" />
 	</machine>
-	<machine name="11th Hour, The (Germany) (Disc 4)" id="53010">
+	<machine name="11th Hour, The (Germany) (Disc 4)" id="53010" cloneof="11th Hour, The (France) (Disc 4)">
 		<category>Games</category>
 		<description>11th Hour, The (Germany) (Disc 4)</description>
-		<disk name="11th Hour, The (Germany) (Disc 4).chd" sha1="3c4d41d1035809d0cbcd527690926c55bc41486f" />
+		<disk name="11th Hour, The (Germany) (Disc 4).delta.chd" sha1="3c4d41d1035809d0cbcd527690926c55bc41486f" />
 	</machine>
 	<machine name="11th Hour, The (USA) (Demo)" id="111449">
 		<category>Demos</category>
 		<description>11th Hour, The (USA) (Demo)</description>
 		<disk name="11th Hour, The (USA) (Demo).chd" sha1="72eacfd633fdfd5de556588f1e726dacf59c8873" />
 	</machine>
-	<machine name="11th Hour, The (USA) (Disc 1)" id="2077">
+	<machine name="11th Hour, The (USA) (Disc 1)" id="2077" cloneof="11th Hour, The (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>11th Hour, The (USA) (Disc 1)</description>
-		<disk name="11th Hour, The (USA) (Disc 1).chd" sha1="f1766780df34f39b3b2cb4d177eac0b492986b74" />
+		<disk name="11th Hour, The (USA) (Disc 1).delta.chd" sha1="f1766780df34f39b3b2cb4d177eac0b492986b74" />
 	</machine>
-	<machine name="11th Hour, The (USA) (Disc 2)" id="12848">
+	<machine name="11th Hour, The (USA) (Disc 2)" id="12848" cloneof="11th Hour, The (Europe) (Disc 2) (Alt)">
 		<category>Games</category>
 		<description>11th Hour, The (USA) (Disc 2)</description>
-		<disk name="11th Hour, The (USA) (Disc 2).chd" sha1="01a216e01d555a9c369b247108f48b82a6a25120" />
+		<disk name="11th Hour, The (USA) (Disc 2).delta.chd" sha1="01a216e01d555a9c369b247108f48b82a6a25120" />
 	</machine>
-	<machine name="11th Hour, The (USA) (Disc 3)" id="2079">
+	<machine name="11th Hour, The (USA) (Disc 3)" id="2079" cloneof="11th Hour, The (Europe) (Disc 3)">
 		<category>Games</category>
 		<description>11th Hour, The (USA) (Disc 3)</description>
-		<disk name="11th Hour, The (USA) (Disc 3).chd" sha1="aa46df8b212fc55c466ae2f7fa8e7a1c6611545d" />
+		<disk name="11th Hour, The (USA) (Disc 3).delta.chd" sha1="aa46df8b212fc55c466ae2f7fa8e7a1c6611545d" />
 	</machine>
-	<machine name="11th Hour, The (USA) (Disc 4)" id="2080">
+	<machine name="11th Hour, The (USA) (Disc 4)" id="2080" cloneof="11th Hour, The (Europe) (Disc 4) (Alt)">
 		<category>Games</category>
 		<description>11th Hour, The (USA) (Disc 4)</description>
-		<disk name="11th Hour, The (USA) (Disc 4).chd" sha1="ddcb07834fd62fd1a2d9887ae9adc1bdbe11c605" />
+		<disk name="11th Hour, The (USA) (Disc 4).delta.chd" sha1="ddcb07834fd62fd1a2d9887ae9adc1bdbe11c605" />
 	</machine>
 	<machine name="12 Game Compendium (UK) (Covermount)" id="79895">
 		<category>Games</category>
@@ -716,10 +716,10 @@
 		<description>1503 Meili Xin Shijie (Taiwan) (Disc 1)</description>
 		<disk name="1503 Meili Xin Shijie (Taiwan) (Disc 1).chd" sha1="a107bdcd141effdc0cfe83d1deaac4af759ae1f2" />
 	</machine>
-	<machine name="1503 Meili Xin Shijie (Taiwan) (Disc 2)" id="84165">
+	<machine name="1503 Meili Xin Shijie (Taiwan) (Disc 2)" id="84165" cloneof="1503 A.D. - The New World (USA) (Disc 2)">
 		<category>Games</category>
 		<description>1503 Meili Xin Shijie (Taiwan) (Disc 2)</description>
-		<disk name="1503 Meili Xin Shijie (Taiwan) (Disc 2).chd" sha1="ae254468f62266354a05f34d1fa833829b312c8b" />
+		<disk name="1503 Meili Xin Shijie (Taiwan) (Disc 2).delta.chd" sha1="ae254468f62266354a05f34d1fa833829b312c8b" />
 	</machine>
 	<machine name="155,000 Games (USA)" id="77473">
 		<category>Games</category>
@@ -1051,10 +1051,10 @@
 		<description>20 Mega Games (Europe) (Disc 1)</description>
 		<disk name="20 Mega Games (Europe) (Disc 1).chd" sha1="62b49aed7dd07ac48d2843dd6e7b306ae35e48c8" />
 	</machine>
-	<machine name="20 Mega Games (Europe) (Disc 1) (Alt)" id="97299">
+	<machine name="20 Mega Games (Europe) (Disc 1) (Alt)" id="97299" cloneof="20 Mega Games (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>20 Mega Games (Europe) (Disc 1) (Alt)</description>
-		<disk name="20 Mega Games (Europe) (Disc 1) (Alt).chd" sha1="ba56789c843b43644fd5c1b8a4ac6df970f55fa5" />
+		<disk name="20 Mega Games (Europe) (Disc 1) (Alt).delta.chd" sha1="ba56789c843b43644fd5c1b8a4ac6df970f55fa5" />
 	</machine>
 	<machine name="20 Mega Games (Europe) (Disc 2)" id="44285">
 		<category>Games</category>
@@ -1126,10 +1126,10 @@
 		<description>2002 FIFA World Cup (Europe)</description>
 		<disk name="2002 FIFA World Cup (Europe).chd" sha1="42ec067f716eef49fc5dc557f52db2a7b3c0e537" />
 	</machine>
-	<machine name="2002 FIFA World Cup (Europe) (Demo)" id="58220">
+	<machine name="2002 FIFA World Cup (Europe) (Demo)" id="58220" cloneof="2002 FIFA World Cup (Germany) (Demo)">
 		<category>Demos</category>
 		<description>2002 FIFA World Cup (Europe) (Demo)</description>
-		<disk name="2002 FIFA World Cup (Europe) (Demo).chd" sha1="6472699e5f54867973a61e2f40e16fb2c36f25c1" />
+		<disk name="2002 FIFA World Cup (Europe) (Demo).delta.chd" sha1="6472699e5f54867973a61e2f40e16fb2c36f25c1" />
 	</machine>
 	<machine name="2002 FIFA World Cup (Germany) (Demo)" id="9405">
 		<category>Demos</category>
@@ -1146,10 +1146,10 @@
 		<description>2002 FIFA World Cup (Italy)</description>
 		<disk name="2002 FIFA World Cup (Italy).chd" sha1="38ed7a236039fdc37f0d1aea0bb0a6ae3a65be75" />
 	</machine>
-	<machine name="2002 FIFA World Cup (Sweden) (En,Es,Sv)" id="117703">
+	<machine name="2002 FIFA World Cup (Sweden) (En,Es,Sv)" id="117703" cloneof="2002 FIFA World Cup (Europe)">
 		<category>Games</category>
 		<description>2002 FIFA World Cup (Sweden) (En,Es,Sv)</description>
-		<disk name="2002 FIFA World Cup (Sweden) (En,Es,Sv).chd" sha1="309987170a311267b1c2b18159feae253dc46538" />
+		<disk name="2002 FIFA World Cup (Sweden) (En,Es,Sv).delta.chd" sha1="309987170a311267b1c2b18159feae253dc46538" />
 	</machine>
 	<machine name="201 Action Adventure Games (USA)" id="103018">
 		<category>Games</category>
@@ -1421,10 +1421,10 @@
 		<description>300 Arcade Games (USA) (Rerelease) (2003-11-14)</description>
 		<disk name="300 Arcade Games (USA) (Rerelease) (2003-11-14).chd" sha1="d2b208cba45b9a75f8b3a1bda42ff85cc77f4962" />
 	</machine>
-	<machine name="300 Arcade Games (USA, Europe)" id="79697">
+	<machine name="300 Arcade Games (USA, Europe)" id="79697" cloneof="300 Arcade Games (USA)">
 		<category>Games</category>
 		<description>300 Arcade Games (USA, Europe)</description>
-		<disk name="300 Arcade Games (USA, Europe).chd" sha1="4a8b43ec6e73f45ccdc905079526bdfebcad25d0" />
+		<disk name="300 Arcade Games (USA, Europe).delta.chd" sha1="4a8b43ec6e73f45ccdc905079526bdfebcad25d0" />
 	</machine>
 	<machine name="300+ Way Cool Games for Windows (USA)" id="45485">
 		<category>Demos</category>
@@ -1556,10 +1556,10 @@
 		<description>3-D Dinosaur Adventure (USA) (Anniversary Edition)</description>
 		<disk name="3-D Dinosaur Adventure (USA) (Anniversary Edition).chd" sha1="caabcf89b00ef5ac23551b46dfeb0aaf83dd110a" />
 	</machine>
-	<machine name="3-D Dinosaur Adventure (USA) (Anniversary Edition) (Alt)" id="35152">
+	<machine name="3-D Dinosaur Adventure (USA) (Anniversary Edition) (Alt)" id="35152" cloneof="3-D Dinosaur Adventure (USA) (Anniversary Edition)">
 		<category>Educational</category>
 		<description>3-D Dinosaur Adventure (USA) (Anniversary Edition) (Alt)</description>
-		<disk name="3-D Dinosaur Adventure (USA) (Anniversary Edition) (Alt).chd" sha1="6f5a02aa39b570f18337beef3e1b0ea8d2e49a82" />
+		<disk name="3-D Dinosaur Adventure (USA) (Anniversary Edition) (Alt).delta.chd" sha1="6f5a02aa39b570f18337beef3e1b0ea8d2e49a82" />
 	</machine>
 	<machine name="3-D Dinosaur Adventure (USA) (OEM)" id="129025">
 		<category>Games</category>
@@ -1666,40 +1666,40 @@
 		<description>3D Lemmings (Europe)</description>
 		<disk name="3D Lemmings (Europe).chd" sha1="50f997e565c3550f32c0e87bbf7c1571e8cfdb2c" />
 	</machine>
-	<machine name="3D Lemmings (Europe) (Alt)" id="68159">
+	<machine name="3D Lemmings (Europe) (Alt)" id="68159" cloneof="3D Lemmings (Europe)">
 		<category>Games</category>
 		<description>3D Lemmings (Europe) (Alt)</description>
-		<disk name="3D Lemmings (Europe) (Alt).chd" sha1="dc6d533f64206e9b06ba5b40219c62cad7f6cf33" />
+		<disk name="3D Lemmings (Europe) (Alt).delta.chd" sha1="dc6d533f64206e9b06ba5b40219c62cad7f6cf33" />
 	</machine>
 	<machine name="3D Lemmings (Europe) (Rerelease)" id="20830">
 		<category>Games</category>
 		<description>3D Lemmings (Europe) (Rerelease)</description>
 		<disk name="3D Lemmings (Europe) (Rerelease).chd" sha1="8bd64759f158b32f45cffa72e25e126460e236c4" />
 	</machine>
-	<machine name="3D Lemmings (Europe) (Rerelease) (Alt 2)" id="92788">
+	<machine name="3D Lemmings (Europe) (Rerelease) (Alt 2)" id="92788" cloneof="3D Lemmings (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>3D Lemmings (Europe) (Rerelease) (Alt 2)</description>
-		<disk name="3D Lemmings (Europe) (Rerelease) (Alt 2).chd" sha1="717d04570733a84c2f29cd44c06bac1e2d440998" />
+		<disk name="3D Lemmings (Europe) (Rerelease) (Alt 2).delta.chd" sha1="717d04570733a84c2f29cd44c06bac1e2d440998" />
 	</machine>
-	<machine name="3D Lemmings (Europe) (Rerelease) (Alt 3)" id="95849">
+	<machine name="3D Lemmings (Europe) (Rerelease) (Alt 3)" id="95849" cloneof="3D Lemmings (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>3D Lemmings (Europe) (Rerelease) (Alt 3)</description>
-		<disk name="3D Lemmings (Europe) (Rerelease) (Alt 3).chd" sha1="11b58dfdb0c45d983877b078f70860cb62021239" />
+		<disk name="3D Lemmings (Europe) (Rerelease) (Alt 3).delta.chd" sha1="11b58dfdb0c45d983877b078f70860cb62021239" />
 	</machine>
-	<machine name="3D Lemmings (Europe) (Rerelease) (Alt)" id="34970">
+	<machine name="3D Lemmings (Europe) (Rerelease) (Alt)" id="34970" cloneof="3D Lemmings (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>3D Lemmings (Europe) (Rerelease) (Alt)</description>
-		<disk name="3D Lemmings (Europe) (Rerelease) (Alt).chd" sha1="126a549a1d2ddcc4bf62e0e8ecd010ce0bc9bae0" />
+		<disk name="3D Lemmings (Europe) (Rerelease) (Alt).delta.chd" sha1="126a549a1d2ddcc4bf62e0e8ecd010ce0bc9bae0" />
 	</machine>
-	<machine name="3D Lemmings (Germany)" id="34827">
+	<machine name="3D Lemmings (Germany)" id="34827" cloneof="3D Lemmings (Europe)">
 		<category>Games</category>
 		<description>3D Lemmings (Germany)</description>
-		<disk name="3D Lemmings (Germany).chd" sha1="c75e88bc47f5648e5d9bc1950c8010f165721b01" />
+		<disk name="3D Lemmings (Germany).delta.chd" sha1="c75e88bc47f5648e5d9bc1950c8010f165721b01" />
 	</machine>
-	<machine name="3D Lemmings (USA)" id="130104">
+	<machine name="3D Lemmings (USA)" id="130104" cloneof="3D Lemmings (Europe)">
 		<category>Games</category>
 		<description>3D Lemmings (USA)</description>
-		<disk name="3D Lemmings (USA).chd" sha1="32ed2fe6a0b5068d79f26295a3fe422601f4accf" />
+		<disk name="3D Lemmings (USA).delta.chd" sha1="32ed2fe6a0b5068d79f26295a3fe422601f4accf" />
 	</machine>
 	<machine name="3D Lemmings Winterland (Europe)" id="35279">
 		<category>Bonus Discs</category>
@@ -1836,10 +1836,10 @@
 		<description>3-D Ultra Minigolf (USA)</description>
 		<disk name="3-D Ultra Minigolf (USA).chd" sha1="3e33df68d2a17a0bf33fdea7e2af13c9c96cf368" />
 	</machine>
-	<machine name="3-D Ultra Minigolf (USA) (Alt)" id="21145">
+	<machine name="3-D Ultra Minigolf (USA) (Alt)" id="21145" cloneof="3-D Ultra Minigolf (USA)">
 		<category>Games</category>
 		<description>3-D Ultra Minigolf (USA) (Alt)</description>
-		<disk name="3-D Ultra Minigolf (USA) (Alt).chd" sha1="cf94e78f68847174128b474b1ebeecfe37f1a069" />
+		<disk name="3-D Ultra Minigolf (USA) (Alt).delta.chd" sha1="cf94e78f68847174128b474b1ebeecfe37f1a069" />
 	</machine>
 	<machine name="3-D Ultra Minigolf (USA) (Rerelease)" id="59461">
 		<category>Games</category>
@@ -1876,20 +1876,20 @@
 		<description>3-D Ultra Pinball: Creep Night (France) (Rerelease)</description>
 		<disk name="3-D Ultra Pinball - Creep Night (France) (Rerelease).chd" sha1="2cafbb3f8a851d370428e13042eb40262ad746ea" />
 	</machine>
-	<machine name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De)" id="49895">
+	<machine name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De)" id="49895" cloneof="3-D Ultra Pinball - Creep Night (Europe) (En,Fr,De)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball: Creep Night (Germany) (En,Fr,De)</description>
-		<disk name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De).chd" sha1="c7795c3ac7dfab3a2c1276859b0f9456039a5011" />
+		<disk name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De).delta.chd" sha1="c7795c3ac7dfab3a2c1276859b0f9456039a5011" />
 	</machine>
-	<machine name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De) (Alt)" id="88408">
+	<machine name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De) (Alt)" id="88408" cloneof="3-D Ultra Pinball - Creep Night (Europe) (En,Fr,De)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball: Creep Night (Germany) (En,Fr,De) (Alt)</description>
-		<disk name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De) (Alt).chd" sha1="b1cec7057bd2b8fc5ba6256621f53f91a2b7618f" />
+		<disk name="3-D Ultra Pinball - Creep Night (Germany) (En,Fr,De) (Alt).delta.chd" sha1="b1cec7057bd2b8fc5ba6256621f53f91a2b7618f" />
 	</machine>
-	<machine name="3-D Ultra Pinball - Creep Night (Germany) (Rerelease)" id="49181">
+	<machine name="3-D Ultra Pinball - Creep Night (Germany) (Rerelease)" id="49181" cloneof="3-D Ultra Pinball - Creep Night (Europe) (En,Fr,De)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball: Creep Night (Germany) (Rerelease)</description>
-		<disk name="3-D Ultra Pinball - Creep Night (Germany) (Rerelease).chd" sha1="9da4b2e1977045484fdcb78826e4a9a6b14b381f" />
+		<disk name="3-D Ultra Pinball - Creep Night (Germany) (Rerelease).delta.chd" sha1="9da4b2e1977045484fdcb78826e4a9a6b14b381f" />
 	</machine>
 	<machine name="3-D Ultra Pinball - Creep Night (USA)" id="43612">
 		<category>Games</category>
@@ -1916,15 +1916,15 @@
 		<description>3-D Ultra Pinball: Der vergessene Kontinent (Germany)</description>
 		<disk name="3-D Ultra Pinball - Der vergessene Kontinent (Germany).chd" sha1="c996b822f055d9145ae03c886e2624d1ab8a2132" />
 	</machine>
-	<machine name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt 2)" id="104426">
+	<machine name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt 2)" id="104426" cloneof="3-D Ultra Pinball - Der vergessene Kontinent (Germany)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball: Der vergessene Kontinent (Germany) (Alt 2)</description>
-		<disk name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt 2).chd" sha1="30e61225e7f77d630ace38232d5b390bd242757b" />
+		<disk name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt 2).delta.chd" sha1="30e61225e7f77d630ace38232d5b390bd242757b" />
 	</machine>
-	<machine name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt)" id="35306">
+	<machine name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt)" id="35306" cloneof="3-D Ultra Pinball - Der vergessene Kontinent (Germany)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball: Der vergessene Kontinent (Germany) (Alt)</description>
-		<disk name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt).chd" sha1="42b487c788f9ca1ff31bb880c4c5f9b324836b2d" />
+		<disk name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Alt).delta.chd" sha1="42b487c788f9ca1ff31bb880c4c5f9b324836b2d" />
 	</machine>
 	<machine name="3-D Ultra Pinball - Der vergessene Kontinent (Germany) (Rerelease)" id="41292">
 		<category>Games</category>
@@ -1951,10 +1951,10 @@
 		<description>3-D Ultra Pinball: Thrillride (USA)</description>
 		<disk name="3-D Ultra Pinball - Thrillride (USA).chd" sha1="fba832cd6654e0301847a46523549e53bb6351a8" />
 	</machine>
-	<machine name="3-D Ultra Pinball - Thrillride (USA) (Alt)" id="16548">
+	<machine name="3-D Ultra Pinball - Thrillride (USA) (Alt)" id="16548" cloneof="3-D Ultra Pinball - Thrillride (USA)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball: Thrillride (USA) (Alt)</description>
-		<disk name="3-D Ultra Pinball - Thrillride (USA) (Alt).chd" sha1="396bf9a905f14d1cbc4f3f5fb29afeb99263eba9" />
+		<disk name="3-D Ultra Pinball - Thrillride (USA) (Alt).delta.chd" sha1="396bf9a905f14d1cbc4f3f5fb29afeb99263eba9" />
 	</machine>
 	<machine name="3-D Ultra Pinball - Thrillride (USA) (Demo)" id="25442">
 		<category>Demos</category>
@@ -1986,15 +1986,15 @@
 		<description>3-D Ultra Pinball (USA)</description>
 		<disk name="3-D Ultra Pinball (USA).chd" sha1="7c383ee892162576cc8a93be5b12ade5c8315b2c" />
 	</machine>
-	<machine name="3-D Ultra Pinball (USA) (Alt 1)" id="20515">
+	<machine name="3-D Ultra Pinball (USA) (Alt 1)" id="20515" cloneof="3-D Ultra Pinball (USA)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball (USA) (Alt 1)</description>
-		<disk name="3-D Ultra Pinball (USA) (Alt 1).chd" sha1="ca3150bd282f859d8c8e3fc5a0c7dbd49ebe232c" />
+		<disk name="3-D Ultra Pinball (USA) (Alt 1).delta.chd" sha1="ca3150bd282f859d8c8e3fc5a0c7dbd49ebe232c" />
 	</machine>
-	<machine name="3-D Ultra Pinball (USA) (Alt 2)" id="73159">
+	<machine name="3-D Ultra Pinball (USA) (Alt 2)" id="73159" cloneof="3-D Ultra Pinball (USA)">
 		<category>Games</category>
 		<description>3-D Ultra Pinball (USA) (Alt 2)</description>
-		<disk name="3-D Ultra Pinball (USA) (Alt 2).chd" sha1="e840419360df9a5abee214c049b1349396a6552e" />
+		<disk name="3-D Ultra Pinball (USA) (Alt 2).delta.chd" sha1="e840419360df9a5abee214c049b1349396a6552e" />
 	</machine>
 	<machine name="3-D Ultra Pinball (USA) (Rerelease) (1996-07-14)" id="107044">
 		<category>Games</category>
@@ -2046,10 +2046,10 @@
 		<description>3DO Games: Decathlon (Europe) (En,Ja,Fr,De,Es,It)</description>
 		<disk name="3DO Games - Decathlon (Europe) (En,Ja,Fr,De,Es,It).chd" sha1="d921b2c12654e8d8713f25cf29880ddb1b200965" />
 	</machine>
-	<machine name="3D-Ultra Pinball &amp; Turbo Racing (Germany)" id="93215">
+	<machine name="3D-Ultra Pinball &amp; Turbo Racing (Germany)" id="93215" cloneof="3-D Ultra Pinball - Turbo Racing (Germany)">
 		<category>Games</category>
 		<description>3D-Ultra Pinball / Turbo Racing (Germany)</description>
-		<disk name="3D-Ultra Pinball &amp; Turbo Racing (Germany).chd" sha1="fbf7046cefc7351f10c4ac2ae0e4899718147c2d" />
+		<disk name="3D-Ultra Pinball &amp; Turbo Racing (Germany).delta.chd" sha1="fbf7046cefc7351f10c4ac2ae0e4899718147c2d" />
 	</machine>
 	<machine name="3x3 Eyes - Kyuusei Koushu (Japan)" id="27056">
 		<category>Games</category>
@@ -2226,10 +2226,10 @@
 		<description>4x4 Evo 2 (Europe) (En,Fr,De)</description>
 		<disk name="4x4 Evo 2 (Europe) (En,Fr,De).chd" sha1="1945c09e83004c37d484b30debf5e3bbbd7e982b" />
 	</machine>
-	<machine name="4x4 Evo 2 (Europe) (En,Fr,De) (Alt)" id="35631">
+	<machine name="4x4 Evo 2 (Europe) (En,Fr,De) (Alt)" id="35631" cloneof="4x4 Evo 2 (Europe) (En,Fr,De)">
 		<category>Games</category>
 		<description>4x4 Evo 2 (Europe) (En,Fr,De) (Alt)</description>
-		<disk name="4x4 Evo 2 (Europe) (En,Fr,De) (Alt).chd" sha1="03f8136ed0481bf75777e32d7c9b9500527f8ab7" />
+		<disk name="4x4 Evo 2 (Europe) (En,Fr,De) (Alt).delta.chd" sha1="03f8136ed0481bf75777e32d7c9b9500527f8ab7" />
 	</machine>
 	<machine name="4x4 Evo 2 (Italy) (En,Fr,De) (Covermount)" id="76980">
 		<category>Games</category>
@@ -2391,10 +2391,10 @@
 		<description>500+ Game Saves for PSP &amp; Pro Media Director (USA) (Rerelease)</description>
 		<disk name="500+ Game Saves for PSP &amp; Pro Media Director (USA) (Rerelease).chd" sha1="286ea244c9fbd8e7bb6d28e8cfe54fb105cf3ab8" />
 	</machine>
-	<machine name="505 Game Collection (Europe, Australia)" id="118001">
+	<machine name="505 Game Collection (Europe, Australia)" id="118001" cloneof="505 Great Games (USA, Australia)">
 		<category>Games</category>
 		<description>505 Game Collection (Europe, Australia)</description>
-		<disk name="505 Game Collection (Europe, Australia).chd" sha1="c7673cc0521d5bdf30865786fecbb1c6e5dacb42" />
+		<disk name="505 Game Collection (Europe, Australia).delta.chd" sha1="c7673cc0521d5bdf30865786fecbb1c6e5dacb42" />
 	</machine>
 	<machine name="505 Games Games Convention Press Kit (Germany)" id="71183">
 		<category>Multimedia</category>
@@ -2576,10 +2576,10 @@
 		<description>707 Great Games (USA)</description>
 		<disk name="707 Great Games (USA).chd" sha1="be44cf5f59805aa1fe87ffe2db4b3bd0f07efc79" />
 	</machine>
-	<machine name="737 - Pilot in Command (Europe) (2008-01-17)" id="115986">
+	<machine name="737 - Pilot in Command (Europe) (2008-01-17)" id="115986" cloneof="A400 Airlifter (UK)">
 		<category>Add-Ons</category>
 		<description>737: Pilot in Command (Europe) (2008-01-17)</description>
-		<disk name="737 - Pilot in Command (Europe) (2008-01-17).chd" sha1="f228c1a9789e02363093afe5f55494c567f7551b" />
+		<disk name="737 - Pilot in Command (Europe) (2008-01-17).delta.chd" sha1="f228c1a9789e02363093afe5f55494c567f7551b" />
 	</machine>
 	<machine name="747 (Europe)" id="125181">
 		<category>Add-Ons</category>
@@ -2616,20 +2616,20 @@
 		<description>7th Guest, The (Europe) (Disc 2) (v1.2)</description>
 		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2).chd" sha1="22ae2741b5cb2e57715c63ff100ed38490c3fada" />
 	</machine>
-	<machine name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 2)" id="11579">
+	<machine name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 2)" id="11579" cloneof="7th Guest, The (Europe) (Disc 2) (v1.2)">
 		<category>Games</category>
 		<description>7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 2)</description>
-		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 2).chd" sha1="bf58ac559424c211e4eb9e54dad390297fec268e" />
+		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 2).delta.chd" sha1="bf58ac559424c211e4eb9e54dad390297fec268e" />
 	</machine>
-	<machine name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 3)" id="70462">
+	<machine name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 3)" id="70462" cloneof="7th Guest, The (Europe) (Disc 2) (v1.2)">
 		<category>Games</category>
 		<description>7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 3)</description>
-		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 3).chd" sha1="d566c23c56f3810e5ee1326921319fb6a7126ca6" />
+		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt 3).delta.chd" sha1="d566c23c56f3810e5ee1326921319fb6a7126ca6" />
 	</machine>
-	<machine name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt)" id="41752">
+	<machine name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt)" id="41752" cloneof="7th Guest, The (Europe) (Disc 2) (v1.2)">
 		<category>Games</category>
 		<description>7th Guest, The (Europe) (Disc 2) (v1.2) (Alt)</description>
-		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt).chd" sha1="b41b6e635665c7527925ac0359f720a70ab6b291" />
+		<disk name="7th Guest, The (Europe) (Disc 2) (v1.2) (Alt).delta.chd" sha1="b41b6e635665c7527925ac0359f720a70ab6b291" />
 	</machine>
 	<machine name="7th Guest, The (USA) (Disc 1)" id="77833">
 		<category>Games</category>
@@ -2641,10 +2641,10 @@
 		<description>7th Guest, The (USA) (Disc 1) (Alt)</description>
 		<disk name="7th Guest, The (USA) (Disc 1) (Alt).chd" sha1="edb81257fdbf66b16df0d6160c3cf8b157988dde" />
 	</machine>
-	<machine name="7th Guest, The (USA) (Disc 1) (Rerelease)" id="51040">
+	<machine name="7th Guest, The (USA) (Disc 1) (Rerelease)" id="51040" cloneof="7th Guest, The (USA) (Disc 1)">
 		<category>Games</category>
 		<description>7th Guest, The (USA) (Disc 1) (Rerelease)</description>
-		<disk name="7th Guest, The (USA) (Disc 1) (Rerelease).chd" sha1="9399be2d6142a70b5e779dd39a7f8a0fd75dbf04" />
+		<disk name="7th Guest, The (USA) (Disc 1) (Rerelease).delta.chd" sha1="9399be2d6142a70b5e779dd39a7f8a0fd75dbf04" />
 	</machine>
 	<machine name="7th Guest, The (USA) (Disc 1) (Windows 95)" id="52346">
 		<category>Games</category>
@@ -2661,20 +2661,20 @@
 		<description>7th Guest, The (USA) (Disc 2) (Rerelease)</description>
 		<disk name="7th Guest, The (USA) (Disc 2) (Rerelease).chd" sha1="0ef0b14dc9e31ed273f7b0b978cf37edb22c37ac" />
 	</machine>
-	<machine name="7th Guest, The (USA) (Disc 2) (Rev 1)" id="77834">
+	<machine name="7th Guest, The (USA) (Disc 2) (Rev 1)" id="77834" cloneof="7th Guest, The (USA) (Disc 2)">
 		<category>Games</category>
 		<description>7th Guest, The (USA) (Disc 2) (Rev 1)</description>
-		<disk name="7th Guest, The (USA) (Disc 2) (Rev 1).chd" sha1="f2576f8c5b048ec3f6d44698db13ee148103e230" />
+		<disk name="7th Guest, The (USA) (Disc 2) (Rev 1).delta.chd" sha1="f2576f8c5b048ec3f6d44698db13ee148103e230" />
 	</machine>
 	<machine name="7th Guest, The (USA) (Disc 2) (Windows 95)" id="52347">
 		<category>Games</category>
 		<description>7th Guest, The (USA) (Disc 2) (Windows 95)</description>
 		<disk name="7th Guest, The (USA) (Disc 2) (Windows 95).chd" sha1="6aac670a1a40e1b286d5199200c701d929f999db" />
 	</machine>
-	<machine name="7th Legion (Europe)" id="31436">
+	<machine name="7th Legion (Europe)" id="31436" cloneof="7th Legion (USA)">
 		<category>Games</category>
 		<description>7th Legion (Europe)</description>
-		<disk name="7th Legion (Europe).chd" sha1="69773f3e15bd3be7e60d08301dee495017fea6f2" />
+		<disk name="7th Legion (Europe).delta.chd" sha1="69773f3e15bd3be7e60d08301dee495017fea6f2" />
 	</machine>
 	<machine name="7th Legion (Germany)" id="45003">
 		<category>Games</category>
@@ -2696,10 +2696,10 @@
 		<description>7th Legion (USA) (1998-03-09)</description>
 		<disk name="7th Legion (USA) (1998-03-09).chd" sha1="08cf1a94881b503a1fcaa4b19f4a58e666ea109e" />
 	</machine>
-	<machine name="7th Level - Demo &amp; Preview CD - Spring 1996 (Europe)" id="114618">
+	<machine name="7th Level - Demo &amp; Preview CD - Spring 1996 (Europe)" id="114618" cloneof="7th Level All Product Sampler CD (USA)">
 		<category>Demos</category>
 		<description>7th Level: Demo &amp; Preview CD: Spring 1996 (Europe)</description>
-		<disk name="7th Level - Demo &amp; Preview CD - Spring 1996 (Europe).chd" sha1="9c671ba5eb17b327dabceed4cdb10afbe9ff53fa" />
+		<disk name="7th Level - Demo &amp; Preview CD - Spring 1996 (Europe).delta.chd" sha1="9c671ba5eb17b327dabceed4cdb10afbe9ff53fa" />
 	</machine>
 	<machine name="7th Level All Product Sampler CD (USA)" id="116975">
 		<category>Demos</category>
@@ -2966,10 +2966,10 @@
 		<description>A2 Racer (Netherlands) (Rev 1)</description>
 		<disk name="A2 Racer (Netherlands) (Rev 1).chd" sha1="5b694e42ac3d33eb00493863095b4e2e8f2972bc" />
 	</machine>
-	<machine name="A2 Racer (Netherlands) (Rev 1) (Alt)" id="34309">
+	<machine name="A2 Racer (Netherlands) (Rev 1) (Alt)" id="34309" cloneof="A2 Racer (Netherlands) (Rev 1)">
 		<category>Games</category>
 		<description>A2 Racer (Netherlands) (Rev 1) (Alt)</description>
-		<disk name="A2 Racer (Netherlands) (Rev 1) (Alt).chd" sha1="d8bb3e86d9d837080a8a06116e5948ee562c9ce7" />
+		<disk name="A2 Racer (Netherlands) (Rev 1) (Alt).delta.chd" sha1="d8bb3e86d9d837080a8a06116e5948ee562c9ce7" />
 	</machine>
 	<machine name="A2 Racer II (Netherlands)" id="18334" cloneof="A2 Racer II (Netherlands) (v1.01)">
 		<category>Games</category>
@@ -2997,10 +2997,10 @@
 		<description>A2 Racer II (Netherlands) (v1.03)</description>
 		<disk name="A2 Racer II (Netherlands) (v1.03).chd" sha1="7d5310858622f8fd74403d03152481a2bb4a02e7" />
 	</machine>
-	<machine name="A2 Racer II (Netherlands) (v1.03) (Alt)" id="34438">
+	<machine name="A2 Racer II (Netherlands) (v1.03) (Alt)" id="34438" cloneof="A2 Racer II (Netherlands) (v1.03)">
 		<category>Games</category>
 		<description>A2 Racer II (Netherlands) (v1.03) (Alt)</description>
-		<disk name="A2 Racer II (Netherlands) (v1.03) (Alt).chd" sha1="a1a30c096a39e19d593c4fdaab1e53a786f9d73d" />
+		<disk name="A2 Racer II (Netherlands) (v1.03) (Alt).delta.chd" sha1="a1a30c096a39e19d593c4fdaab1e53a786f9d73d" />
 	</machine>
 	<machine name="A2 Racer III - Europa Tour (Netherlands) (En,De,Nl) (Disc 1) (Tour 1 Engeland)" id="16080">
 		<category>Games</category>
@@ -3057,10 +3057,10 @@
 		<description>A5: A Ressha de Ikou 5 (Japan)</description>
 		<disk name="A5 - A Ressha de Ikou 5 (Japan).chd" sha1="6c8358a9ab48c3ff31f09eaa7f63c6c9d8ce506a" />
 	</machine>
-	<machine name="A5 - A Ressha de Ikou 5 (Japan) (Alt)" id="119244">
+	<machine name="A5 - A Ressha de Ikou 5 (Japan) (Alt)" id="119244" cloneof="A5 - A Ressha de Ikou 5 (Japan)">
 		<category>Games</category>
 		<description>A5: A Ressha de Ikou 5 (Japan) (Alt)</description>
-		<disk name="A5 - A Ressha de Ikou 5 (Japan) (Alt).chd" sha1="5f44fe00ba159210a7af5f51f4a45fb2001ab45a" />
+		<disk name="A5 - A Ressha de Ikou 5 (Japan) (Alt).delta.chd" sha1="5f44fe00ba159210a7af5f51f4a45fb2001ab45a" />
 	</machine>
 	<machine name="A5 Tours - A Ressha de Ikou 5 (Japan)" id="119083">
 		<category>Multimedia</category>
@@ -3177,20 +3177,20 @@
 		<description>Abomination: The Nemesis Project (Europe) (Beta) (1999-09-15)</description>
 		<disk name="Abomination - The Nemesis Project (Europe) (Beta) (1999-09-15).chd" sha1="9b9cbc00e475f84aa7d1efcd256ad2d648d5836d" />
 	</machine>
-	<machine name="Abomination - The Nemesis Project (Germany)" id="41268">
+	<machine name="Abomination - The Nemesis Project (Germany)" id="41268" cloneof="Abomination - The Nemesis Project (Europe)">
 		<category>Games</category>
 		<description>Abomination: The Nemesis Project (Germany)</description>
-		<disk name="Abomination - The Nemesis Project (Germany).chd" sha1="d94858865b09c1fb4eda4e05a7405f24345d32b3" />
+		<disk name="Abomination - The Nemesis Project (Germany).delta.chd" sha1="d94858865b09c1fb4eda4e05a7405f24345d32b3" />
 	</machine>
 	<machine name="Abomination - The Nemesis Project (Germany) (Rerelease)" id="9457">
 		<category>Games</category>
 		<description>Abomination: The Nemesis Project (Germany) (Rerelease)</description>
 		<disk name="Abomination - The Nemesis Project (Germany) (Rerelease).chd" sha1="aeafb45e910d0dd5f99bbc1f2a268f0d24b3bb64" />
 	</machine>
-	<machine name="Abomination - The Nemesis Project (Italy)" id="64951">
+	<machine name="Abomination - The Nemesis Project (Italy)" id="64951" cloneof="Abomination - The Nemesis Project (Europe)">
 		<category>Games</category>
 		<description>Abomination: The Nemesis Project (Italy)</description>
-		<disk name="Abomination - The Nemesis Project (Italy).chd" sha1="257bc0014e9881dca236a46ba81d2c253d47b828" />
+		<disk name="Abomination - The Nemesis Project (Italy).delta.chd" sha1="257bc0014e9881dca236a46ba81d2c253d47b828" />
 	</machine>
 	<machine name="Abomination - The Nemesis Project (USA)" id="61202">
 		<category>Games</category>
@@ -3259,10 +3259,10 @@
 		<description>Abuse (France) (Demo)</description>
 		<disk name="Abuse (France) (Demo).chd" sha1="6c414385676d34f6735e59917c06a5c388230077" />
 	</machine>
-	<machine name="Abuse (USA) (En,Fr,De)" id="42577">
+	<machine name="Abuse (USA) (En,Fr,De)" id="42577" cloneof="Abuse (Europe) (En,Fr,De)">
 		<category>Games</category>
 		<description>Abuse (USA) (En,Fr,De)</description>
-		<disk name="Abuse (USA) (En,Fr,De).chd" sha1="fae05c03acc5b1f0ab09055c23e5fa822a2527b9" />
+		<disk name="Abuse (USA) (En,Fr,De).delta.chd" sha1="fae05c03acc5b1f0ab09055c23e5fa822a2527b9" />
 	</machine>
 	<machine name="Abyss Boat (Japan)" id="89987">
 		<category>Games</category>
@@ -3279,10 +3279,10 @@
 		<description>Acara Super CD-ROM: 1997-nen 7-gatsugou Tokubetsu Furoku (Japan)</description>
 		<disk name="Acara Super CD-ROM - 1997-nen 7-gatsugou Tokubetsu Furoku (Japan).chd" sha1="3461f87a686db4fc18a50459319be788ecdd369d" />
 	</machine>
-	<machine name="Accelerated Demo Sampler (USA)" id="69885">
+	<machine name="Accelerated Demo Sampler (USA)" id="69885" cloneof="Psygnosis Accelerated Demo Sampler (USA)">
 		<category>Demos</category>
 		<description>Accelerated Demo Sampler (USA)</description>
-		<disk name="Accelerated Demo Sampler (USA).chd" sha1="2be239482bec03a987991572d2fffcd22b0b05eb" />
+		<disk name="Accelerated Demo Sampler (USA).delta.chd" sha1="2be239482bec03a987991572d2fffcd22b0b05eb" />
 	</machine>
 	<machine name="Acceleration of Suguri (Japan)" id="117704">
 		<category>Games</category>
@@ -3401,10 +3401,10 @@
 		<description>Aces: Collection Series (Europe) (Disc 1)</description>
 		<disk name="Aces - Collection Series (Europe) (Disc 1).chd" sha1="99531e342ec2011825f2f771f255c8c275c7175d" />
 	</machine>
-	<machine name="Aces - Collection Series (Europe) (Disc 2)" id="111062">
+	<machine name="Aces - Collection Series (Europe) (Disc 2)" id="111062" cloneof="Aces - Collection Series (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Aces: Collection Series (Europe) (Disc 2)</description>
-		<disk name="Aces - Collection Series (Europe) (Disc 2).chd" sha1="b3e7642166d04a98bc548ed229b7a75eec7bd2a3" />
+		<disk name="Aces - Collection Series (Europe) (Disc 2).delta.chd" sha1="b3e7642166d04a98bc548ed229b7a75eec7bd2a3" />
 	</machine>
 	<machine name="Aces - Collection Series (USA) (Disc 1)" id="127731">
 		<category>Games</category>
@@ -3446,10 +3446,10 @@
 		<description>Aces of the Deep (USA) (En,Fr,De)</description>
 		<disk name="Aces of the Deep (USA) (En,Fr,De).chd" sha1="e25be2a276f3d8975a9e989ef680a6d4b0da3d13" />
 	</machine>
-	<machine name="Aces of the Deep (USA) (En,Fr,De) (Alt)" id="123165">
+	<machine name="Aces of the Deep (USA) (En,Fr,De) (Alt)" id="123165" cloneof="Aces of the Deep (USA) (En,Fr,De)">
 		<category>Games</category>
 		<description>Aces of the Deep (USA) (En,Fr,De) (Alt)</description>
-		<disk name="Aces of the Deep (USA) (En,Fr,De) (Alt).chd" sha1="4d0ca4190be2495993593c915736a88fd7e87520" />
+		<disk name="Aces of the Deep (USA) (En,Fr,De) (Alt).delta.chd" sha1="4d0ca4190be2495993593c915736a88fd7e87520" />
 	</machine>
 	<machine name="Aces of the Pacific (USA)" id="35814">
 		<category>Games</category>
@@ -3471,10 +3471,10 @@
 		<description>Aces over Europe (USA)</description>
 		<disk name="Aces over Europe (USA).chd" sha1="e6eb496fa1c388222340d0ab809f293f3064e0eb" />
 	</machine>
-	<machine name="Aces over Europe (USA) (Alt)" id="45599">
+	<machine name="Aces over Europe (USA) (Alt)" id="45599" cloneof="Aces over Europe (USA)">
 		<category>Games</category>
 		<description>Aces over Europe (USA) (Alt)</description>
-		<disk name="Aces over Europe (USA) (Alt).chd" sha1="a7d1813bbfb735dc89cb21bbac3f34cc03797b2b" />
+		<disk name="Aces over Europe (USA) (Alt).delta.chd" sha1="a7d1813bbfb735dc89cb21bbac3f34cc03797b2b" />
 	</machine>
 	<machine name="Achte Weltwunder, Das - Geschichten aus der Cultures Welt (Germany)" id="56536">
 		<category>Games</category>
@@ -3621,10 +3621,10 @@
 		<description>Action Plus 01/2003 (58) (Poland) (Disc 2)</description>
 		<disk name="Action Plus 01-2003 (58) (Poland) (Disc 2).chd" sha1="b9b79ffea052beb05ff638aa1a35c0fbb8a4b7ab" />
 	</machine>
-	<machine name="Action Plus 02-2002 (47) (Poland)" id="43415">
+	<machine name="Action Plus 02-2002 (47) (Poland)" id="43415" cloneof="Seven Kingdoms (Argentina) (Covermount)">
 		<category>Coverdiscs</category>
 		<description>Action Plus 02/2002 (47) (Poland)</description>
-		<disk name="Action Plus 02-2002 (47) (Poland).chd" sha1="2b9bdee219f56d26407349078a5ca13f16dcc751" />
+		<disk name="Action Plus 02-2002 (47) (Poland).delta.chd" sha1="2b9bdee219f56d26407349078a5ca13f16dcc751" />
 	</machine>
 	<machine name="Action Plus 02-2003 (59) (Poland)" id="45501">
 		<category>Coverdiscs</category>
@@ -3711,10 +3711,10 @@
 		<description>Action Plus 11/2002 (56) (Poland) (Disc 2)</description>
 		<disk name="Action Plus 11-2002 (56) (Poland) (Disc 2).chd" sha1="800a693f8d093b599cbac829c6d8ba6b0790f866" />
 	</machine>
-	<machine name="Action Plus 12-2001 (45) (Poland)" id="56751">
+	<machine name="Action Plus 12-2001 (45) (Poland)" id="56751" cloneof="Ford Racing (Europe) (En,Fr,De,It)">
 		<category>Coverdiscs</category>
 		<description>Action Plus 12/2001 (45) (Poland)</description>
-		<disk name="Action Plus 12-2001 (45) (Poland).chd" sha1="7070ffe451f5a7448a35523dd7824562fab55277" />
+		<disk name="Action Plus 12-2001 (45) (Poland).delta.chd" sha1="7070ffe451f5a7448a35523dd7824562fab55277" />
 	</machine>
 	<machine name="Action Plus 12-2002 (57) (Poland) (Disc 1)" id="50748">
 		<category>Coverdiscs</category>
@@ -3736,10 +3736,10 @@
 		<description>Action Replay Code CD Vol.1 2007.07 DS (Japan)</description>
 		<disk name="Action Replay Code CD Vol.1 2007.07 DS (Japan).chd" sha1="07dda596cf2b642a015e03d6a625b94ca8f1422b" />
 	</machine>
-	<machine name="Action Replay DS (Europe) (European Data Disc) (v1.21)" id="54313">
+	<machine name="Action Replay DS (Europe) (European Data Disc) (v1.21)" id="54313" cloneof="Action Replay DS (USA) (U.S. Data Disc)">
 		<category>Applications</category>
 		<description>Action Replay DS (Europe) (European Data Disc) (v1.21)</description>
-		<disk name="Action Replay DS (Europe) (European Data Disc) (v1.21).chd" sha1="f3273f5cdadb83bfab414e3144f4d2660cea8eee" />
+		<disk name="Action Replay DS (Europe) (European Data Disc) (v1.21).delta.chd" sha1="f3273f5cdadb83bfab414e3144f4d2660cea8eee" />
 	</machine>
 	<machine name="Action Replay DS (Europe) (European Data Disc) (v1.23)" id="54312">
 		<category>Applications</category>
@@ -3906,10 +3906,10 @@
 		<description>Activision's Atari 2600 Action Pack (Europe) (En,Fr,De,Es,It)</description>
 		<disk name="Activision's Atari 2600 Action Pack (Europe) (En,Fr,De,Es,It).chd" sha1="aa2378735f4d1dede1b1af5024ef3ece0ffa3d16" />
 	</machine>
-	<machine name="Activision's Atari 2600 Action Pack (Germany)" id="68213">
+	<machine name="Activision's Atari 2600 Action Pack (Germany)" id="68213" cloneof="Activision's Atari 2600 Action Pack (Europe) (En,Fr,De,Es,It)">
 		<category>Games</category>
 		<description>Activision's Atari 2600 Action Pack (Germany)</description>
-		<disk name="Activision's Atari 2600 Action Pack (Germany).chd" sha1="12d977173a7d2f64f27378bc201831bf8f7f5a8f" />
+		<disk name="Activision's Atari 2600 Action Pack (Germany).delta.chd" sha1="12d977173a7d2f64f27378bc201831bf8f7f5a8f" />
 	</machine>
 	<machine name="Activision's Atari 2600 Action Pack 2 for Windows (USA)" id="82790">
 		<category>Games</category>
@@ -4003,12 +4003,12 @@
 		<description>Actua Soccer (Europe) (En,Fr,Es,Pt)</description>
 		<disk name="Actua Soccer (Europe) (En,Fr,Es,Pt).chd" sha1="a83777ff2f984d6ff41aa410700af3427811483c" />
 	</machine>
-	<machine name="Actua Soccer (USA) (En,Fr,De,Es,Pt,No)" id="103324">
+	<machine name="Actua Soccer (USA) (En,Fr,De,Es,Pt,No)" id="103324" cloneof="Actua Soccer (Europe) (En,Fr,De,Es,Pt,No)">
 		<category>Games</category>
 		<description>Actua Soccer (USA) (En,Fr,De,Es,Pt,No)</description>
 		<year>1996</year>
 		<manufacturer>Gremlin</manufacturer>
-		<disk name="Actua Soccer (USA) (En,Fr,De,Es,Pt,No).chd" sha1="362044da3185e971785f2c99250bbeb6617797c2" />
+		<disk name="Actua Soccer (USA) (En,Fr,De,Es,Pt,No).delta.chd" sha1="362044da3185e971785f2c99250bbeb6617797c2" />
 	</machine>
 	<machine name="Actua Soccer 2 (Europe) (En,Fr)" id="36560">
 		<category>Games</category>
@@ -4020,10 +4020,10 @@
 		<description>Actua Soccer 2 (Europe) (En,Fr,De,It)</description>
 		<disk name="Actua Soccer 2 (Europe) (En,Fr,De,It).chd" sha1="51768f01c8a23e076b0aa01bfad9f943c4590574" />
 	</machine>
-	<machine name="Actua Soccer 2 (Europe) (En,Fr,De,It) (OEM)" id="21834">
+	<machine name="Actua Soccer 2 (Europe) (En,Fr,De,It) (OEM)" id="21834" cloneof="Actua Soccer 2 (Europe) (En,Fr,De,It)">
 		<category>Games</category>
 		<description>Actua Soccer 2 (Europe) (En,Fr,De,It) (OEM)</description>
-		<disk name="Actua Soccer 2 (Europe) (En,Fr,De,It) (OEM).chd" sha1="407ab049fa7e85ac5736e4207aeb23c5e14c3daf" />
+		<disk name="Actua Soccer 2 (Europe) (En,Fr,De,It) (OEM).delta.chd" sha1="407ab049fa7e85ac5736e4207aeb23c5e14c3daf" />
 	</machine>
 	<machine name="Actua Soccer 2 (Europe) (En,Fr,De,It) (Packard Bell OEM)" id="98266">
 		<category>Games</category>
@@ -4115,10 +4115,10 @@
 		<description>Addiction Pinball (USA)</description>
 		<disk name="Addiction Pinball (USA).chd" sha1="5949ceed068f88cad6162efe105e14a0ddd791e9" />
 	</machine>
-	<machine name="Addiction Pinball (USA) (Alt)" id="106294">
+	<machine name="Addiction Pinball (USA) (Alt)" id="106294" cloneof="Addiction Pinball (USA)">
 		<category>Games</category>
 		<description>Addiction Pinball (USA) (Alt)</description>
-		<disk name="Addiction Pinball (USA) (Alt).chd" sha1="61747026f4ba9ed4a6a057105daef58777485836" />
+		<disk name="Addiction Pinball (USA) (Alt).delta.chd" sha1="61747026f4ba9ed4a6a057105daef58777485836" />
 	</machine>
 	<machine name="Addiction Pinball (USA) (Rerelease)" id="25450">
 		<category>Games</category>
@@ -4210,10 +4210,10 @@
 		<description>Adiboo: Reveal Your Natural Talents (USA) (Preview CD)</description>
 		<disk name="Adiboo - Reveal Your Natural Talents (USA) (Preview CD).chd" sha1="4b35b951e3d6dbcbbd7c864ac986262c2cebf463" />
 	</machine>
-	<machine name="Adiboo - Reveal Your Natural Talents (USA) (Preview CD) (Alt)" id="62332">
+	<machine name="Adiboo - Reveal Your Natural Talents (USA) (Preview CD) (Alt)" id="62332" cloneof="Adiboo - Reveal Your Natural Talents (USA) (Preview CD)">
 		<category>Demos</category>
 		<description>Adiboo: Reveal Your Natural Talents (USA) (Preview CD) (Alt)</description>
-		<disk name="Adiboo - Reveal Your Natural Talents (USA) (Preview CD) (Alt).chd" sha1="49e95e80ab78e8c8a595cdaa3c4260248dd4ffde" />
+		<disk name="Adiboo - Reveal Your Natural Talents (USA) (Preview CD) (Alt).delta.chd" sha1="49e95e80ab78e8c8a595cdaa3c4260248dd4ffde" />
 	</machine>
 	<machine name="Adiboo &amp; het Geheim van Paziral (Belgium, Netherlands)" id="120637">
 		<category>Games</category>
@@ -4355,10 +4355,10 @@
 		<description>Advanced Battlegrounds: The Future of Combat (USA, Canada) (Disc 1)</description>
 		<disk name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 1).chd" sha1="a8e11f08cc21bd82edb54b7324d798bb84354264" />
 	</machine>
-	<machine name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt)" id="28895">
+	<machine name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt)" id="28895" cloneof="Advanced Battlegrounds - The Future of Combat (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Advanced Battlegrounds: The Future of Combat (USA, Canada) (Disc 2) (Alt)</description>
-		<disk name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).chd" sha1="e9b8b8fc06cc78c69980fcf42db34dd86a76bb66" />
+		<disk name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).delta.chd" sha1="e9b8b8fc06cc78c69980fcf42db34dd86a76bb66" />
 	</machine>
 	<machine name="Advanced Daisenryaku 5 (Japan)" id="108396">
 		<category>Games</category>
@@ -4395,10 +4395,10 @@
 		<description>Advanced Dungeons &amp; Dragons: Birthright: The Gorgon's Alliance (USA)</description>
 		<disk name="Advanced Dungeons &amp; Dragons - Birthright - The Gorgon's Alliance (USA).chd" sha1="0a2ea904f59c19a8e1764d00819ec05ed965ac42" />
 	</machine>
-	<machine name="Advanced Dungeons &amp; Dragons - Deathkeep (Germany)" id="105569">
+	<machine name="Advanced Dungeons &amp; Dragons - Deathkeep (Germany)" id="105569" cloneof="Advanced Dungeons &amp; Dragons - Deathkeep (USA)">
 		<category>Games</category>
 		<description>Advanced Dungeons &amp; Dragons: Deathkeep (Germany)</description>
-		<disk name="Advanced Dungeons &amp; Dragons - Deathkeep (Germany).chd" sha1="bb1463a45fc6e73057f94723c791d21bf609d1d5" />
+		<disk name="Advanced Dungeons &amp; Dragons - Deathkeep (Germany).delta.chd" sha1="bb1463a45fc6e73057f94723c791d21bf609d1d5" />
 	</machine>
 	<machine name="Advanced Dungeons &amp; Dragons - Deathkeep (USA)" id="55786">
 		<category>Games</category>
@@ -4551,10 +4551,10 @@
 		<description>Adventure Games Pak 2 (USA)</description>
 		<disk name="Adventure Games Pak 2 (USA).chd" sha1="9b5c2f9e3d5f273f339b6d28ca0183fc87f998fa" />
 	</machine>
-	<machine name="Adventure Pinball - Forgotten Island (Europe)" id="123840">
+	<machine name="Adventure Pinball - Forgotten Island (Europe)" id="123840" cloneof="Adventure Pinball - Forgotten Island (USA)">
 		<category>Games</category>
 		<description>Adventure Pinball: Forgotten Island (Europe)</description>
-		<disk name="Adventure Pinball - Forgotten Island (Europe).chd" sha1="b745375f9a048fee78586364200a689f8393616d" />
+		<disk name="Adventure Pinball - Forgotten Island (Europe).delta.chd" sha1="b745375f9a048fee78586364200a689f8393616d" />
 	</machine>
 	<machine name="Adventure Pinball - Forgotten Island (Europe) (Rerelease)" id="38789">
 		<category>Games</category>
@@ -4898,10 +4898,10 @@
 		<description>Afterlife (USA) (Demonstration Program)</description>
 		<disk name="Afterlife (USA) (Demonstration Program).chd" sha1="cea22f3ac142f4296c2f08e763969a98579d0206" />
 	</machine>
-	<machine name="Afterlife (USA) (Rerelease)" id="45070">
+	<machine name="Afterlife (USA) (Rerelease)" id="45070" cloneof="Afterlife (USA)">
 		<category>Games</category>
 		<description>Afterlife (USA) (Rerelease)</description>
-		<disk name="Afterlife (USA) (Rerelease).chd" sha1="ad3b4931378a63bd5cff22cb313396833d3e4312" />
+		<disk name="Afterlife (USA) (Rerelease).delta.chd" sha1="ad3b4931378a63bd5cff22cb313396833d3e4312" />
 	</machine>
 	<machine name="Afterlife (USA) (Rev 1)" id="79972" cloneof="Afterlife (USA)">
 		<category>Games</category>
@@ -5083,10 +5083,10 @@
 		<description>Agatha Christie: Murder on the Orient Express (USA) (Disc 2)</description>
 		<disk name="Agatha Christie - Murder on the Orient Express (USA) (Disc 2).chd" sha1="ba4c5a65dacaeb26e6ebfcaf064f05d3d9bfc019" />
 	</machine>
-	<machine name="Agatha Christie - Murder on the Orient Express (USA) (Disc 2) (Rerelease)" id="110923">
+	<machine name="Agatha Christie - Murder on the Orient Express (USA) (Disc 2) (Rerelease)" id="110923" cloneof="Agatha Christie - Murder on the Orient Express (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Agatha Christie: Murder on the Orient Express (USA) (Disc 2) (Rerelease)</description>
-		<disk name="Agatha Christie - Murder on the Orient Express (USA) (Disc 2) (Rerelease).chd" sha1="29dac3e797290f8a3850a0e97169e011e3c055db" />
+		<disk name="Agatha Christie - Murder on the Orient Express (USA) (Disc 2) (Rerelease).delta.chd" sha1="29dac3e797290f8a3850a0e97169e011e3c055db" />
 	</machine>
 	<machine name="Agatha Christie - The ABC Murders (Australia)" id="85965">
 		<category>Games</category>
@@ -6672,10 +6672,10 @@
 		<description>Air Bucks (Europe)</description>
 		<disk name="Air Bucks (Europe).chd" sha1="2734ee18506de2c14a4ea9087f642b0f88f2b78b" />
 	</machine>
-	<machine name="Air Bucks (USA) (Rerelease)" id="68279">
+	<machine name="Air Bucks (USA) (Rerelease)" id="68279" cloneof="Air Bucks (Europe)">
 		<category>Games</category>
 		<description>Air Bucks (USA) (Rerelease)</description>
-		<disk name="Air Bucks (USA) (Rerelease).chd" sha1="2b95d5aeb682e3cf661c11c3ce2e9a3f593c5e7b" />
+		<disk name="Air Bucks (USA) (Rerelease).delta.chd" sha1="2b95d5aeb682e3cf661c11c3ce2e9a3f593c5e7b" />
 	</machine>
 	<machine name="Air Conflicts - Air Battles of World War II (USA)" id="80575">
 		<category>Games</category>
@@ -6697,10 +6697,10 @@
 		<description>Air Force Commander (USA)</description>
 		<disk name="Air Force Commander (USA).chd" sha1="cb10f9cae20b3763756ac5cf8667e603746dd8bc" />
 	</machine>
-	<machine name="Air Havoc Controller (Taiwan)" id="79708">
+	<machine name="Air Havoc Controller (Taiwan)" id="79708" cloneof="Air Havoc Controller (USA)">
 		<category>Games</category>
 		<description>Air Havoc Controller (Taiwan)</description>
-		<disk name="Air Havoc Controller (Taiwan).chd" sha1="04a169a097398cbead82bc1ce2f9b910187602be" />
+		<disk name="Air Havoc Controller (Taiwan).delta.chd" sha1="04a169a097398cbead82bc1ce2f9b910187602be" />
 	</machine>
 	<machine name="Air Havoc Controller (USA)" id="129662">
 		<category>Games</category>
@@ -6772,10 +6772,10 @@
 		<description>Air Warrior III (Canada)</description>
 		<disk name="Air Warrior III (Canada).chd" sha1="52979ad934fec7b6a63254d163db615c2cb552de" />
 	</machine>
-	<machine name="Air Warrior III (Canada) (Alt)" id="105925">
+	<machine name="Air Warrior III (Canada) (Alt)" id="105925" cloneof="Air Warrior III (Canada)">
 		<category>Games</category>
 		<description>Air Warrior III (Canada) (Alt)</description>
-		<disk name="Air Warrior III (Canada) (Alt).chd" sha1="0ed7e5f4f30d8e38459d97f595ee509401785b24" />
+		<disk name="Air Warrior III (Canada) (Alt).delta.chd" sha1="0ed7e5f4f30d8e38459d97f595ee509401785b24" />
 	</machine>
 	<machine name="Air Warrior III (Germany) (Rerelease)" id="83267">
 		<category>Games</category>
@@ -7004,10 +7004,10 @@
 		<description>AirXonix (Europe)</description>
 		<disk name="AirXonix (Europe).chd" sha1="b058a0cde757bd74ae07be5fa9aedfe6b6cb108f" />
 	</machine>
-	<machine name="AirXonix (Europe) (Rerelease)" id="38723">
+	<machine name="AirXonix (Europe) (Rerelease)" id="38723" cloneof="AirXonix (Europe)">
 		<category>Games</category>
 		<description>AirXonix (Europe) (Rerelease)</description>
-		<disk name="AirXonix (Europe) (Rerelease).chd" sha1="1d18bd0de34fae98ac85dda297a604e5e112e0e8" />
+		<disk name="AirXonix (Europe) (Rerelease).delta.chd" sha1="1d18bd0de34fae98ac85dda297a604e5e112e0e8" />
 	</machine>
 	<machine name="AirXonix (Scandinavia)" id="95607">
 		<category>Games</category>
@@ -7029,10 +7029,10 @@
 		<description>AIV Network$: Zug um Zug zum Erfolg (Germany) (Rerelease)</description>
 		<disk name="AIV Network$ - Zug um Zug zum Erfolg (Germany) (Rerelease).chd" sha1="01aac77dd1a6454fb5fcf8b580f55297093c2cc2" />
 	</machine>
-	<machine name="AIV Network$ - Zug um Zug zum Erfolg (Germany) (Rerelease) (Alt)" id="38900">
+	<machine name="AIV Network$ - Zug um Zug zum Erfolg (Germany) (Rerelease) (Alt)" id="38900" cloneof="AIV Network$ - Zug um Zug zum Erfolg (Germany) (Rerelease)">
 		<category>Games</category>
 		<description>AIV Network$: Zug um Zug zum Erfolg (Germany) (Rerelease) (Alt)</description>
-		<disk name="AIV Network$ - Zug um Zug zum Erfolg (Germany) (Rerelease) (Alt).chd" sha1="00bc3203fbef9efd6504e967a6b6ba9c4e4d8285" />
+		<disk name="AIV Network$ - Zug um Zug zum Erfolg (Germany) (Rerelease) (Alt).delta.chd" sha1="00bc3203fbef9efd6504e967a6b6ba9c4e4d8285" />
 	</machine>
 	<machine name="AIV Network$ (France)" id="61699">
 		<category>Games</category>
@@ -7049,10 +7049,10 @@
 		<description>Aiyoku no Eustia (Japan) (Demo)</description>
 		<disk name="Aiyoku no Eustia (Japan) (Demo).chd" sha1="745471c6e368d281c450042e9886999cade24ed6" />
 	</machine>
-	<machine name="Ajedrez LEGO (Spain, Portugal) (Rerelease)" id="66847">
+	<machine name="Ajedrez LEGO (Spain, Portugal) (Rerelease)" id="66847" cloneof="LEGO Scacchi (Italy) (Rerelease)">
 		<category>Games</category>
 		<description>Ajedrez LEGO (Spain, Portugal) (Rerelease)</description>
-		<disk name="Ajedrez LEGO (Spain, Portugal) (Rerelease).chd" sha1="8df1d5f0e5e60c143c54d97cf6ee2f07b3e7be3a" />
+		<disk name="Ajedrez LEGO (Spain, Portugal) (Rerelease).delta.chd" sha1="8df1d5f0e5e60c143c54d97cf6ee2f07b3e7be3a" />
 	</machine>
 	<machine name="Ajimu - Kaigan Monogatari (Japan) (Game Disc)" id="76384">
 		<category>Games</category>
@@ -7164,10 +7164,10 @@
 		<description>Akte Europa (Germany) (Disc 1)</description>
 		<disk name="Akte Europa (Germany) (Disc 1).chd" sha1="75dc8807d44eab73ec6f6d5b45624daeb1a37c5d" />
 	</machine>
-	<machine name="Akte Europa (Germany) (Disc 1) (Rerelease)" id="29231">
+	<machine name="Akte Europa (Germany) (Disc 1) (Rerelease)" id="29231" cloneof="Akte Europa (Germany) (Disc 1)">
 		<category>Games</category>
 		<description>Akte Europa (Germany) (Disc 1) (Rerelease)</description>
-		<disk name="Akte Europa (Germany) (Disc 1) (Rerelease).chd" sha1="d8574a67bb86bf62cad667ce7280f88182eb9477" />
+		<disk name="Akte Europa (Germany) (Disc 1) (Rerelease).delta.chd" sha1="d8574a67bb86bf62cad667ce7280f88182eb9477" />
 	</machine>
 	<machine name="Akte Europa (Germany) (Disc 2)" id="47108">
 		<category>Games</category>
@@ -7434,10 +7434,10 @@
 		<description>Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 1)</description>
 		<disk name="Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 1).chd" sha1="553b1c63e5026990483a8f22910081da8fad5f06" />
 	</machine>
-	<machine name="Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 2)" id="79662">
+	<machine name="Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 2)" id="79662" cloneof="Alexander (Europe) (En,Fr,De,Es,It) (Disc 2)">
 		<category>Games</category>
 		<description>Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 2)</description>
-		<disk name="Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 2).chd" sha1="a97ff7b2e631cb33ac1d648eea601ccfd829848c" />
+		<disk name="Alexander (Scandinavia) (En,Fr,De,Es,It) (Disc 2).delta.chd" sha1="a97ff7b2e631cb33ac1d648eea601ccfd829848c" />
 	</machine>
 	<machine name="Alexander (USA) (En,Fr,De,Es,It) (Disc 1)" id="124620">
 		<category>Games</category>
@@ -7664,17 +7664,17 @@
 		<description>Alien Carnage (Canada)</description>
 		<disk name="Alien Carnage (Canada).chd" sha1="8b8c3939a57d814181595dde8c2094c9dc5ba76d" />
 	</machine>
-	<machine name="Alien Carnage (Europe)" id="35406">
+	<machine name="Alien Carnage (Europe)" id="35406" cloneof="Alien Carnage (USA)">
 		<category>Games</category>
 		<description>Alien Carnage (Europe)</description>
 		<year>1995</year>
 		<manufacturer>Kixx XL</manufacturer>
-		<disk name="Alien Carnage (Europe).chd" sha1="f42252a8619061cb9ff5a18353cab55c92621ed0" />
+		<disk name="Alien Carnage (Europe).delta.chd" sha1="f42252a8619061cb9ff5a18353cab55c92621ed0" />
 	</machine>
-	<machine name="Alien Carnage (Netherlands)" id="2152">
+	<machine name="Alien Carnage (Netherlands)" id="2152" cloneof="Alien Carnage (USA)">
 		<category>Games</category>
 		<description>Alien Carnage (Netherlands)</description>
-		<disk name="Alien Carnage (Netherlands).chd" sha1="c68579234da0d561a250e1b0d567bacbaa0431d1" />
+		<disk name="Alien Carnage (Netherlands).delta.chd" sha1="c68579234da0d561a250e1b0d567bacbaa0431d1" />
 	</machine>
 	<machine name="Alien Carnage (Spain)" id="96287">
 		<category>Games</category>
@@ -7743,20 +7743,20 @@
 		<description>Alien Legacy (USA) (Rev 1)</description>
 		<disk name="Alien Legacy (USA) (Rev 1).chd" sha1="7b3115ae0f53234260d80792fb869a9f2ff6fd2d" />
 	</machine>
-	<machine name="Alien Logic (Europe)" id="100576">
+	<machine name="Alien Logic (Europe)" id="100576" cloneof="Alien Logic (USA)">
 		<category>Games</category>
 		<description>Alien Logic (Europe)</description>
-		<disk name="Alien Logic (Europe).chd" sha1="bb234d108f9db8a4e31f984e128fe7f176ccec7d" />
+		<disk name="Alien Logic (Europe).delta.chd" sha1="bb234d108f9db8a4e31f984e128fe7f176ccec7d" />
 	</machine>
 	<machine name="Alien Logic (Europe) (2002)" id="38597">
 		<category>Games</category>
 		<description>Alien Logic (Europe) (2002)</description>
 		<disk name="Alien Logic (Europe) (2002).chd" sha1="1bcf8683cc714a5d39ff04c908866e1ebc1d096c" />
 	</machine>
-	<machine name="Alien Logic (Korea)" id="118472">
+	<machine name="Alien Logic (Korea)" id="118472" cloneof="Alien Logic (USA)">
 		<category>Games</category>
 		<description>Alien Logic (Korea)</description>
-		<disk name="Alien Logic (Korea).chd" sha1="1b0796f369d41926bfdb4a5a237ca62767facbd1" />
+		<disk name="Alien Logic (Korea).delta.chd" sha1="1b0796f369d41926bfdb4a5a237ca62767facbd1" />
 	</machine>
 	<machine name="Alien Logic (USA)" id="46018">
 		<category>Games</category>
@@ -7848,10 +7848,10 @@
 		<description>Alien Trilogy (Europe) (En,Fr,Es,It)</description>
 		<disk name="Alien Trilogy (Europe) (En,Fr,Es,It).chd" sha1="6e5b393bf319497da1902fb4adea39cada271fbe" />
 	</machine>
-	<machine name="Alien Trilogy (Germany)" id="29225">
+	<machine name="Alien Trilogy (Germany)" id="29225" cloneof="Alien Trilogy (USA)">
 		<category>Games</category>
 		<description>Alien Trilogy (Germany)</description>
-		<disk name="Alien Trilogy (Germany).chd" sha1="63564e107d5ae61ebf6e93456c70b93819652ec9" />
+		<disk name="Alien Trilogy (Germany).delta.chd" sha1="63564e107d5ae61ebf6e93456c70b93819652ec9" />
 	</machine>
 	<machine name="Alien Trilogy (Germany) (Rerelease)" id="92490">
 		<category>Games</category>
@@ -7938,10 +7938,10 @@
 		<description>Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition) (Rerelease)</description>
 		<disk name="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition) (Rerelease).chd" sha1="09e17b9e965854be8fd27894d95f52fb0019e264" />
 	</machine>
-	<machine name="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Rev 1)" id="22332">
+	<machine name="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Rev 1)" id="22332" cloneof="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Rev 1)</description>
-		<disk name="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Rev 1).chd" sha1="97870f944be257fed356b9a07a6f48bab0876d00" />
+		<disk name="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Rev 1).delta.chd" sha1="97870f944be257fed356b9a07a6f48bab0876d00" />
 	</machine>
 	<machine name="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (OEM)" id="34055">
 		<category>Games</category>
@@ -7953,15 +7953,15 @@
 		<description>Aliens Versus Predator (Germany) (Disc 2) (Gold Edition)</description>
 		<disk name="Aliens Versus Predator (Germany) (Disc 2) (Gold Edition).chd" sha1="01f61a66a512df27bbf85c94996eab43433cae50" />
 	</machine>
-	<machine name="Aliens Versus Predator (Germany) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition)" id="100577">
+	<machine name="Aliens Versus Predator (Germany) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition)" id="100577" cloneof="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition)">
 		<category>Games</category>
 		<description>Aliens Versus Predator (Germany) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition)</description>
-		<disk name="Aliens Versus Predator (Germany) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition).chd" sha1="6f99665556779a6f6e0eff8ac0a0e9fdedcec68d" />
+		<disk name="Aliens Versus Predator (Germany) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition).delta.chd" sha1="6f99665556779a6f6e0eff8ac0a0e9fdedcec68d" />
 	</machine>
-	<machine name="Aliens Versus Predator (Germany) (En,Fr,De,It,Nl)" id="104205">
+	<machine name="Aliens Versus Predator (Germany) (En,Fr,De,It,Nl)" id="104205" cloneof="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator (Germany) (En,Fr,De,It,Nl)</description>
-		<disk name="Aliens Versus Predator (Germany) (En,Fr,De,It,Nl).chd" sha1="6c21681febfcfd0f69b4cd61360292a1e683c7e2" />
+		<disk name="Aliens Versus Predator (Germany) (En,Fr,De,It,Nl).delta.chd" sha1="6c21681febfcfd0f69b4cd61360292a1e683c7e2" />
 	</machine>
 	<machine name="Aliens Versus Predator (Italy) (Disco 2) (Covermount)" id="76975">
 		<category>Audio</category>
@@ -7973,10 +7973,10 @@
 		<description>Aliens Versus Predator (Italy) (En,Fr,De,Es,Nl)</description>
 		<disk name="Aliens Versus Predator (Italy) (En,Fr,De,Es,Nl).chd" sha1="6e65b13001a44b92f06dbabf3c9b13f534729f0a" />
 	</machine>
-	<machine name="Aliens Versus Predator (Spain) (Disc 1) (Gold Edition)" id="25257">
+	<machine name="Aliens Versus Predator (Spain) (Disc 1) (Gold Edition)" id="25257" cloneof="Aliens Versus Predator (Europe) (En,Fr,De,Es,Nl) (Disc 1) (Gold Edition) (Rerelease)">
 		<category>Games</category>
 		<description>Aliens Versus Predator (Spain) (Disc 1) (Gold Edition)</description>
-		<disk name="Aliens Versus Predator (Spain) (Disc 1) (Gold Edition).chd" sha1="8e00b57be70765191c04e69a23188a111ffaea34" />
+		<disk name="Aliens Versus Predator (Spain) (Disc 1) (Gold Edition).delta.chd" sha1="8e00b57be70765191c04e69a23188a111ffaea34" />
 	</machine>
 	<machine name="Aliens Versus Predator (Spain) (Disc 2)" id="27475">
 		<category>Audio</category>
@@ -8008,10 +8008,10 @@
 		<description>Aliens Versus Predator (USA) (Disc 2)</description>
 		<disk name="Aliens Versus Predator (USA) (Disc 2).chd" sha1="f80bc009f5f2fdb7c388d6082daeae4333cdefa2" />
 	</machine>
-	<machine name="Aliens Versus Predator (USA) (Disc 2) (Gold Edition)" id="73499">
+	<machine name="Aliens Versus Predator (USA) (Disc 2) (Gold Edition)" id="73499" cloneof="Aliens Versus Predator (USA) (Disc 2)">
 		<category>Audio</category>
 		<description>Aliens Versus Predator (USA) (Disc 2) (Gold Edition)</description>
-		<disk name="Aliens Versus Predator (USA) (Disc 2) (Gold Edition).chd" sha1="1b0f28f18112458fe6accad3c60ca4393d14ce78" />
+		<disk name="Aliens Versus Predator (USA) (Disc 2) (Gold Edition).delta.chd" sha1="1b0f28f18112458fe6accad3c60ca4393d14ce78" />
 	</machine>
 	<machine name="Aliens Versus Predator (USA) (Disc 2) (Gold Edition) (Alt)" id="49071">
 		<category>Audio</category>
@@ -8043,30 +8043,30 @@
 		<description>Aliens Versus Predator 2: Primal Hunt (Europe)</description>
 		<disk name="Aliens Versus Predator 2 - Primal Hunt (Europe).chd" sha1="5e1c387727c4d43316bcb265373d9d5e504be99e" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 - Primal Hunt (France)" id="122748">
+	<machine name="Aliens Versus Predator 2 - Primal Hunt (France)" id="122748" cloneof="Aliens Versus Predator 2 - Primal Hunt (Europe)">
 		<category>Add-Ons</category>
 		<description>Aliens Versus Predator 2: Primal Hunt (France)</description>
-		<disk name="Aliens Versus Predator 2 - Primal Hunt (France).chd" sha1="56aeb4164033c370246695c85229b42d2663da0f" />
+		<disk name="Aliens Versus Predator 2 - Primal Hunt (France).delta.chd" sha1="56aeb4164033c370246695c85229b42d2663da0f" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 - Primal Hunt (Germany)" id="100738">
+	<machine name="Aliens Versus Predator 2 - Primal Hunt (Germany)" id="100738" cloneof="Aliens Versus Predator 2 - Primal Hunt (Europe)">
 		<category>Add-Ons</category>
 		<description>Aliens Versus Predator 2: Primal Hunt (Germany)</description>
-		<disk name="Aliens Versus Predator 2 - Primal Hunt (Germany).chd" sha1="4290b6e8cb6442efce1827589b0a04818e7bba44" />
+		<disk name="Aliens Versus Predator 2 - Primal Hunt (Germany).delta.chd" sha1="4290b6e8cb6442efce1827589b0a04818e7bba44" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 - Primal Hunt (Italy)" id="70929">
+	<machine name="Aliens Versus Predator 2 - Primal Hunt (Italy)" id="70929" cloneof="Aliens Versus Predator 2 - Primal Hunt (Europe)">
 		<category>Add-Ons</category>
 		<description>Aliens Versus Predator 2: Primal Hunt (Italy)</description>
-		<disk name="Aliens Versus Predator 2 - Primal Hunt (Italy).chd" sha1="9e800291aec4bb40ebc8592789d67f3da93d627b" />
+		<disk name="Aliens Versus Predator 2 - Primal Hunt (Italy).delta.chd" sha1="9e800291aec4bb40ebc8592789d67f3da93d627b" />
 	</machine>
 	<machine name="Aliens Versus Predator 2 - Primal Hunt (USA)" id="21538">
 		<category>Add-Ons</category>
 		<description>Aliens Versus Predator 2: Primal Hunt (USA)</description>
 		<disk name="Aliens Versus Predator 2 - Primal Hunt (USA).chd" sha1="2689f1afa8762ac09844288ddda1a1ceeabc4efe" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 - Primal Hunt (USA) (Alt)" id="62701">
+	<machine name="Aliens Versus Predator 2 - Primal Hunt (USA) (Alt)" id="62701" cloneof="Aliens Versus Predator 2 - Primal Hunt (USA)">
 		<category>Add-Ons</category>
 		<description>Aliens Versus Predator 2: Primal Hunt (USA) (Alt)</description>
-		<disk name="Aliens Versus Predator 2 - Primal Hunt (USA) (Alt).chd" sha1="7b93e37f820d18d0ced4719054f7af9495b31d53" />
+		<disk name="Aliens Versus Predator 2 - Primal Hunt (USA) (Alt).delta.chd" sha1="7b93e37f820d18d0ced4719054f7af9495b31d53" />
 	</machine>
 	<machine name="Aliens Versus Predator 2 (Europe) (Disc 1)" id="35861">
 		<category>Games</category>
@@ -8078,15 +8078,15 @@
 		<description>Aliens Versus Predator 2 (Europe) (Disc 2)</description>
 		<disk name="Aliens Versus Predator 2 (Europe) (Disc 2).chd" sha1="d84fbdc7f7814483506c8c6d6e7f878d56439a6f" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 (France) (Disc 1)" id="122746">
+	<machine name="Aliens Versus Predator 2 (France) (Disc 1)" id="122746" cloneof="Aliens Versus Predator 2 (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator 2 (France) (Disc 1)</description>
-		<disk name="Aliens Versus Predator 2 (France) (Disc 1).chd" sha1="c9ddc60f717d4d3db413d7fb6c0e1a90c6c627d0" />
+		<disk name="Aliens Versus Predator 2 (France) (Disc 1).delta.chd" sha1="c9ddc60f717d4d3db413d7fb6c0e1a90c6c627d0" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 (France) (Disc 1) (Rerelease)" id="118648">
+	<machine name="Aliens Versus Predator 2 (France) (Disc 1) (Rerelease)" id="118648" cloneof="Aliens Versus Predator 2 (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator 2 (France) (Disc 1) (Rerelease)</description>
-		<disk name="Aliens Versus Predator 2 (France) (Disc 1) (Rerelease).chd" sha1="df9b3d3cd7147430d3f900b4508f1d9fcf98588c" />
+		<disk name="Aliens Versus Predator 2 (France) (Disc 1) (Rerelease).delta.chd" sha1="df9b3d3cd7147430d3f900b4508f1d9fcf98588c" />
 	</machine>
 	<machine name="Aliens Versus Predator 2 (France) (Disc 2)" id="122747">
 		<category>Games</category>
@@ -8108,20 +8108,20 @@
 		<description>Aliens Versus Predator 2 (Germany) (Disc 2)</description>
 		<disk name="Aliens Versus Predator 2 (Germany) (Disc 2).chd" sha1="3abc5c2940599362b275ded6c9fe2d4e9062f85d" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 (Italy) (Disc 1)" id="63694">
+	<machine name="Aliens Versus Predator 2 (Italy) (Disc 1)" id="63694" cloneof="Aliens Versus Predator 2 (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator 2 (Italy) (Disc 1)</description>
-		<disk name="Aliens Versus Predator 2 (Italy) (Disc 1).chd" sha1="4f63a266848a28cccc2612590172dd974236e005" />
+		<disk name="Aliens Versus Predator 2 (Italy) (Disc 1).delta.chd" sha1="4f63a266848a28cccc2612590172dd974236e005" />
 	</machine>
 	<machine name="Aliens Versus Predator 2 (Italy) (Disc 2)" id="63695">
 		<category>Games</category>
 		<description>Aliens Versus Predator 2 (Italy) (Disc 2)</description>
 		<disk name="Aliens Versus Predator 2 (Italy) (Disc 2).chd" sha1="691110d7824d1deaa1fd391fe6811fd37cdde755" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 (Italy) (Disco 1) (Covermount)" id="82149">
+	<machine name="Aliens Versus Predator 2 (Italy) (Disco 1) (Covermount)" id="82149" cloneof="Aliens Versus Predator 2 (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator 2 (Italy) (Disco 1) (Covermount)</description>
-		<disk name="Aliens Versus Predator 2 (Italy) (Disco 1) (Covermount).chd" sha1="943d564fc73d63e88b8daab4ac04b87a0b1bdb95" />
+		<disk name="Aliens Versus Predator 2 (Italy) (Disco 1) (Covermount).delta.chd" sha1="943d564fc73d63e88b8daab4ac04b87a0b1bdb95" />
 	</machine>
 	<machine name="Aliens Versus Predator 2 (Italy) (Disco 2) (Covermount)" id="82150">
 		<category>Games</category>
@@ -8133,10 +8133,10 @@
 		<description>Aliens Versus Predator 2 (USA) (Demo)</description>
 		<disk name="Aliens Versus Predator 2 (USA) (Demo).chd" sha1="0ba26d442bd0a1594e32fdbeb63695c0bb09858e" />
 	</machine>
-	<machine name="Aliens Versus Predator 2 (USA) (Disc 1)" id="12832">
+	<machine name="Aliens Versus Predator 2 (USA) (Disc 1)" id="12832" cloneof="Aliens Versus Predator 2 (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens Versus Predator 2 (USA) (Disc 1)</description>
-		<disk name="Aliens Versus Predator 2 (USA) (Disc 1).chd" sha1="fed7c8f67098750a61fcf63e798aaec92bb9b105" />
+		<disk name="Aliens Versus Predator 2 (USA) (Disc 1).delta.chd" sha1="fed7c8f67098750a61fcf63e798aaec92bb9b105" />
 	</machine>
 	<machine name="Aliens Versus Predator 2 (USA, Asia) (Disc 2)" id="12831">
 		<category>Games</category>
@@ -8268,20 +8268,20 @@
 		<description>All Games Volume 1 (Italy)</description>
 		<disk name="All Games Volume 1 (Italy).chd" sha1="7be939ad983689b593473eea843c4f77096cbcce" />
 	</machine>
-	<machine name="All New World of Lemmings (Europe)" id="49131">
+	<machine name="All New World of Lemmings (Europe)" id="49131" cloneof="All New World of Lemmings (Europe) (v1.53)">
 		<category>Games</category>
 		<description>All New World of Lemmings (Europe)</description>
-		<disk name="All New World of Lemmings (Europe).chd" sha1="939ca33759f1aa126e38b9f860e528aec32f60cb" />
+		<disk name="All New World of Lemmings (Europe).delta.chd" sha1="939ca33759f1aa126e38b9f860e528aec32f60cb" />
 	</machine>
 	<machine name="All New World of Lemmings (Europe) (v1.53)" id="93737">
 		<category>Games</category>
 		<description>All New World of Lemmings (Europe) (v1.53)</description>
 		<disk name="All New World of Lemmings (Europe) (v1.53).chd" sha1="cc66b1ae12d45d776b70d0ff2ee73d4f6bfb059c" />
 	</machine>
-	<machine name="All New World of Lemmings (Germany)" id="31118">
+	<machine name="All New World of Lemmings (Germany)" id="31118" cloneof="All New World of Lemmings (Europe) (v1.53)">
 		<category>Games</category>
 		<description>All New World of Lemmings (Germany)</description>
-		<disk name="All New World of Lemmings (Germany).chd" sha1="47a568cdaeb99fdb2cc66d8f8eac417b8a4fadd6" />
+		<disk name="All New World of Lemmings (Germany).delta.chd" sha1="47a568cdaeb99fdb2cc66d8f8eac417b8a4fadd6" />
 	</machine>
 	<machine name="All Star Soccer - Digital Press Kit (Europe) (En,Fr,De)" id="99005">
 		<category>Multimedia</category>
@@ -8293,10 +8293,10 @@
 		<description>All Star Strip Poker (Russia)</description>
 		<disk name="All Star Strip Poker (Russia).chd" sha1="85c3299d0bc853d3d97de90958ab4a201d2be8a9" />
 	</machine>
-	<machine name="All Star Tennis 2000 (China) (En,De,Es,It)" id="81178">
+	<machine name="All Star Tennis 2000 (China) (En,De,Es,It)" id="81178" cloneof="All Star Tennis 2000 (Europe) (En,De,Es,It)">
 		<category>Games</category>
 		<description>All Star Tennis 2000 (China) (En,De,Es,It)</description>
-		<disk name="All Star Tennis 2000 (China) (En,De,Es,It).chd" sha1="ef847ebbcbdb83ab94571e0a80da28e15cb61a02" />
+		<disk name="All Star Tennis 2000 (China) (En,De,Es,It).delta.chd" sha1="ef847ebbcbdb83ab94571e0a80da28e15cb61a02" />
 	</machine>
 	<machine name="All Star Tennis 2000 (Europe) (En,De,Es,It)" id="100377">
 		<category>Games</category>
@@ -8343,20 +8343,20 @@
 		<description>Allied General (Europe)</description>
 		<disk name="Allied General (Europe).chd" sha1="95e61198cca5913e60fb214a42cb44ed5e7fba4b" />
 	</machine>
-	<machine name="Allied General (Europe) (Alt)" id="56478">
+	<machine name="Allied General (Europe) (Alt)" id="56478" cloneof="Allied General (Europe)">
 		<category>Games</category>
 		<description>Allied General (Europe) (Alt)</description>
-		<disk name="Allied General (Europe) (Alt).chd" sha1="93f29008126f93b4cc435545699ad5fdcdd3fb7b" />
+		<disk name="Allied General (Europe) (Alt).delta.chd" sha1="93f29008126f93b4cc435545699ad5fdcdd3fb7b" />
 	</machine>
-	<machine name="Allied General (USA)" id="80650">
+	<machine name="Allied General (USA)" id="80650" cloneof="Allied General (Europe)">
 		<category>Games</category>
 		<description>Allied General (USA)</description>
-		<disk name="Allied General (USA).chd" sha1="d17d76fb96433a0cfdda81afd064e8d596931cf7" />
+		<disk name="Allied General (USA).delta.chd" sha1="d17d76fb96433a0cfdda81afd064e8d596931cf7" />
 	</machine>
-	<machine name="Allied General (USA) (Rerelease) (Alt)" id="56185">
+	<machine name="Allied General (USA) (Rerelease) (Alt)" id="56185" cloneof="Allied General (Europe)">
 		<category>Games</category>
 		<description>Allied General (USA) (Rerelease) (Alt)</description>
-		<disk name="Allied General (USA) (Rerelease) (Alt).chd" sha1="f0992d8fde35e03f670125520fe1b58c2484b335" />
+		<disk name="Allied General (USA) (Rerelease) (Alt).delta.chd" sha1="f0992d8fde35e03f670125520fe1b58c2484b335" />
 	</machine>
 	<machine name="Allods Online (Turkey)" id="118577">
 		<category>Games</category>
@@ -8443,30 +8443,30 @@
 		<description>Alone in the Dark: The New Nightmare (Brazil) (Disco 1)</description>
 		<disk name="Alone in the Dark - The New Nightmare (Brazil) (Disco 1).chd" sha1="1c57470d0290f4adc4873f8cc9a9bdbccd069116" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Brazil) (Disco 2)" id="82365">
+	<machine name="Alone in the Dark - The New Nightmare (Brazil) (Disco 2)" id="82365" cloneof="Alone in the Dark - The New Nightmare (Germany) (Disc 2)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Brazil) (Disco 2)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Brazil) (Disco 2).chd" sha1="8e9ae2cf4c18c8a2f59069d4c20a0397f499d78b" />
+		<disk name="Alone in the Dark - The New Nightmare (Brazil) (Disco 2).delta.chd" sha1="8e9ae2cf4c18c8a2f59069d4c20a0397f499d78b" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Brazil) (Disco 3)" id="82366">
+	<machine name="Alone in the Dark - The New Nightmare (Brazil) (Disco 3)" id="82366" cloneof="Alone in the Dark - The New Nightmare (Germany) (Disc 3)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Brazil) (Disco 3)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Brazil) (Disco 3).chd" sha1="b805980b8264425df3bb19b739f317a032864536" />
+		<disk name="Alone in the Dark - The New Nightmare (Brazil) (Disco 3).delta.chd" sha1="b805980b8264425df3bb19b739f317a032864536" />
 	</machine>
 	<machine name="Alone in the Dark - The New Nightmare (Europe) (Disc 1) (Rerelease)" id="30821">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Europe) (Disc 1) (Rerelease)</description>
 		<disk name="Alone in the Dark - The New Nightmare (Europe) (Disc 1) (Rerelease).chd" sha1="0be7bb08ebe6f790b09d5f7c64900fd5305afc72" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Europe) (Disc 2)" id="30822">
+	<machine name="Alone in the Dark - The New Nightmare (Europe) (Disc 2)" id="30822" cloneof="Alone in the Dark - The New Nightmare (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Europe) (Disc 2)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Europe) (Disc 2).chd" sha1="5d415adff4f13698fd0a46a354f490d4854fe318" />
+		<disk name="Alone in the Dark - The New Nightmare (Europe) (Disc 2).delta.chd" sha1="5d415adff4f13698fd0a46a354f490d4854fe318" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Europe) (Disc 3)" id="30823">
+	<machine name="Alone in the Dark - The New Nightmare (Europe) (Disc 3)" id="30823" cloneof="Alone in the Dark - The New Nightmare (USA) (Disc 3)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Europe) (Disc 3)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Europe) (Disc 3).chd" sha1="470b7e6127e96839f71c85b49f4c205ad4f643ef" />
+		<disk name="Alone in the Dark - The New Nightmare (Europe) (Disc 3).delta.chd" sha1="470b7e6127e96839f71c85b49f4c205ad4f643ef" />
 	</machine>
 	<machine name="Alone in the Dark - The New Nightmare (Europe, Thailand) (Disc 1)" id="30837">
 		<category>Games</category>
@@ -8513,25 +8513,25 @@
 		<description>Alone in the Dark: The New Nightmare (Italy) (Disc 2) (Covermount)</description>
 		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Covermount).chd" sha1="4f03b71fec2a6518f3a86a3a0186c36e240042d8" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease)" id="76907">
+	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease)" id="76907" cloneof="Alone in the Dark - The New Nightmare (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Italy) (Disc 2) (Rerelease)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease).chd" sha1="9c2792f3235395b9e5bff50ccb1f507ccb563e24" />
+		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease).delta.chd" sha1="9c2792f3235395b9e5bff50ccb1f507ccb563e24" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease) (2001-06-01)" id="8764">
+	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease) (2001-06-01)" id="8764" cloneof="Alone in the Dark - The New Nightmare (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Italy) (Disc 2) (Rerelease) (2001-06-01)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease) (2001-06-01).chd" sha1="65879091da506e0aecac448b6c283443d05920c2" />
+		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 2) (Rerelease) (2001-06-01).delta.chd" sha1="65879091da506e0aecac448b6c283443d05920c2" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease)" id="65312">
+	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease)" id="65312" cloneof="Alone in the Dark - The New Nightmare (USA) (Disc 3)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Italy) (Disc 3) (Rerelease)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease).chd" sha1="2337e3bafea9240c4d2649d626701d6099b263cb" />
+		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease).delta.chd" sha1="2337e3bafea9240c4d2649d626701d6099b263cb" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease) (2001-06-01)" id="8765">
+	<machine name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease) (2001-06-01)" id="8765" cloneof="Alone in the Dark - The New Nightmare (USA) (Disc 3)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Italy) (Disc 3) (Rerelease) (2001-06-01)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease) (2001-06-01).chd" sha1="60f4de8ac590d1e2faab4132f7e711ea1f6539e8" />
+		<disk name="Alone in the Dark - The New Nightmare (Italy) (Disc 3) (Rerelease) (2001-06-01).delta.chd" sha1="60f4de8ac590d1e2faab4132f7e711ea1f6539e8" />
 	</machine>
 	<machine name="Alone in the Dark - The New Nightmare (Russia)" id="110739">
 		<category>Games</category>
@@ -8646,10 +8646,10 @@
 		<description>Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It)</description>
 		<disk name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It).chd" sha1="d8079b9e818296e5760c3b909660c96d6b947f30" />
 	</machine>
-	<machine name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rerelease)" id="45449">
+	<machine name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rerelease)" id="45449" cloneof="Alone in the Dark + Jack in the Dark (USA) (Rerelease)">
 		<category>Games</category>
 		<description>Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
-		<disk name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rerelease).chd" sha1="29326bdaa68a8334623e62697edc65bf8617ade0" />
+		<disk name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rerelease).delta.chd" sha1="29326bdaa68a8334623e62697edc65bf8617ade0" />
 	</machine>
 	<machine name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt)" id="113388">
 		<category>Games</category>
@@ -8661,10 +8661,10 @@
 		<description>Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1)</description>
 		<disk name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1).chd" sha1="5730a22d5d1aeee58b6da96f14630ead379486c2" />
 	</machine>
-	<machine name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1) (Alt)" id="1706">
+	<machine name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1) (Alt)" id="1706" cloneof="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1)">
 		<category>Games</category>
 		<description>Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1) (Alt)</description>
-		<disk name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1) (Alt).chd" sha1="42fd265985ae671c938bd3bf251ce4fb54e7472a" />
+		<disk name="Alone in the Dark + Jack in the Dark (Europe) (En,Fr,De,Es,It) (Rev 1) (Alt).delta.chd" sha1="42fd265985ae671c938bd3bf251ce4fb54e7472a" />
 	</machine>
 	<machine name="Alone in the Dark + Jack in the Dark (Germany)" id="44354">
 		<category>Games</category>
@@ -8681,10 +8681,10 @@
 		<description>Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1)</description>
 		<disk name="Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1).chd" sha1="9d5439f9b2548a89e668cb3f284149f4dde5a947" />
 	</machine>
-	<machine name="Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1) (Alt)" id="2859">
+	<machine name="Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1) (Alt)" id="2859" cloneof="Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1)">
 		<category>Games</category>
 		<description>Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1) (Alt)</description>
-		<disk name="Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1) (Alt).chd" sha1="bf4b25c5fcc3d2445a4d65aba6aa73fe1795c353" />
+		<disk name="Alone in the Dark + Jack in the Dark (USA) (En,Fr,De,Es,It) (Rev 1) (Alt).delta.chd" sha1="bf4b25c5fcc3d2445a4d65aba6aa73fe1795c353" />
 	</machine>
 	<machine name="Alone in the Dark + Jack in the Dark (USA) (Rerelease)" id="79182">
 		<category>Games</category>
@@ -8705,17 +8705,17 @@
 		<manufacturer>Infogrames</manufacturer>
 		<disk name="Alone in the Dark 2 (Europe) (En,Fr,De,Es,It).chd" sha1="546e39d75dd5ace9325bc1903272ce38ebd7e7c3" />
 	</machine>
-	<machine name="Alone in the Dark 2 (Europe) (En,Fr,De,Es,It) (Rev 1)" id="76446">
+	<machine name="Alone in the Dark 2 (Europe) (En,Fr,De,Es,It) (Rev 1)" id="76446" cloneof="Alone in the Dark 2 (Germany)">
 		<category>Games</category>
 		<description>Alone in the Dark 2 (Europe) (En,Fr,De,Es,It) (Rev 1)</description>
-		<disk name="Alone in the Dark 2 (Europe) (En,Fr,De,Es,It) (Rev 1).chd" sha1="290d98e404236ab1543d1e3cf24bb8994eb68195" />
+		<disk name="Alone in the Dark 2 (Europe) (En,Fr,De,Es,It) (Rev 1).delta.chd" sha1="290d98e404236ab1543d1e3cf24bb8994eb68195" />
 	</machine>
-	<machine name="Alone in the Dark 2 (France)" id="46002">
+	<machine name="Alone in the Dark 2 (France)" id="46002" cloneof="Alone in the Dark 2 (Europe) (En,Fr,De,Es,It)">
 		<category>Games</category>
 		<description>Alone in the Dark 2 (France)</description>
 		<year>1994</year>
 		<manufacturer>Infogrames</manufacturer>
-		<disk name="Alone in the Dark 2 (France).chd" sha1="2ddde837124b3825c908f3e2f8b95ed8622e6cfc" />
+		<disk name="Alone in the Dark 2 (France).delta.chd" sha1="2ddde837124b3825c908f3e2f8b95ed8622e6cfc" />
 	</machine>
 	<machine name="Alone in the Dark 2 (Germany)" id="44353">
 		<category>Games</category>
@@ -8762,30 +8762,30 @@
 		<description>Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (2003-10-09)</description>
 		<disk name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (2003-10-09).chd" sha1="beca22677b97aa39e749a6e34480e2392acf517d" />
 	</machine>
-	<machine name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt 2)" id="125310">
+	<machine name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt 2)" id="125310" cloneof="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease)">
 		<category>Games</category>
 		<description>Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt 2)</description>
-		<disk name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt 2).chd" sha1="112a13934835782cd54061410b0c8fd478f3c3b0" />
+		<disk name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt 2).delta.chd" sha1="112a13934835782cd54061410b0c8fd478f3c3b0" />
 	</machine>
-	<machine name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt)" id="30669">
+	<machine name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt)" id="30669" cloneof="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease)">
 		<category>Games</category>
 		<description>Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt)</description>
-		<disk name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt).chd" sha1="5cc17193f8b654bcf650e516b3c8d9e649d45ce7" />
+		<disk name="Alone in the Dark 3 (Europe) (En,Fr,De,Es,It) (Rerelease) (Alt).delta.chd" sha1="5cc17193f8b654bcf650e516b3c8d9e649d45ce7" />
 	</machine>
 	<machine name="Alone in the Dark 3 (Germany)" id="47856">
 		<category>Games</category>
 		<description>Alone in the Dark 3 (Germany)</description>
 		<disk name="Alone in the Dark 3 (Germany).chd" sha1="56d9e4f27c418fb7fd6d1975d676c65e3e2d2289" />
 	</machine>
-	<machine name="Alone in the Dark 3 (Germany) (Alt 2)" id="38848">
+	<machine name="Alone in the Dark 3 (Germany) (Alt 2)" id="38848" cloneof="Alone in the Dark 3 (Germany)">
 		<category>Games</category>
 		<description>Alone in the Dark 3 (Germany) (Alt 2)</description>
-		<disk name="Alone in the Dark 3 (Germany) (Alt 2).chd" sha1="073fbeca4a3d31834a6d147af208fc8b900e315e" />
+		<disk name="Alone in the Dark 3 (Germany) (Alt 2).delta.chd" sha1="073fbeca4a3d31834a6d147af208fc8b900e315e" />
 	</machine>
-	<machine name="Alone in the Dark 3 (Germany) (Alt)" id="44352">
+	<machine name="Alone in the Dark 3 (Germany) (Alt)" id="44352" cloneof="Alone in the Dark 3 (Italy)">
 		<category>Games</category>
 		<description>Alone in the Dark 3 (Germany) (Alt)</description>
-		<disk name="Alone in the Dark 3 (Germany) (Alt).chd" sha1="1a47a8c086912c218cb7f0e5fd306d091a87f769" />
+		<disk name="Alone in the Dark 3 (Germany) (Alt).delta.chd" sha1="1a47a8c086912c218cb7f0e5fd306d091a87f769" />
 	</machine>
 	<machine name="Alone in the Dark 3 (Italy)" id="76373">
 		<category>Games</category>
@@ -8977,10 +8977,10 @@
 		<description>Amazing Adventures: The Lost Tomb (USA) (Rev 1)</description>
 		<disk name="Amazing Adventures - The Lost Tomb (USA) (Rev 1).chd" sha1="e4c5442f0c5ae052dfee53d76775b39ddc4dcb31" />
 	</machine>
-	<machine name="Amazing Adventures - The Lost Tomb (USA) (Rev 1) (Alt)" id="91453">
+	<machine name="Amazing Adventures - The Lost Tomb (USA) (Rev 1) (Alt)" id="91453" cloneof="Amazing Adventures - The Lost Tomb (USA) (Rev 1)">
 		<category>Games</category>
 		<description>Amazing Adventures: The Lost Tomb (USA) (Rev 1) (Alt)</description>
-		<disk name="Amazing Adventures - The Lost Tomb (USA) (Rev 1) (Alt).chd" sha1="1f91d57ddaa0786136602184de5fcc15d4f51516" />
+		<disk name="Amazing Adventures - The Lost Tomb (USA) (Rev 1) (Alt).delta.chd" sha1="1f91d57ddaa0786136602184de5fcc15d4f51516" />
 	</machine>
 	<machine name="Amazing Animals - 2000 Edition (USA)" id="86631">
 		<category>Multimedia</category>
@@ -9127,10 +9127,10 @@
 		<description>Amazing Hidden Object Games: Women of Mystery (USA)</description>
 		<disk name="Amazing Hidden Object Games - Women of Mystery (USA).chd" sha1="944bf35e7de5879bd35490953a33b8d107949a13" />
 	</machine>
-	<machine name="Amazing Learning Games with Rayman (Taiwan)" id="85073">
+	<machine name="Amazing Learning Games with Rayman (Taiwan)" id="85073" cloneof="Amazing Learning Games with Rayman (USA)">
 		<category>Games</category>
 		<description>Amazing Learning Games with Rayman (Taiwan)</description>
-		<disk name="Amazing Learning Games with Rayman (Taiwan).chd" sha1="7b3184e5264903576f92dbbc88fabb472e565d09" />
+		<disk name="Amazing Learning Games with Rayman (Taiwan).delta.chd" sha1="7b3184e5264903576f92dbbc88fabb472e565d09" />
 	</machine>
 	<machine name="Amazing Learning Games with Rayman (USA)" id="85101">
 		<category>Games</category>
@@ -9217,10 +9217,10 @@
 		<description>Amazon Trail, The (USA)</description>
 		<disk name="Amazon Trail, The (USA).chd" sha1="ed550b13bedf0aeead4f2ec6b73b41bfbf67d3c1" />
 	</machine>
-	<machine name="Amazon Trail, The (USA) (Alt)" id="46726">
+	<machine name="Amazon Trail, The (USA) (Alt)" id="46726" cloneof="Amazon Trail, The (USA)">
 		<category>Educational</category>
 		<description>Amazon Trail, The (USA) (Alt)</description>
-		<disk name="Amazon Trail, The (USA) (Alt).chd" sha1="9f3418fc4afeff00aa1be862852276a5732ce279" />
+		<disk name="Amazon Trail, The (USA) (Alt).delta.chd" sha1="9f3418fc4afeff00aa1be862852276a5732ce279" />
 	</machine>
 	<machine name="Amazon Trail, The (USA) (Rerelease)" id="26188">
 		<category>Games</category>
@@ -9397,20 +9397,20 @@
 		<description>American Conquest: Divided Nation (USA) (Disc 2) (Game Disc) (Rerelease) (2007-11-10)</description>
 		<disk name="American Conquest - Divided Nation (USA) (Disc 2) (Game Disc) (Rerelease) (2007-11-10).chd" sha1="f447c01a31063e2f747c0a9ef0d985a8872f2856" />
 	</machine>
-	<machine name="American Conquest - Divided Nation (USA) (Disc 2) (Game) (Rerelease) (2007-02-13)" id="17575">
+	<machine name="American Conquest - Divided Nation (USA) (Disc 2) (Game) (Rerelease) (2007-02-13)" id="17575" cloneof="American Conquest - Divided Nation (USA) (Disc 2) (Game Disc) (Rerelease) (2007-11-10)">
 		<category>Games</category>
 		<description>American Conquest: Divided Nation (USA) (Disc 2) (Game) (Rerelease) (2007-02-13)</description>
-		<disk name="American Conquest - Divided Nation (USA) (Disc 2) (Game) (Rerelease) (2007-02-13).chd" sha1="d5aa2f23cc4bf4122849f6375c243717d8c2a80b" />
+		<disk name="American Conquest - Divided Nation (USA) (Disc 2) (Game) (Rerelease) (2007-02-13).delta.chd" sha1="d5aa2f23cc4bf4122849f6375c243717d8c2a80b" />
 	</machine>
 	<machine name="American Conquest - Edizione Oro (Italy)" id="66724">
 		<category>Games</category>
 		<description>American Conquest: Edizione Oro (Italy)</description>
 		<disk name="American Conquest - Edizione Oro (Italy).chd" sha1="c053aee543f2dbe76711307329f6f3dcb19a58f6" />
 	</machine>
-	<machine name="American Conquest - Fight Back (Europe)" id="37926">
+	<machine name="American Conquest - Fight Back (Europe)" id="37926" cloneof="American Conquest - Fight Back (USA)">
 		<category>Games</category>
 		<description>American Conquest: Fight Back (Europe)</description>
-		<disk name="American Conquest - Fight Back (Europe).chd" sha1="1ae255393f2848e5d22b02711539ebe461e4c26a" />
+		<disk name="American Conquest - Fight Back (Europe).delta.chd" sha1="1ae255393f2848e5d22b02711539ebe461e4c26a" />
 	</machine>
 	<machine name="American Conquest - Fight Back (Europe) (Rerelease)" id="37959">
 		<category>Games</category>
@@ -9457,15 +9457,15 @@
 		<description>American Conquest: Trzy Stuletnia Wojna (Poland)</description>
 		<disk name="American Conquest - Trzy Stuletnia Wojna (Poland).chd" sha1="362bba86c7410ea692b4ca9e0b18254d586db3e0" />
 	</machine>
-	<machine name="American Conquest (Australia)" id="127834">
+	<machine name="American Conquest (Australia)" id="127834" cloneof="American Conquest (USA) (Rerelease)">
 		<category>Games</category>
 		<description>American Conquest (Australia)</description>
-		<disk name="American Conquest (Australia).chd" sha1="aa623ebf6976747630b592537c0bce46f33b5eba" />
+		<disk name="American Conquest (Australia).delta.chd" sha1="aa623ebf6976747630b592537c0bce46f33b5eba" />
 	</machine>
-	<machine name="American Conquest (Europe) (Rerelease)" id="37862">
+	<machine name="American Conquest (Europe) (Rerelease)" id="37862" cloneof="American Conquest (USA) (Rerelease) (2004-05-04)">
 		<category>Games</category>
 		<description>American Conquest (Europe) (Rerelease)</description>
-		<disk name="American Conquest (Europe) (Rerelease).chd" sha1="4ae3d75ddc21b82f35937aa848dec64eb6113a7d" />
+		<disk name="American Conquest (Europe) (Rerelease).delta.chd" sha1="4ae3d75ddc21b82f35937aa848dec64eb6113a7d" />
 	</machine>
 	<machine name="American Conquest (Europe) (Xplosiv)" id="110700">
 		<category>Games</category>
@@ -9662,10 +9662,10 @@
 		<description>American McGee's Alice (Europe) (En,Fr,De,Es,Nl) (Disc 2)</description>
 		<disk name="American McGee's Alice (Europe) (En,Fr,De,Es,Nl) (Disc 2).chd" sha1="e2a79820e718d5ed773361504eb9500c0d5d9051" />
 	</machine>
-	<machine name="American McGee's Alice (Germany) (En,Fr,De,Es,Nl) (Disc 1)" id="112597">
+	<machine name="American McGee's Alice (Germany) (En,Fr,De,Es,Nl) (Disc 1)" id="112597" cloneof="American McGee's Alice (Europe) (En,Fr,De,Es,Nl) (Disc 1)">
 		<category>Games</category>
 		<description>American McGee's Alice (Germany) (En,Fr,De,Es,Nl) (Disc 1)</description>
-		<disk name="American McGee's Alice (Germany) (En,Fr,De,Es,Nl) (Disc 1).chd" sha1="c21e18e32815e410d42d65f881749f7ff74a2445" />
+		<disk name="American McGee's Alice (Germany) (En,Fr,De,Es,Nl) (Disc 1).delta.chd" sha1="c21e18e32815e410d42d65f881749f7ff74a2445" />
 	</machine>
 	<machine name="American McGee's Alice (Germany) (En,Fr,De,Es,Nl) (Disc 1) (Rerelease)" id="88409">
 		<category>Games</category>
@@ -9697,15 +9697,15 @@
 		<description>American McGee's Alice (USA) (Disc 2)</description>
 		<disk name="American McGee's Alice (USA) (Disc 2).chd" sha1="d645abb56f16f05c491dbc47f5db8e6bfa3af32e" />
 	</machine>
-	<machine name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 1) (Rerelease)" id="91968">
+	<machine name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 1) (Rerelease)" id="91968" cloneof="American McGee's Alice (USA) (Disc 1) (Rerelease) (2002-07-01)">
 		<category>Games</category>
 		<description>American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 1) (Rerelease)</description>
-		<disk name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 1) (Rerelease).chd" sha1="f071b99af4ccdbba3f90352a6d27468f8dca6aec" />
+		<disk name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 1) (Rerelease).delta.chd" sha1="f071b99af4ccdbba3f90352a6d27468f8dca6aec" />
 	</machine>
-	<machine name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 2) (Rerelease)" id="91969">
+	<machine name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 2) (Rerelease)" id="91969" cloneof="American McGee's Alice (USA) (Disc 2)">
 		<category>Games</category>
 		<description>American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 2) (Rerelease)</description>
-		<disk name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 2) (Rerelease).chd" sha1="bdb61824d14d0e12e62cd46696154bb3e391e303" />
+		<disk name="American McGee's Alice (USA) (En,Fr,De,Es,Nl) (Disc 2) (Rerelease).delta.chd" sha1="bdb61824d14d0e12e62cd46696154bb3e391e303" />
 	</machine>
 	<machine name="American McGee's Alice in Nightmare (Japan) (En,Ja) (Disc 1)" id="122424">
 		<category>Games</category>
@@ -9887,20 +9887,20 @@
 		<description>Amerzone (USA) (Disc 1)</description>
 		<disk name="Amerzone (USA) (Disc 1).chd" sha1="c24491da4d296f23d62f72aea4c68d325cbc2881" />
 	</machine>
-	<machine name="Amerzone (USA) (Disc 2)" id="11582">
+	<machine name="Amerzone (USA) (Disc 2)" id="11582" cloneof="Amerzone - The Explorer's Legacy (USA) (Disc 2)">
 		<category>Games</category>
 		<description>Amerzone (USA) (Disc 2)</description>
-		<disk name="Amerzone (USA) (Disc 2).chd" sha1="4b44809800e08885062eb63da09fd44d2427d224" />
+		<disk name="Amerzone (USA) (Disc 2).delta.chd" sha1="4b44809800e08885062eb63da09fd44d2427d224" />
 	</machine>
-	<machine name="Amerzone (USA) (Disc 3)" id="11583">
+	<machine name="Amerzone (USA) (Disc 3)" id="11583" cloneof="Amerzone - The Explorer's Legacy (USA) (Disc 3)">
 		<category>Games</category>
 		<description>Amerzone (USA) (Disc 3)</description>
-		<disk name="Amerzone (USA) (Disc 3).chd" sha1="d66dfe12a28cccc4bcf48a5a2fc528ce34b05e60" />
+		<disk name="Amerzone (USA) (Disc 3).delta.chd" sha1="d66dfe12a28cccc4bcf48a5a2fc528ce34b05e60" />
 	</machine>
-	<machine name="Amerzone (USA) (Disc 4)" id="11584">
+	<machine name="Amerzone (USA) (Disc 4)" id="11584" cloneof="Amerzone - The Explorer's Legacy (USA) (Disc 4)">
 		<category>Games</category>
 		<description>Amerzone (USA) (Disc 4)</description>
-		<disk name="Amerzone (USA) (Disc 4).chd" sha1="32750d86d5660a8e99056398ab9ca1ee580ac7b2" />
+		<disk name="Amerzone (USA) (Disc 4).delta.chd" sha1="32750d86d5660a8e99056398ab9ca1ee580ac7b2" />
 	</machine>
 	<machine name="Amerzone Series - Part 1 (Europe) (En,Fr,De,Es,It)" id="96153">
 		<category>Games</category>
@@ -10482,25 +10482,25 @@
 		<description>Animaniacs Game Pack! (USA)</description>
 		<disk name="Animaniacs Game Pack! (USA).chd" sha1="1525e99d8dc5af92eb8f59f67e23f360f096a273" />
 	</machine>
-	<machine name="Animaniacs Game Pack! (USA) (Alt)" id="50562">
+	<machine name="Animaniacs Game Pack! (USA) (Alt)" id="50562" cloneof="Animaniacs Game Pack! (USA)">
 		<category>Games</category>
 		<description>Animaniacs Game Pack! (USA) (Alt)</description>
-		<disk name="Animaniacs Game Pack! (USA) (Alt).chd" sha1="33b7da2a43d961a00128c43a17b7449eb4993cd0" />
+		<disk name="Animaniacs Game Pack! (USA) (Alt).delta.chd" sha1="33b7da2a43d961a00128c43a17b7449eb4993cd0" />
 	</machine>
 	<machine name="Animation Festival (USA)" id="89462">
 		<category>Multimedia</category>
 		<description>Animation Festival (USA)</description>
 		<disk name="Animation Festival (USA).chd" sha1="d5f51e9e53a1bdc3b1cdb8046599645e7c516ed8" />
 	</machine>
-	<machine name="Animation Festival (USA) (Alt 2)" id="105331">
+	<machine name="Animation Festival (USA) (Alt 2)" id="105331" cloneof="Animation Festival (USA)">
 		<category>Multimedia</category>
 		<description>Animation Festival (USA) (Alt 2)</description>
-		<disk name="Animation Festival (USA) (Alt 2).chd" sha1="9e1badf86130917f1f153bac24c12d11b78a44a3" />
+		<disk name="Animation Festival (USA) (Alt 2).delta.chd" sha1="9e1badf86130917f1f153bac24c12d11b78a44a3" />
 	</machine>
-	<machine name="Animation Festival (USA) (Alt)" id="93170">
+	<machine name="Animation Festival (USA) (Alt)" id="93170" cloneof="Animation Festival (USA)">
 		<category>Multimedia</category>
 		<description>Animation Festival (USA) (Alt)</description>
-		<disk name="Animation Festival (USA) (Alt).chd" sha1="63092304a6945d4582e6409b17c59eb4e2dca0d2" />
+		<disk name="Animation Festival (USA) (Alt).delta.chd" sha1="63092304a6945d4582e6409b17c59eb4e2dca0d2" />
 	</machine>
 	<machine name="Anime Shop e Ikou! (Japan)" id="114031">
 		<category>Games</category>
@@ -10572,20 +10572,20 @@
 		<description>Ankh (Germany) (En,De) (Linux)</description>
 		<disk name="Ankh (Germany) (En,De) (Linux).chd" sha1="f7b3bc4e7644a9632feeef2f544c57637a8f3ee1" />
 	</machine>
-	<machine name="Ankh (Germany) (Rerelease) (2006-11-20)" id="94783">
+	<machine name="Ankh (Germany) (Rerelease) (2006-11-20)" id="94783" cloneof="Ankh (Germany) (Rerelease) (2007-02-01)">
 		<category>Games</category>
 		<description>Ankh (Germany) (Rerelease) (2006-11-20)</description>
-		<disk name="Ankh (Germany) (Rerelease) (2006-11-20).chd" sha1="b7d3d60f87b73e1d37e85308b17b8137be793c8d" />
+		<disk name="Ankh (Germany) (Rerelease) (2006-11-20).delta.chd" sha1="b7d3d60f87b73e1d37e85308b17b8137be793c8d" />
 	</machine>
 	<machine name="Ankh (Germany) (Rerelease) (2007-02-01)" id="44972">
 		<category>Games</category>
 		<description>Ankh (Germany) (Rerelease) (2007-02-01)</description>
 		<disk name="Ankh (Germany) (Rerelease) (2007-02-01).chd" sha1="49ea7eaa3e750fba137913ac426afd1bacdd5544" />
 	</machine>
-	<machine name="Ankh (Germany) (Rev 1)" id="49125">
+	<machine name="Ankh (Germany) (Rev 1)" id="49125" cloneof="Ankh (Germany)">
 		<category>Games</category>
 		<description>Ankh (Germany) (Rev 1)</description>
-		<disk name="Ankh (Germany) (Rev 1).chd" sha1="ff17732c93b55bdd56fd620c5c6992d911793082" />
+		<disk name="Ankh (Germany) (Rev 1).delta.chd" sha1="ff17732c93b55bdd56fd620c5c6992d911793082" />
 	</machine>
 	<machine name="Ankh (Netherlands)" id="78833">
 		<category>Games</category>
@@ -10687,10 +10687,10 @@
 		<description>Anno 1404 (Europe) (En,Fr,Es,It)</description>
 		<disk name="Anno 1404 (Europe) (En,Fr,Es,It).chd" sha1="c902019913bf87302ec0babf0664fbd584b7ff6f" />
 	</machine>
-	<machine name="Anno 1404 (Germany) (En,Fr,De,Es,It,Pl,Ru,Cs)" id="49388">
+	<machine name="Anno 1404 (Germany) (En,Fr,De,Es,It,Pl,Ru,Cs)" id="49388" cloneof="Anno 1404 (Germany) (Rerelease)">
 		<category>Games</category>
 		<description>Anno 1404 (Germany) (En,Fr,De,Es,It,Pl,Ru,Cs)</description>
-		<disk name="Anno 1404 (Germany) (En,Fr,De,Es,It,Pl,Ru,Cs).chd" sha1="a1cdb7e3d9e1c84607943da7aa8c4386596bfac4" />
+		<disk name="Anno 1404 (Germany) (En,Fr,De,Es,It,Pl,Ru,Cs).delta.chd" sha1="a1cdb7e3d9e1c84607943da7aa8c4386596bfac4" />
 	</machine>
 	<machine name="Anno 1404 (Germany) (Rerelease)" id="123612">
 		<category>Games</category>
@@ -10727,10 +10727,10 @@
 		<description>Anno 1503: Königsedition (Germany) (Disc 2)</description>
 		<disk name="Anno 1503 - Konigsedition (Germany) (Disc 2).chd" sha1="f239e6337f16d7d340800d17e2a806d294122445" />
 	</machine>
-	<machine name="Anno 1503 - Konigs-Edition (Germany) (Rerelease)" id="43998">
+	<machine name="Anno 1503 - Konigs-Edition (Germany) (Rerelease)" id="43998" cloneof="Anno 1503 - Il Nuovo Mondo - Gold-Edition (Italy)">
 		<category>Games</category>
 		<description>Anno 1503: Königs-Edition (Germany) (Rerelease)</description>
-		<disk name="Anno 1503 - Konigs-Edition (Germany) (Rerelease).chd" sha1="36acd25e0a208397c70d9a93f7f74f73927a5daf" />
+		<disk name="Anno 1503 - Konigs-Edition (Germany) (Rerelease).delta.chd" sha1="36acd25e0a208397c70d9a93f7f74f73927a5daf" />
 	</machine>
 	<machine name="Anno 1503 - Schatze, Monster &amp; Piraten (Germany)" id="39066">
 		<category>Add-Ons</category>
@@ -11447,10 +11447,10 @@
 		<description>Aprendilandia 11: ¡Viva el Espectáculo! (Spain)</description>
 		<disk name="Aprendilandia 11 - Viva el Espectaculo! (Spain).chd" sha1="16b0db2ff90e48b6abd0f147cde0c6a501158418" />
 	</machine>
-	<machine name="Aprendilandia 11 - Viva el Espectaculo! (Spain) (Rerelease)" id="107513">
+	<machine name="Aprendilandia 11 - Viva el Espectaculo! (Spain) (Rerelease)" id="107513" cloneof="Aprendilandia 11 - Viva el Espectaculo! (Spain)">
 		<category>Games</category>
 		<description>Aprendilandia 11: ¡Viva el Espectáculo! (Spain) (Rerelease)</description>
-		<disk name="Aprendilandia 11 - Viva el Espectaculo! (Spain) (Rerelease).chd" sha1="43546973c0e64e42949ee05b37c27b555ce7c709" />
+		<disk name="Aprendilandia 11 - Viva el Espectaculo! (Spain) (Rerelease).delta.chd" sha1="43546973c0e64e42949ee05b37c27b555ce7c709" />
 	</machine>
 	<machine name="Aprendilandia 11 - Viva o espectaculo! (Portugal)" id="105039">
 		<category>Games</category>
@@ -12184,10 +12184,10 @@
 		<description>Arcade Pool II (Europe) (En,De,It)</description>
 		<disk name="Arcade Pool II (Europe) (En,De,It).chd" sha1="046e6e8307ed221043d9796aedb7576e4d6608cb" />
 	</machine>
-	<machine name="Arcade's Greatest Hits - The Atari Collection 2 (Europe)" id="47396">
+	<machine name="Arcade's Greatest Hits - The Atari Collection 2 (Europe)" id="47396" cloneof="Arcade's Greatest Hits - The Atari Collection 2 (USA)">
 		<category>Games</category>
 		<description>Arcade's Greatest Hits: The Atari Collection 2 (Europe)</description>
-		<disk name="Arcade's Greatest Hits - The Atari Collection 2 (Europe).chd" sha1="37b51cbedee529c8809cf0c76d73966153237db3" />
+		<disk name="Arcade's Greatest Hits - The Atari Collection 2 (Europe).delta.chd" sha1="37b51cbedee529c8809cf0c76d73966153237db3" />
 	</machine>
 	<machine name="Arcade's Greatest Hits - The Atari Collection 2 (USA)" id="80069">
 		<category>Games</category>
@@ -12206,10 +12206,10 @@
 		<description>Arcangel: The Legacy of Peace (Europe)</description>
 		<disk name="Arcangel - The Legacy of Peace (Europe).chd" sha1="50c21106207c7d5ca278e2ab2028ef172c4ba72e" />
 	</machine>
-	<machine name="Arcangel - The Legacy of Peace (Europe) (Rerelease)" id="35365">
+	<machine name="Arcangel - The Legacy of Peace (Europe) (Rerelease)" id="35365" cloneof="Arcangel - The Legacy of Peace (Europe)">
 		<category>Games</category>
 		<description>Arcangel: The Legacy of Peace (Europe) (Rerelease)</description>
-		<disk name="Arcangel - The Legacy of Peace (Europe) (Rerelease).chd" sha1="0bff0a46a8992a0a9a92178f8114d577f627f898" />
+		<disk name="Arcangel - The Legacy of Peace (Europe) (Rerelease).delta.chd" sha1="0bff0a46a8992a0a9a92178f8114d577f627f898" />
 	</machine>
 	<machine name="Arcania - Gothic 4 (Europe, Australia) (En,Fr,De,Es,It)" id="128226">
 		<category>Games</category>
@@ -12251,25 +12251,25 @@
 		<description>Arcanum: Of Steamworks &amp; Magick Obscura (Europe) (Install Disk) (Rerelease)</description>
 		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Install Disk) (Rerelease).chd" sha1="09c07d8706dde71976f1af7459214220a915fdd6" />
 	</machine>
-	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk)" id="10898">
+	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk)" id="10898" cloneof="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Disc 2) (Play) (Xplosiv)">
 		<category>Games</category>
 		<description>Arcanum: Of Steamworks &amp; Magick Obscura (Europe) (Play Disk)</description>
-		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk).chd" sha1="fe1d3377f0493a887506a02bca514c526dc38fe4" />
+		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk).delta.chd" sha1="fe1d3377f0493a887506a02bca514c526dc38fe4" />
 	</machine>
-	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk) (Rerelease)" id="100757">
+	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk) (Rerelease)" id="100757" cloneof="Arcanum - Of Steamworks &amp; Magick Obscura (USA) (Play)">
 		<category>Games</category>
 		<description>Arcanum: Of Steamworks &amp; Magick Obscura (Europe) (Play Disk) (Rerelease)</description>
-		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk) (Rerelease).chd" sha1="81e92f86eaa2b473e619ead6b48d06cf4447e5ab" />
+		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Play Disk) (Rerelease).delta.chd" sha1="81e92f86eaa2b473e619ead6b48d06cf4447e5ab" />
 	</machine>
-	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Install Disk) (Covermount)" id="71198">
+	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Install Disk) (Covermount)" id="71198" cloneof="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Disc 1) (Install) (Xplosiv)">
 		<category>Games</category>
 		<description>Arcanum: Of Steamworks &amp; Magick Obscura (Italy) (Install Disk) (Covermount)</description>
-		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Install Disk) (Covermount).chd" sha1="bb59078177f2b126f644fdcab39abd2b254c623c" />
+		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Install Disk) (Covermount).delta.chd" sha1="bb59078177f2b126f644fdcab39abd2b254c623c" />
 	</machine>
-	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Play Disk) (Covermount)" id="71199">
+	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Play Disk) (Covermount)" id="71199" cloneof="Arcanum - Of Steamworks &amp; Magick Obscura (Europe) (Disc 2) (Play) (Xplosiv)">
 		<category>Games</category>
 		<description>Arcanum: Of Steamworks &amp; Magick Obscura (Italy) (Play Disk) (Covermount)</description>
-		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Play Disk) (Covermount).chd" sha1="373cb426534d792e64630cc4ee1805271298735e" />
+		<disk name="Arcanum - Of Steamworks &amp; Magick Obscura (Italy) (Play Disk) (Covermount).delta.chd" sha1="373cb426534d792e64630cc4ee1805271298735e" />
 	</machine>
 	<machine name="Arcanum - Of Steamworks &amp; Magick Obscura (Poland) (Bonus CD)" id="83368">
 		<category>Games</category>
@@ -12306,10 +12306,10 @@
 		<description>Arcatera: Die dunkle Bruderschaft (Germany) (Disc 2)</description>
 		<disk name="Arcatera - Die dunkle Bruderschaft (Germany) (Disc 2).chd" sha1="e519870b95c82a53c74f1c6497bfba98c0a43c3c" />
 	</machine>
-	<machine name="Arcatera - Die dunkle Bruderschaft (Germany) (Disc 3)" id="46599">
+	<machine name="Arcatera - Die dunkle Bruderschaft (Germany) (Disc 3)" id="46599" cloneof="Arcatera - The Dark Brotherhood (UK) (Disc 3)">
 		<category>Games</category>
 		<description>Arcatera: Die dunkle Bruderschaft (Germany) (Disc 3)</description>
-		<disk name="Arcatera - Die dunkle Bruderschaft (Germany) (Disc 3).chd" sha1="2cc4de1e0abc20335ef54a474851e4dbd4e161af" />
+		<disk name="Arcatera - Die dunkle Bruderschaft (Germany) (Disc 3).delta.chd" sha1="2cc4de1e0abc20335ef54a474851e4dbd4e161af" />
 	</machine>
 	<machine name="Arcatera - The Dark Brotherhood (Europe) (Disc 1) (Beta) (2000-02-07)" id="120885">
 		<category>Preproduction</category>
@@ -12661,10 +12661,10 @@
 		<description>Arma II: Black Edition (Germany)</description>
 		<disk name="Arma II - Black Edition (Germany).chd" sha1="0a9ca2514ff1c9718d0206b02b9548e134cc6a37" />
 	</machine>
-	<machine name="Arma II - Operation Arrowhead (Australia)" id="128984">
+	<machine name="Arma II - Operation Arrowhead (Australia)" id="128984" cloneof="Arma II - Reinforcements (Europe) (En,Fr,Es,It,Cs)">
 		<category>Games</category>
 		<description>Arma II: Operation Arrowhead (Australia)</description>
-		<disk name="Arma II - Operation Arrowhead (Australia).chd" sha1="7b0775ea751938b6faa8c8b2c15b4ff053779272" />
+		<disk name="Arma II - Operation Arrowhead (Australia).delta.chd" sha1="7b0775ea751938b6faa8c8b2c15b4ff053779272" />
 	</machine>
 	<machine name="Arma II - Operation Arrowhead (USA)" id="121879">
 		<category>Games</category>
@@ -12806,20 +12806,20 @@
 		<description>Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1)</description>
 		<disk name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1).chd" sha1="a3f048973ae31c87a21ef1e2bdf8f5718f434c05" />
 	</machine>
-	<machine name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1) (Alt)" id="25135">
+	<machine name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1) (Alt)" id="25135" cloneof="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1)">
 		<category>Games</category>
 		<description>Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1) (Alt)</description>
-		<disk name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1) (Alt).chd" sha1="003ca7681794257d82e635c07927560a72f07557" />
+		<disk name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1) (Alt).delta.chd" sha1="003ca7681794257d82e635c07927560a72f07557" />
 	</machine>
 	<machine name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 2)" id="39625">
 		<category>Games</category>
 		<description>Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 2)</description>
 		<disk name="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 2).chd" sha1="3bc3bf7ade27a81197c6d02139943d80b3c6213a" />
 	</machine>
-	<machine name="Armies of Exigo (Germany) (Fr,De) (Disc 1)" id="67065">
+	<machine name="Armies of Exigo (Germany) (Fr,De) (Disc 1)" id="67065" cloneof="Armies of Exigo (Europe) (En,Es,It,Pl,Cs,Hu) (Disc 1)">
 		<category>Games</category>
 		<description>Armies of Exigo (Germany) (Fr,De) (Disc 1)</description>
-		<disk name="Armies of Exigo (Germany) (Fr,De) (Disc 1).chd" sha1="3e005b4436d976df98f7c7356d4c44cf9082eba8" />
+		<disk name="Armies of Exigo (Germany) (Fr,De) (Disc 1).delta.chd" sha1="3e005b4436d976df98f7c7356d4c44cf9082eba8" />
 	</machine>
 	<machine name="Armies of Exigo (Germany) (Fr,De) (Disc 2)" id="67066">
 		<category>Games</category>
@@ -12871,10 +12871,10 @@
 		<description>Armored Fist 2 (USA)</description>
 		<disk name="Armored Fist 2 (USA).chd" sha1="9f349cb10afacae6acc839c74ef61e7fd7cc3755" />
 	</machine>
-	<machine name="Armored Fist 2 (USA) (Alt)" id="105929">
+	<machine name="Armored Fist 2 (USA) (Alt)" id="105929" cloneof="Armored Fist 2 (USA)">
 		<category>Games</category>
 		<description>Armored Fist 2 (USA) (Alt)</description>
-		<disk name="Armored Fist 2 (USA) (Alt).chd" sha1="5fac6fb6101c55f164be6b9943fc16559cf38697" />
+		<disk name="Armored Fist 2 (USA) (Alt).delta.chd" sha1="5fac6fb6101c55f164be6b9943fc16559cf38697" />
 	</machine>
 	<machine name="Armored Fist 3 (Europe)" id="54669">
 		<category>Games</category>
@@ -12886,10 +12886,10 @@
 		<description>Armored Fist 3 (Europe) (Rerelease)</description>
 		<disk name="Armored Fist 3 (Europe) (Rerelease).chd" sha1="182594ab41f84e9306d654f9d280ace5be125f45" />
 	</machine>
-	<machine name="Armored Fist 3 (Germany)" id="48228">
+	<machine name="Armored Fist 3 (Germany)" id="48228" cloneof="Armored Fist 3 (Europe)">
 		<category>Games</category>
 		<description>Armored Fist 3 (Germany)</description>
-		<disk name="Armored Fist 3 (Germany).chd" sha1="81f91d86279320d2be13befb3c08dafa077a6728" />
+		<disk name="Armored Fist 3 (Germany).delta.chd" sha1="81f91d86279320d2be13befb3c08dafa077a6728" />
 	</machine>
 	<machine name="Armored Fist 3 (Italy) (Covermount)" id="74365">
 		<category>Games</category>
@@ -13066,10 +13066,10 @@
 		<description>Art Attack: Make It! (UK) (Rerelease)</description>
 		<disk name="Art Attack - Make It! (UK) (Rerelease).chd" sha1="4f10766af4c9a45c2bcc45825d1a366f61706fd7" />
 	</machine>
-	<machine name="Art Attack - Make It! (UK) (Rerelease) (2005-01-31)" id="38749">
+	<machine name="Art Attack - Make It! (UK) (Rerelease) (2005-01-31)" id="38749" cloneof="Art Attack - Make It! (UK) (Rerelease)">
 		<category>Games</category>
 		<description>Art Attack: Make It! (UK) (Rerelease) (2005-01-31)</description>
-		<disk name="Art Attack - Make It! (UK) (Rerelease) (2005-01-31).chd" sha1="e6f1989340c5499a50e9d20cf5c88312300a622d" />
+		<disk name="Art Attack - Make It! (UK) (Rerelease) (2005-01-31).delta.chd" sha1="e6f1989340c5499a50e9d20cf5c88312300a622d" />
 	</machine>
 	<machine name="Art Attack (UK)" id="36646">
 		<category>Games</category>
@@ -13456,10 +13456,10 @@
 		<description>Ascendancy (Europe)</description>
 		<disk name="Ascendancy (Europe).chd" sha1="68b2c05dc30249f6c13a21dcdddcb3bf8f64a2ac" />
 	</machine>
-	<machine name="Ascendancy (USA)" id="107276">
+	<machine name="Ascendancy (USA)" id="107276" cloneof="Ascendancy (Europe)">
 		<category>Games</category>
 		<description>Ascendancy (USA)</description>
-		<disk name="Ascendancy (USA).chd" sha1="eaa1a296f72fb7637e3ce55c30e6c40a661ebf94" />
+		<disk name="Ascendancy (USA).delta.chd" sha1="eaa1a296f72fb7637e3ce55c30e6c40a661ebf94" />
 	</machine>
 	<machine name="ASCII DOS-V Issue - Otanoshimi CD-ROM-V - Vol. 29 - May 1998 (Japan)" id="118805">
 		<category>Coverdiscs</category>
@@ -13491,10 +13491,10 @@
 		<description>Asheron's Call: Dark Majesty (USA)</description>
 		<disk name="Asheron's Call - Dark Majesty (USA).chd" sha1="177be49b98d1593f538b4c68449822ddb675abcf" />
 	</machine>
-	<machine name="Asheron's Call (Europe)" id="81545">
+	<machine name="Asheron's Call (Europe)" id="81545" cloneof="Asheron's Call (USA)">
 		<category>Games</category>
 		<description>Asheron's Call (Europe)</description>
-		<disk name="Asheron's Call (Europe).chd" sha1="72c345d552be110f39f068cd9a0dd3e21dd075a9" />
+		<disk name="Asheron's Call (Europe).delta.chd" sha1="72c345d552be110f39f068cd9a0dd3e21dd075a9" />
 	</machine>
 	<machine name="Asheron's Call (USA)" id="16551">
 		<category>Games</category>
@@ -13551,10 +13551,10 @@
 		<description>Assassin 2015 (Japan)</description>
 		<disk name="Assassin 2015 (Japan).chd" sha1="799146aabc4f6e768f556d992671e81ac1df9989" />
 	</machine>
-	<machine name="Assassin 2015 (USA)" id="9847">
+	<machine name="Assassin 2015 (USA)" id="9847" cloneof="Assassin 2015 (Europe)">
 		<category>Games</category>
 		<description>Assassin 2015 (USA)</description>
-		<disk name="Assassin 2015 (USA).chd" sha1="805c36a5f842c35ef96ef7d9669501095d5bf637" />
+		<disk name="Assassin 2015 (USA).delta.chd" sha1="805c36a5f842c35ef96ef7d9669501095d5bf637" />
 	</machine>
 	<machine name="Assassin Ann (Japan)" id="102981">
 		<category>Games</category>
@@ -13896,10 +13896,10 @@
 		<description>Astebreed (Japan) (Trial C82)</description>
 		<disk name="Astebreed (Japan) (Trial C82).chd" sha1="5346a4114cf18aa4ed38d6adc8a2edc52e3e8e8e" />
 	</machine>
-	<machine name="Astebreed (Japan) (Trial C82) (Alt)" id="125583">
+	<machine name="Astebreed (Japan) (Trial C82) (Alt)" id="125583" cloneof="Astebreed (Japan) (Trial C82)">
 		<category>Demos</category>
 		<description>Astebreed (Japan) (Trial C82) (Alt)</description>
-		<disk name="Astebreed (Japan) (Trial C82) (Alt).chd" sha1="de3813bb2419fcaa7705e4c937628cf1a462435c" />
+		<disk name="Astebreed (Japan) (Trial C82) (Alt).delta.chd" sha1="de3813bb2419fcaa7705e4c937628cf1a462435c" />
 	</machine>
 	<machine name="Astebreed (Japan) (Trial C84)" id="122835">
 		<category>Demos</category>
@@ -13936,10 +13936,10 @@
 		<description>Astérix: Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt)</description>
 		<disk name="Asterix - Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt).chd" sha1="dda36a6f5ab2a4ee2463b1bb29a6a43081324e19" />
 	</machine>
-	<machine name="Asterix - Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt) (Alt)" id="87679">
+	<machine name="Asterix - Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt) (Alt)" id="87679" cloneof="Asterix - Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt)">
 		<category>Games</category>
 		<description>Astérix: Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt) (Alt)</description>
-		<disk name="Asterix - Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt) (Alt).chd" sha1="a723896dc93035bdc60bbbd0b5412a1d88184193" />
+		<disk name="Asterix - Mega Madness (Mini Game) (Europe) (En,Fr,De,Es,It,Nl,Pt) (Alt).delta.chd" sha1="a723896dc93035bdc60bbbd0b5412a1d88184193" />
 	</machine>
 	<machine name="Asterix - Mega Szalenstwo (Poland)" id="23706">
 		<category>Games</category>
@@ -13956,10 +13956,10 @@
 		<description>Astérix: The Gallic War (Europe)</description>
 		<disk name="Asterix - The Gallic War (Europe).chd" sha1="25aebf71f52e0526370813d8d89750133d996f15" />
 	</machine>
-	<machine name="Asterix &amp; Obelix - Contra Cesar (Portugal) (Covermount)" id="109199">
+	<machine name="Asterix &amp; Obelix - Contra Cesar (Portugal) (Covermount)" id="109199" cloneof="Asterix &amp; Obelix - Take on Caesar (Portugal)">
 		<category>Games</category>
 		<description>Asterix &amp; Obelix: Contra Cesar (Portugal) (Covermount)</description>
-		<disk name="Asterix &amp; Obelix - Contra Cesar (Portugal) (Covermount).chd" sha1="e2568f4589cdd6c98a8337da99153b5ef21d2ea4" />
+		<disk name="Asterix &amp; Obelix - Contra Cesar (Portugal) (Covermount).delta.chd" sha1="e2568f4589cdd6c98a8337da99153b5ef21d2ea4" />
 	</machine>
 	<machine name="Asterix &amp; Obelix - Take on Caesar (Portugal)" id="121532">
 		<category>Games</category>
@@ -14031,20 +14031,20 @@
 		<description>Asterix i Obelix kontra Cezar (Poland)</description>
 		<disk name="Asterix i Obelix kontra Cezar (Poland).chd" sha1="607fa24b29e3b6baf36850e710ba6953d67e8a07" />
 	</machine>
-	<machine name="Asteroids (Australia)" id="128979">
+	<machine name="Asteroids (Australia)" id="128979" cloneof="Asteroids (USA) (Rerelease) (1999-09-29)">
 		<category>Games</category>
 		<description>Asteroids (Australia)</description>
-		<disk name="Asteroids (Australia).chd" sha1="58beefed74217f169ab0ba6252e62e690a1b7f5b" />
+		<disk name="Asteroids (Australia).delta.chd" sha1="58beefed74217f169ab0ba6252e62e690a1b7f5b" />
 	</machine>
 	<machine name="Asteroids (Europe)" id="85663">
 		<category>Games</category>
 		<description>Asteroids (Europe)</description>
 		<disk name="Asteroids (Europe).chd" sha1="80a21757f3a4324408a8cc62d47f702a1b122baa" />
 	</machine>
-	<machine name="Asteroids (Germany)" id="47057">
+	<machine name="Asteroids (Germany)" id="47057" cloneof="Asteroids (Europe)">
 		<category>Games</category>
 		<description>Asteroids (Germany)</description>
-		<disk name="Asteroids (Germany).chd" sha1="e765855851c6209cc3588f898b2e0d344115bf28" />
+		<disk name="Asteroids (Germany).delta.chd" sha1="e765855851c6209cc3588f898b2e0d344115bf28" />
 	</machine>
 	<machine name="Asteroids (USA)" id="30212">
 		<category>Games</category>
@@ -14066,10 +14066,10 @@
 		<description>Asteroids (USA) (Rerelease) (1999-09-29)</description>
 		<disk name="Asteroids (USA) (Rerelease) (1999-09-29).chd" sha1="f3e6959635dd2cbafd34b23f134d0a5959b13666" />
 	</machine>
-	<machine name="Asteroids (USA) (Rerelease) (1999-09-29) (Alt)" id="122140">
+	<machine name="Asteroids (USA) (Rerelease) (1999-09-29) (Alt)" id="122140" cloneof="Asteroids (USA) (Rerelease) (1999-09-29)">
 		<category>Games</category>
 		<description>Asteroids (USA) (Rerelease) (1999-09-29) (Alt)</description>
-		<disk name="Asteroids (USA) (Rerelease) (1999-09-29) (Alt).chd" sha1="85cc52de73ecbdbb5b21e72ad6362cafc26c42b1" />
+		<disk name="Asteroids (USA) (Rerelease) (1999-09-29) (Alt).delta.chd" sha1="85cc52de73ecbdbb5b21e72ad6362cafc26c42b1" />
 	</machine>
 	<machine name="Asteroids (USA) (Rerelease) (2000-09-11)" id="117757">
 		<category>Games</category>
@@ -14146,10 +14146,10 @@
 		<description>Atari: 80 Classic Games in One! (Europe)</description>
 		<disk name="Atari - 80 Classic Games in One! (Europe).chd" sha1="92d43b53260da5fbb0cb4099480ede5e81e25ac4" />
 	</machine>
-	<machine name="Atari - 80 Classic Games in One! (USA) (Alt)" id="60402">
+	<machine name="Atari - 80 Classic Games in One! (USA) (Alt)" id="60402" cloneof="Atari - 80 Classic Games in One! (USA, Canada)">
 		<category>Games</category>
 		<description>Atari: 80 Classic Games in One! (USA) (Alt)</description>
-		<disk name="Atari - 80 Classic Games in One! (USA) (Alt).chd" sha1="4943d97db1247f3841ca16f99138fb2853c32bcf" />
+		<disk name="Atari - 80 Classic Games in One! (USA) (Alt).delta.chd" sha1="4943d97db1247f3841ca16f99138fb2853c32bcf" />
 	</machine>
 	<machine name="Atari - 80 Classic Games in One! (USA, Canada)" id="46629">
 		<category>Games</category>
@@ -14176,15 +14176,15 @@
 		<description>Atari Anniversary Edition (USA)</description>
 		<disk name="Atari Anniversary Edition (USA).chd" sha1="3cbade37a476b9e669bc335bd10f8d0feac8ab96" />
 	</machine>
-	<machine name="Atari Anniversary Edition (USA) (Alt 2)" id="68511">
+	<machine name="Atari Anniversary Edition (USA) (Alt 2)" id="68511" cloneof="Atari Anniversary Edition (USA)">
 		<category>Games</category>
 		<description>Atari Anniversary Edition (USA) (Alt 2)</description>
-		<disk name="Atari Anniversary Edition (USA) (Alt 2).chd" sha1="5e4bdb03de30da0dedad9087319b0634fc057b13" />
+		<disk name="Atari Anniversary Edition (USA) (Alt 2).delta.chd" sha1="5e4bdb03de30da0dedad9087319b0634fc057b13" />
 	</machine>
-	<machine name="Atari Anniversary Edition (USA) (Alt)" id="43046">
+	<machine name="Atari Anniversary Edition (USA) (Alt)" id="43046" cloneof="Atari Anniversary Edition (USA)">
 		<category>Games</category>
 		<description>Atari Anniversary Edition (USA) (Alt)</description>
-		<disk name="Atari Anniversary Edition (USA) (Alt).chd" sha1="a9a0ab79d66b78a127010bfb7d65b68e4d30e74b" />
+		<disk name="Atari Anniversary Edition (USA) (Alt).delta.chd" sha1="a9a0ab79d66b78a127010bfb7d65b68e4d30e74b" />
 	</machine>
 	<machine name="Atari Arcade Hits 1 (Europe)" id="83784">
 		<category>Games</category>
@@ -14396,20 +14396,20 @@
 		<description>Atlantis: The Lost Tales (Europe) (Disc 1) (Rerelease)</description>
 		<disk name="Atlantis - The Lost Tales (Europe) (Disc 1) (Rerelease).chd" sha1="a18f5fd0349a885bcaa42b6750a24f8e653c42ad" />
 	</machine>
-	<machine name="Atlantis - The Lost Tales (Europe) (Disc 2) (Rerelease)" id="18325">
+	<machine name="Atlantis - The Lost Tales (Europe) (Disc 2) (Rerelease)" id="18325" cloneof="Atlantis - The Lost Tales (USA, Europe) (Disc 2)">
 		<category>Games</category>
 		<description>Atlantis: The Lost Tales (Europe) (Disc 2) (Rerelease)</description>
-		<disk name="Atlantis - The Lost Tales (Europe) (Disc 2) (Rerelease).chd" sha1="146d167314fdb74afd0314a87b15387ac575129c" />
+		<disk name="Atlantis - The Lost Tales (Europe) (Disc 2) (Rerelease).delta.chd" sha1="146d167314fdb74afd0314a87b15387ac575129c" />
 	</machine>
-	<machine name="Atlantis - The Lost Tales (Europe) (Disc 3) (Rerelease)" id="18326">
+	<machine name="Atlantis - The Lost Tales (Europe) (Disc 3) (Rerelease)" id="18326" cloneof="Atlantis - The Lost Tales (USA, Europe) (Disc 3)">
 		<category>Games</category>
 		<description>Atlantis: The Lost Tales (Europe) (Disc 3) (Rerelease)</description>
-		<disk name="Atlantis - The Lost Tales (Europe) (Disc 3) (Rerelease).chd" sha1="56cb6d44eaeaaed48412743999d92f0d2417daa5" />
+		<disk name="Atlantis - The Lost Tales (Europe) (Disc 3) (Rerelease).delta.chd" sha1="56cb6d44eaeaaed48412743999d92f0d2417daa5" />
 	</machine>
-	<machine name="Atlantis - The Lost Tales (Europe) (Disc 4) (Rerelease)" id="18327">
+	<machine name="Atlantis - The Lost Tales (Europe) (Disc 4) (Rerelease)" id="18327" cloneof="Atlantis - The Lost Tales (USA, Europe) (Disc 4)">
 		<category>Games</category>
 		<description>Atlantis: The Lost Tales (Europe) (Disc 4) (Rerelease)</description>
-		<disk name="Atlantis - The Lost Tales (Europe) (Disc 4) (Rerelease).chd" sha1="e8a51be66b056dce27c64b426562e793437beced" />
+		<disk name="Atlantis - The Lost Tales (Europe) (Disc 4) (Rerelease).delta.chd" sha1="e8a51be66b056dce27c64b426562e793437beced" />
 	</machine>
 	<machine name="Atlantis - The Lost Tales (Europe) (En,Ja,Fr,De,Es,It,Nl,Sv) (Side B)" id="104368">
 		<category>Games</category>
@@ -14491,15 +14491,15 @@
 		<description>Atlantis 3: Xinshijie (China) (En,Zh) (Disc 1)</description>
 		<disk name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 1).chd" sha1="73b1a76951d171cdd7e4b7c94f3f6f82ac524107" />
 	</machine>
-	<machine name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 2)" id="86957">
+	<machine name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 2)" id="86957" cloneof="Atlantis III - The New World (Europe) (Disc 2)">
 		<category>Games</category>
 		<description>Atlantis 3: Xinshijie (China) (En,Zh) (Disc 2)</description>
-		<disk name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 2).chd" sha1="101c4d6769fa2f25abfa00cf628836a722f0ea6c" />
+		<disk name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 2).delta.chd" sha1="101c4d6769fa2f25abfa00cf628836a722f0ea6c" />
 	</machine>
-	<machine name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 3)" id="86958">
+	<machine name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 3)" id="86958" cloneof="Atlantis III - The New World (Europe) (Disc 3)">
 		<category>Games</category>
 		<description>Atlantis 3: Xinshijie (China) (En,Zh) (Disc 3)</description>
-		<disk name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 3).chd" sha1="ef7f948ab0f672a173d9aaa8ec5aab9afb4472fa" />
+		<disk name="Atlantis 3 - Xinshijie (China) (En,Zh) (Disc 3).delta.chd" sha1="ef7f948ab0f672a173d9aaa8ec5aab9afb4472fa" />
 	</machine>
 	<machine name="Atlantis Evolution (Europe) (Disc 1)" id="111784">
 		<category>Games</category>
@@ -14576,15 +14576,15 @@
 		<description>Atlantis Evolution (USA) (Disc 2)</description>
 		<disk name="Atlantis Evolution (USA) (Disc 2).chd" sha1="02019cfe8ce61e62a25131ee0052488064fe2318" />
 	</machine>
-	<machine name="Atlantis Evolution (USA) (Disc 3)" id="125867">
+	<machine name="Atlantis Evolution (USA) (Disc 3)" id="125867" cloneof="Atlantis Evolution (Europe) (Disc 3)">
 		<category>Games</category>
 		<description>Atlantis Evolution (USA) (Disc 3)</description>
-		<disk name="Atlantis Evolution (USA) (Disc 3).chd" sha1="d74c32f615c2558acc39fb45888e31424936ee27" />
+		<disk name="Atlantis Evolution (USA) (Disc 3).delta.chd" sha1="d74c32f615c2558acc39fb45888e31424936ee27" />
 	</machine>
-	<machine name="Atlantis Evolution (USA) (Disc 4)" id="125868">
+	<machine name="Atlantis Evolution (USA) (Disc 4)" id="125868" cloneof="Atlantis Evolution (Europe) (Disc 4)">
 		<category>Games</category>
 		<description>Atlantis Evolution (USA) (Disc 4)</description>
-		<disk name="Atlantis Evolution (USA) (Disc 4).chd" sha1="52340fb8da7dac635ddf128519c146f05078e714" />
+		<disk name="Atlantis Evolution (USA) (Disc 4).delta.chd" sha1="52340fb8da7dac635ddf128519c146f05078e714" />
 	</machine>
 	<machine name="Atlantis II - The New World (Netherlands) (Disc 1)" id="97850">
 		<category>Games</category>
@@ -14711,15 +14711,15 @@
 		<description>Atlantis II (Taiwan) (Disc 1) (English CD)</description>
 		<disk name="Atlantis II (Taiwan) (Disc 1) (English CD).chd" sha1="331f30e7034ddf87043bc9ea1180bdcccaaf68b1" />
 	</machine>
-	<machine name="Atlantis II (Taiwan) (En,Zh) (Disc 2)" id="84580">
+	<machine name="Atlantis II (Taiwan) (En,Zh) (Disc 2)" id="84580" cloneof="Atlantis II (Europe) (Disc 2)">
 		<category>Games</category>
 		<description>Atlantis II (Taiwan) (En,Zh) (Disc 2)</description>
-		<disk name="Atlantis II (Taiwan) (En,Zh) (Disc 2).chd" sha1="a282b9564a70350267cbe9c164edfb9ee2c091c7" />
+		<disk name="Atlantis II (Taiwan) (En,Zh) (Disc 2).delta.chd" sha1="a282b9564a70350267cbe9c164edfb9ee2c091c7" />
 	</machine>
-	<machine name="Atlantis II (Taiwan) (En,Zh) (Disc 3)" id="84581">
+	<machine name="Atlantis II (Taiwan) (En,Zh) (Disc 3)" id="84581" cloneof="Atlantis II (Europe) (Disc 3)">
 		<category>Games</category>
 		<description>Atlantis II (Taiwan) (En,Zh) (Disc 3)</description>
-		<disk name="Atlantis II (Taiwan) (En,Zh) (Disc 3).chd" sha1="4088d23c19803f870777c26171c2add2bdd3c19c" />
+		<disk name="Atlantis II (Taiwan) (En,Zh) (Disc 3).delta.chd" sha1="4088d23c19803f870777c26171c2add2bdd3c19c" />
 	</machine>
 	<machine name="Atlantis II (Taiwan) (En,Zh) (Disc 4)" id="84582">
 		<category>Games</category>
@@ -14736,45 +14736,45 @@
 		<description>Atlantis III: Il Nuovo Mondo (Italy) (Disc 1) (Rerelease)</description>
 		<disk name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 1) (Rerelease).chd" sha1="2056efcc936f99a4d449401afbd845caf6aa182c" />
 	</machine>
-	<machine name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 2) (Rerelease)" id="71148">
+	<machine name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 2) (Rerelease)" id="71148" cloneof="Atlantis III - The New World (Europe) (Disc 2)">
 		<category>Games</category>
 		<description>Atlantis III: Il Nuovo Mondo (Italy) (Disc 2) (Rerelease)</description>
-		<disk name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 2) (Rerelease).chd" sha1="e83e2c8e7a598a3750cadd8551221e61fe5df406" />
+		<disk name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 2) (Rerelease).delta.chd" sha1="e83e2c8e7a598a3750cadd8551221e61fe5df406" />
 	</machine>
 	<machine name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 3) (Rerelease)" id="71149">
 		<category>Games</category>
 		<description>Atlantis III: Il Nuovo Mondo (Italy) (Disc 3) (Rerelease)</description>
 		<disk name="Atlantis III - Il Nuovo Mondo (Italy) (Disc 3) (Rerelease).chd" sha1="367665eece6964a388b01b8a3bfd5deb14dde9be" />
 	</machine>
-	<machine name="Atlantis III - Le Nouveau Monde (France) (Disc 1)" id="22042">
+	<machine name="Atlantis III - Le Nouveau Monde (France) (Disc 1)" id="22042" cloneof="Atlantis III - The New World (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Atlantis III: Le Nouveau Monde (France) (Disc 1)</description>
-		<disk name="Atlantis III - Le Nouveau Monde (France) (Disc 1).chd" sha1="4d570e5c7b4c1bad4a2bab1db2a26be873c83ffc" />
+		<disk name="Atlantis III - Le Nouveau Monde (France) (Disc 1).delta.chd" sha1="4d570e5c7b4c1bad4a2bab1db2a26be873c83ffc" />
 	</machine>
-	<machine name="Atlantis III - Le Nouveau Monde (France) (Disc 2)" id="22043">
+	<machine name="Atlantis III - Le Nouveau Monde (France) (Disc 2)" id="22043" cloneof="Atlantis III - The New World (Europe) (Disc 2)">
 		<category>Games</category>
 		<description>Atlantis III: Le Nouveau Monde (France) (Disc 2)</description>
-		<disk name="Atlantis III - Le Nouveau Monde (France) (Disc 2).chd" sha1="da532733da5c08aaa044bd244c2d493992a257ae" />
+		<disk name="Atlantis III - Le Nouveau Monde (France) (Disc 2).delta.chd" sha1="da532733da5c08aaa044bd244c2d493992a257ae" />
 	</machine>
 	<machine name="Atlantis III - Le Nouveau Monde (France) (Disc 3)" id="22044">
 		<category>Games</category>
 		<description>Atlantis III: Le Nouveau Monde (France) (Disc 3)</description>
 		<disk name="Atlantis III - Le Nouveau Monde (France) (Disc 3).chd" sha1="46ee92e3b413683cf877c3d4361ff9b5bb2e724c" />
 	</machine>
-	<machine name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 1)" id="86959">
+	<machine name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 1)" id="86959" cloneof="Atlantis III - The New World (Europe) (Disc 1)">
 		<category>Games</category>
 		<description>Atlantis III: Shiluo De Diguo (Taiwan) (Disc 1)</description>
-		<disk name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 1).chd" sha1="f8620f9f1f254ea71ba5bd58ba8d4dab6441eb1d" />
+		<disk name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 1).delta.chd" sha1="f8620f9f1f254ea71ba5bd58ba8d4dab6441eb1d" />
 	</machine>
-	<machine name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 2)" id="86960">
+	<machine name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 2)" id="86960" cloneof="Atlantis III - The New World (Europe) (Disc 2)">
 		<category>Games</category>
 		<description>Atlantis III: Shiluo De Diguo (Taiwan) (Disc 2)</description>
-		<disk name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 2).chd" sha1="95cc42932b3acd91c4e3fb8b09dc650312e0d3ae" />
+		<disk name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 2).delta.chd" sha1="95cc42932b3acd91c4e3fb8b09dc650312e0d3ae" />
 	</machine>
-	<machine name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 3)" id="86961">
+	<machine name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 3)" id="86961" cloneof="Atlantis III - The New World (Europe) (Disc 3)">
 		<category>Games</category>
 		<description>Atlantis III: Shiluo De Diguo (Taiwan) (Disc 3)</description>
-		<disk name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 3).chd" sha1="39a948f4085a660dbf952bf6bf37d5c00caa8f8d" />
+		<disk name="Atlantis III - Shiluo De Diguo (Taiwan) (Disc 3).delta.chd" sha1="39a948f4085a660dbf952bf6bf37d5c00caa8f8d" />
 	</machine>
 	<machine name="Atlantis III - The New World (Europe) (Disc 1)" id="71007">
 		<category>Games</category>
@@ -14966,15 +14966,15 @@
 		<description>ATV Rally (USA) (Rerelease) (2000-10-23)</description>
 		<disk name="ATV Rally (USA) (Rerelease) (2000-10-23).chd" sha1="17237d26bca15e7ecafb59076871c2938d38d62d" />
 	</machine>
-	<machine name="ATV Rally (USA) (Rerelease) (Alt 2)" id="101228">
+	<machine name="ATV Rally (USA) (Rerelease) (Alt 2)" id="101228" cloneof="ATV Rally (USA) (Rerelease)">
 		<category>Games</category>
 		<description>ATV Rally (USA) (Rerelease) (Alt 2)</description>
-		<disk name="ATV Rally (USA) (Rerelease) (Alt 2).chd" sha1="5dc16c67ff4ec971930584e2ce7df8e2329a0690" />
+		<disk name="ATV Rally (USA) (Rerelease) (Alt 2).delta.chd" sha1="5dc16c67ff4ec971930584e2ce7df8e2329a0690" />
 	</machine>
-	<machine name="ATV Rally (USA) (Rerelease) (Alt)" id="58506">
+	<machine name="ATV Rally (USA) (Rerelease) (Alt)" id="58506" cloneof="ATV Rally (USA) (Rerelease)">
 		<category>Games</category>
 		<description>ATV Rally (USA) (Rerelease) (Alt)</description>
-		<disk name="ATV Rally (USA) (Rerelease) (Alt).chd" sha1="34793e470116d787172d7700aa829b208e047307" />
+		<disk name="ATV Rally (USA) (Rerelease) (Alt).delta.chd" sha1="34793e470116d787172d7700aa829b208e047307" />
 	</machine>
 	<machine name="A-TYPE - Ayumi Hamasaki Touch Typing Software (Japan)" id="89993">
 		<category>Educational</category>
@@ -15011,20 +15011,20 @@
 		<description>Augustus: W Służbie Cezara (Poland)</description>
 		<disk name="Augustus - W Sluzbie Cezara (Poland).chd" sha1="c073a0a0364af3c1343214c8cc663c741bf39e44" />
 	</machine>
-	<machine name="Aura - Fate of the Ages (Europe) (Disc 1)" id="122340">
+	<machine name="Aura - Fate of the Ages (Europe) (Disc 1)" id="122340" cloneof="Aura - Fate of the Ages (USA, Canada) (Disc 1)">
 		<category>Games</category>
 		<description>Aura: Fate of the Ages (Europe) (Disc 1)</description>
-		<disk name="Aura - Fate of the Ages (Europe) (Disc 1).chd" sha1="9d883e4c324ef6f8d0d71e0f1d5f757d9c8a02a7" />
+		<disk name="Aura - Fate of the Ages (Europe) (Disc 1).delta.chd" sha1="9d883e4c324ef6f8d0d71e0f1d5f757d9c8a02a7" />
 	</machine>
-	<machine name="Aura - Fate of the Ages (Europe) (Disc 2)" id="122341">
+	<machine name="Aura - Fate of the Ages (Europe) (Disc 2)" id="122341" cloneof="Aura - Fate of the Ages (USA, Canada) (Disc 2)">
 		<category>Games</category>
 		<description>Aura: Fate of the Ages (Europe) (Disc 2)</description>
-		<disk name="Aura - Fate of the Ages (Europe) (Disc 2).chd" sha1="aa47ed362ec498837355235951cd12142b41142d" />
+		<disk name="Aura - Fate of the Ages (Europe) (Disc 2).delta.chd" sha1="aa47ed362ec498837355235951cd12142b41142d" />
 	</machine>
-	<machine name="Aura - Fate of the Ages (Europe) (Disc 3)" id="122342">
+	<machine name="Aura - Fate of the Ages (Europe) (Disc 3)" id="122342" cloneof="Aura - Fate of the Ages (USA, Canada) (Disc 3)">
 		<category>Games</category>
 		<description>Aura: Fate of the Ages (Europe) (Disc 3)</description>
-		<disk name="Aura - Fate of the Ages (Europe) (Disc 3).chd" sha1="99f946f807e2e7c9d2b0ead61e0a32c00b5fc1e7" />
+		<disk name="Aura - Fate of the Ages (Europe) (Disc 3).delta.chd" sha1="99f946f807e2e7c9d2b0ead61e0a32c00b5fc1e7" />
 	</machine>
 	<machine name="Aura - Fate of the Ages (Russia) (Disc 2)" id="112543">
 		<category>Games</category>
@@ -15511,15 +15511,15 @@
 		<description>Axelerator (Europe)</description>
 		<disk name="Axelerator (Europe).chd" sha1="42c76d7d2119527bc75b379f80597de3affe7a39" />
 	</machine>
-	<machine name="Axelerator (Europe) (Alt)" id="110704">
+	<machine name="Axelerator (Europe) (Alt)" id="110704" cloneof="Axelerator (Europe)">
 		<category>Games</category>
 		<description>Axelerator (Europe) (Alt)</description>
-		<disk name="Axelerator (Europe) (Alt).chd" sha1="c9a07020c9c3fd613a1b81f430558d545f27e316" />
+		<disk name="Axelerator (Europe) (Alt).delta.chd" sha1="c9a07020c9c3fd613a1b81f430558d545f27e316" />
 	</machine>
-	<machine name="Axelerator (Netherlands)" id="32006">
+	<machine name="Axelerator (Netherlands)" id="32006" cloneof="Axelerator (Europe)">
 		<category>Games</category>
 		<description>Axelerator (Netherlands)</description>
-		<disk name="Axelerator (Netherlands).chd" sha1="a7c9de28e9426ee3783edb5d65f97e3cd76712ff" />
+		<disk name="Axelerator (Netherlands).delta.chd" sha1="a7c9de28e9426ee3783edb5d65f97e3cd76712ff" />
 	</machine>
 	<machine name="Axiom Verge (USA) (En,Ja,Fr,De,Es,It,Pt,Ru)" id="88751">
 		<category>Games</category>
@@ -15541,10 +15541,10 @@
 		<description>Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2)</description>
 		<disk name="Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2).chd" sha1="5b4cf16b4b848801b8931e63c748236f968f986c" />
 	</machine>
-	<machine name="Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2) (Rerelease)" id="43831">
+	<machine name="Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2) (Rerelease)" id="43831" cloneof="Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2)">
 		<category>Games</category>
 		<description>Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2) (Rerelease)</description>
-		<disk name="Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2) (Rerelease).chd" sha1="af8937d49a60d4f33992be7d4bacd53cdbd140d8" />
+		<disk name="Axis &amp; Allies (Europe) (En,Fr,De,Es,It) (Disc 2) (Rerelease).delta.chd" sha1="af8937d49a60d4f33992be7d4bacd53cdbd140d8" />
 	</machine>
 	<machine name="Axis &amp; Allies (USA)" id="124272">
 		<category>Games</category>
@@ -19771,20 +19771,20 @@
 		<description>Battlestrike: The Road to Berlin (Turkey)</description>
 		<disk name="Battlestrike - The Road to Berlin (Turkey).chd" sha1="2ac53c9c507fc235d7b7feb164278ac781189e77" />
 	</machine>
-	<machine name="Battlezone (Australia)" id="25041">
+	<machine name="Battlezone (Australia)" id="25041" cloneof="Battlezone (USA) (Rerelease)">
 		<category>Games</category>
 		<description>Battlezone (Australia)</description>
-		<disk name="Battlezone (Australia).chd" sha1="4f152640a086d2954dbff500c35edd3d3fccbbdf" />
+		<disk name="Battlezone (Australia).delta.chd" sha1="4f152640a086d2954dbff500c35edd3d3fccbbdf" />
 	</machine>
 	<machine name="Battlezone (China)" id="92937">
 		<category>Games</category>
 		<description>Battlezone (China)</description>
 		<disk name="Battlezone (China).chd" sha1="161377ea8011d4442207a4a960abe572df030d28" />
 	</machine>
-	<machine name="Battlezone (Europe)" id="31973">
+	<machine name="Battlezone (Europe)" id="31973" cloneof="Battlezone (USA)">
 		<category>Games</category>
 		<description>Battlezone (Europe)</description>
-		<disk name="Battlezone (Europe).chd" sha1="9a9476163237f58fe58e57e3ec6e924c8046b822" />
+		<disk name="Battlezone (Europe).delta.chd" sha1="9a9476163237f58fe58e57e3ec6e924c8046b822" />
 	</machine>
 	<machine name="Battlezone (Germany)" id="42646">
 		<category>Games</category>
@@ -19801,15 +19801,15 @@
 		<description>Battlezone (USA)</description>
 		<disk name="Battlezone (USA).chd" sha1="2676573ae5cbdd781281c00b40056551d86447c3" />
 	</machine>
-	<machine name="Battlezone (USA) (Alt 2)" id="77662">
+	<machine name="Battlezone (USA) (Alt 2)" id="77662" cloneof="Battlezone (USA)">
 		<category>Games</category>
 		<description>Battlezone (USA) (Alt 2)</description>
-		<disk name="Battlezone (USA) (Alt 2).chd" sha1="3ebb22b37e8e2e0adb405a8953a9b0b05216d613" />
+		<disk name="Battlezone (USA) (Alt 2).delta.chd" sha1="3ebb22b37e8e2e0adb405a8953a9b0b05216d613" />
 	</machine>
-	<machine name="Battlezone (USA) (Alt)" id="62556">
+	<machine name="Battlezone (USA) (Alt)" id="62556" cloneof="Battlezone (USA)">
 		<category>Games</category>
 		<description>Battlezone (USA) (Alt)</description>
-		<disk name="Battlezone (USA) (Alt).chd" sha1="9e98107eed8a64f79c462cd214c4d1c0a6961046" />
+		<disk name="Battlezone (USA) (Alt).delta.chd" sha1="9e98107eed8a64f79c462cd214c4d1c0a6961046" />
 	</machine>
 	<machine name="Battlezone (USA) (Beta) (1998-02-12)" id="108100">
 		<category>Preproduction</category>
@@ -19831,10 +19831,10 @@
 		<description>Battlezone (USA) (En,Fr,De,Es) (Pocketware)</description>
 		<disk name="Battlezone (USA) (En,Fr,De,Es) (Pocketware).chd" sha1="fc3d5944c1f8cc384b580e4dabd9dff7a7985530" />
 	</machine>
-	<machine name="Battlezone (USA) (Orchid OEM)" id="94579">
+	<machine name="Battlezone (USA) (Orchid OEM)" id="94579" cloneof="Battlezone (USA) (STB OEM)">
 		<category>Games</category>
 		<description>Battlezone (USA) (Orchid OEM)</description>
-		<disk name="Battlezone (USA) (Orchid OEM).chd" sha1="c831dcf771c3e0cfae94343c6c8fdf311bbb52c2" />
+		<disk name="Battlezone (USA) (Orchid OEM).delta.chd" sha1="c831dcf771c3e0cfae94343c6c8fdf311bbb52c2" />
 	</machine>
 	<machine name="Battlezone (USA) (Rerelease)" id="124888">
 		<category>Games</category>
@@ -23485,10 +23485,10 @@
 		<description>BGamer 178 (Portugal)</description>
 		<disk name="BGamer 178 (Portugal).chd" sha1="069051e29e0220e2573550684e754cdbab3ea8b6" />
 	</machine>
-	<machine name="BGamer 179 (Portugal)" id="92134">
+	<machine name="BGamer 179 (Portugal)" id="92134" cloneof="Alan Wake (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru)">
 		<category>Coverdiscs</category>
 		<description>BGamer 179 (Portugal)</description>
-		<disk name="BGamer 179 (Portugal).chd" sha1="3bb27e9e524d1d03f30c8309169e2077e07fdf7e" />
+		<disk name="BGamer 179 (Portugal).delta.chd" sha1="3bb27e9e524d1d03f30c8309169e2077e07fdf7e" />
 	</machine>
 	<machine name="BGamer 180 (Portugal)" id="92135">
 		<category>Coverdiscs</category>
@@ -35121,10 +35121,10 @@
 		<description>CD-Action 07/2016 (257) (Poland) (En,Fr,De,Es,It,Pl,Ru) (Disc 1)</description>
 		<disk name="CD-Action 07-2016 (257) (Poland) (En,Fr,De,Es,It,Pl,Ru) (Disc 1).chd" sha1="2d867c9ac7cc6427588a2e492b3e64d0b241533c" />
 	</machine>
-	<machine name="CD-Action 07-2017 (270) (Poland) (Disc 1)" id="51165">
+	<machine name="CD-Action 07-2017 (270) (Poland) (Disc 1)" id="51165" cloneof="Assassin's Creed - Revelations (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl)">
 		<category>Coverdiscs</category>
 		<description>CD-Action 07/2017 (270) (Poland) (Disc 1)</description>
-		<disk name="CD-Action 07-2017 (270) (Poland) (Disc 1).chd" sha1="ea3f6df9b55c1261c53eee8d1f649c9b3221d602" />
+		<disk name="CD-Action 07-2017 (270) (Poland) (Disc 1).delta.chd" sha1="ea3f6df9b55c1261c53eee8d1f649c9b3221d602" />
 	</machine>
 	<machine name="CD-Action 07-2017 (270) (Poland) (Disc 2)" id="51166">
 		<category>Coverdiscs</category>
@@ -40815,10 +40815,10 @@
 		<description>ClueFinders, The: 4th Grade Adventures: The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28)</description>
 		<disk name="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28).chd" sha1="2ae801a84c4d19282c7ce679698dacb554092203" />
 	</machine>
-	<machine name="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28) (Alt)" id="102357">
+	<machine name="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28) (Alt)" id="102357" cloneof="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28)">
 		<category>Educational</category>
 		<description>ClueFinders, The: 4th Grade Adventures: The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28) (Alt)</description>
-		<disk name="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28) (Alt).chd" sha1="d9d08a0a388e1335726e8129f0c87e9b81e58739" />
+		<disk name="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (1999-05-28) (Alt).delta.chd" sha1="d9d08a0a388e1335726e8129f0c87e9b81e58739" />
 	</machine>
 	<machine name="ClueFinders, The - 4th Grade Adventures - The Puzzle of the Pyramid (USA) (Rerelease) (2000-10-31)" id="127902">
 		<category>Educational</category>
@@ -40845,20 +40845,20 @@
 		<description>ClueFinders, The: 5th Grade Adventures: The Secret of the Living Volcano (USA)</description>
 		<disk name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA).chd" sha1="90209db98b4c3507c554c65d9cdd965093f0e28b" />
 	</machine>
-	<machine name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Alt)" id="102321">
+	<machine name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Alt)" id="102321" cloneof="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA)">
 		<category>Educational</category>
 		<description>ClueFinders, The: 5th Grade Adventures: The Secret of the Living Volcano (USA) (Alt)</description>
-		<disk name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Alt).chd" sha1="fd66654b74887787ae45534061bc6e8da8357875" />
+		<disk name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Alt).delta.chd" sha1="fd66654b74887787ae45534061bc6e8da8357875" />
 	</machine>
 	<machine name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13)" id="94966">
 		<category>Educational</category>
 		<description>ClueFinders, The: 5th Grade Adventures: The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13)</description>
 		<disk name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13).chd" sha1="768f3128845d86e8ffed6bfc8cb1a07fc101e0bd" />
 	</machine>
-	<machine name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13) (Alt)" id="121149">
+	<machine name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13) (Alt)" id="121149" cloneof="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13)">
 		<category>Educational</category>
 		<description>ClueFinders, The: 5th Grade Adventures: The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13) (Alt)</description>
-		<disk name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13) (Alt).chd" sha1="dd5ac0f8d551bc7756000ae6b8473b90315f5a03" />
+		<disk name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2001-09-13) (Alt).delta.chd" sha1="dd5ac0f8d551bc7756000ae6b8473b90315f5a03" />
 	</machine>
 	<machine name="ClueFinders, The - 5th Grade Adventures - The Secret of the Living Volcano (USA) (Rerelease) (2002-09-03)" id="80585">
 		<category>Educational</category>
@@ -44625,10 +44625,10 @@
 		<description>Computer Bild Spiele 10/2015 (Germany) (Silber-DVD)</description>
 		<disk name="Computer Bild Spiele 10-2015 (Germany) (Silber-DVD).chd" sha1="88bbc3020e422f4d98d72ef4c6447bda7cc3b5e4" />
 	</machine>
-	<machine name="Computer Bild Spiele 10-2016 (Germany) (Gold-DVD) (Covermount)" id="97859">
+	<machine name="Computer Bild Spiele 10-2016 (Germany) (Gold-DVD) (Covermount)" id="97859" cloneof="Assassin's Creed - Revelations (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl)">
 		<category>Coverdiscs</category>
 		<description>Computer Bild Spiele 10/2016 (Germany) (Gold-DVD) (Covermount)</description>
-		<disk name="Computer Bild Spiele 10-2016 (Germany) (Gold-DVD) (Covermount).chd" sha1="e9bac4931dc973d7468e5dfef42b0c89fbe43968" />
+		<disk name="Computer Bild Spiele 10-2016 (Germany) (Gold-DVD) (Covermount).delta.chd" sha1="e9bac4931dc973d7468e5dfef42b0c89fbe43968" />
 	</machine>
 	<machine name="Computer Bild Spiele 10-2016 (Germany) (Silber-DVD)" id="97861">
 		<category>Coverdiscs</category>
@@ -45200,15 +45200,15 @@
 		<description>Computer Bild Spiele 2/2016 (Germany) (Silber-DVD)</description>
 		<disk name="Computer Bild Spiele 2-2016 (Germany) (Silber-DVD).chd" sha1="70201818b069d35fbedd2e2a8a9d6840c81ddb0d" />
 	</machine>
-	<machine name="Computer Bild Spiele 2-2017 (Germany) (Disc 1) (Gold-DVD)" id="98020">
+	<machine name="Computer Bild Spiele 2-2017 (Germany) (Disc 1) (Gold-DVD)" id="98020" cloneof="Assassin's Creed III (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Pl) (Disc 1)">
 		<category>Coverdiscs</category>
 		<description>Computer Bild Spiele 2/2017 (Germany) (Disc 1) (Gold-DVD)</description>
-		<disk name="Computer Bild Spiele 2-2017 (Germany) (Disc 1) (Gold-DVD).chd" sha1="2abbd4c83f0b3633708d7aed56a6bfd127d37d18" />
+		<disk name="Computer Bild Spiele 2-2017 (Germany) (Disc 1) (Gold-DVD).delta.chd" sha1="2abbd4c83f0b3633708d7aed56a6bfd127d37d18" />
 	</machine>
-	<machine name="Computer Bild Spiele 2-2017 (Germany) (Disc 2)" id="98021">
+	<machine name="Computer Bild Spiele 2-2017 (Germany) (Disc 2)" id="98021" cloneof="Assassin's Creed III (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Pl) (Disc 2)">
 		<category>Coverdiscs</category>
 		<description>Computer Bild Spiele 2/2017 (Germany) (Disc 2)</description>
-		<disk name="Computer Bild Spiele 2-2017 (Germany) (Disc 2).chd" sha1="0c4045f32993d0320196b46b106b15bb6b306639" />
+		<disk name="Computer Bild Spiele 2-2017 (Germany) (Disc 2).delta.chd" sha1="0c4045f32993d0320196b46b106b15bb6b306639" />
 	</machine>
 	<machine name="Computer Bild Spiele 2-2018 (Germany) (Disc 1)" id="99218">
 		<category>Coverdiscs</category>
@@ -45350,20 +45350,20 @@
 		<description>Computer Bild Spiele 3/2016 (Germany) (Silber-DVD)</description>
 		<disk name="Computer Bild Spiele 3-2016 (Germany) (Silber-DVD).chd" sha1="ff31c48466f897159fc93e0ddf66d77f158d2522" />
 	</machine>
-	<machine name="Computer Bild Spiele 3-2017 (Germany) (Disc 1)" id="98022">
+	<machine name="Computer Bild Spiele 3-2017 (Germany) (Disc 1)" id="98022" cloneof="Assassin's Creed IV - Black Flag (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Cs,Hu,Ar) (Disc 1)">
 		<category>Coverdiscs</category>
 		<description>Computer Bild Spiele 3/2017 (Germany) (Disc 1)</description>
-		<disk name="Computer Bild Spiele 3-2017 (Germany) (Disc 1).chd" sha1="5314d5512bafdf30cc690bc9d914b5a86e3e44f0" />
+		<disk name="Computer Bild Spiele 3-2017 (Germany) (Disc 1).delta.chd" sha1="5314d5512bafdf30cc690bc9d914b5a86e3e44f0" />
 	</machine>
-	<machine name="Computer Bild Spiele 3-2017 (Germany) (Disc 2)" id="98023">
+	<machine name="Computer Bild Spiele 3-2017 (Germany) (Disc 2)" id="98023" cloneof="Assassin's Creed IV - Black Flag (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Cs,Hu,Ar) (Disc 2)">
 		<category>Coverdiscs</category>
 		<description>Computer Bild Spiele 3/2017 (Germany) (Disc 2)</description>
-		<disk name="Computer Bild Spiele 3-2017 (Germany) (Disc 2).chd" sha1="cfd2c7a0001919d803c27893e958fb35a1142a28" />
+		<disk name="Computer Bild Spiele 3-2017 (Germany) (Disc 2).delta.chd" sha1="cfd2c7a0001919d803c27893e958fb35a1142a28" />
 	</machine>
-	<machine name="Computer Bild Spiele 3-2017 (Germany) (Disc 3)" id="98024">
+	<machine name="Computer Bild Spiele 3-2017 (Germany) (Disc 3)" id="98024" cloneof="Assassin's Creed IV - Black Flag (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Cs,Hu,Ar) (Disc 3)">
 		<category>Coverdiscs</category>
 		<description>Computer Bild Spiele 3/2017 (Germany) (Disc 3)</description>
-		<disk name="Computer Bild Spiele 3-2017 (Germany) (Disc 3).chd" sha1="d55fdd046a2033e12b287cd10d98f42178e6ba70" />
+		<disk name="Computer Bild Spiele 3-2017 (Germany) (Disc 3).delta.chd" sha1="d55fdd046a2033e12b287cd10d98f42178e6ba70" />
 	</machine>
 	<machine name="Computer Bild Spiele 3-2018 (Germany) (Disc 1)" id="99220">
 		<category>Coverdiscs</category>
@@ -63403,10 +63403,10 @@
 		<manufacturer>Capstone</manufacturer>
 		<disk name="Disney's Aladdin in Nasira's Revenge (Israel).chd" sha1="b12f801e909fa2dae6e3bd36524c877fd982e322" />
 	</machine>
-	<machine name="Disney's Aladdin in Nasira's Revenge (UK) (Covermount)" id="80726">
+	<machine name="Disney's Aladdin in Nasira's Revenge (UK) (Covermount)" id="80726" cloneof="Disney's Aladdin in Nasira's Revenge (Europe)">
 		<category>Games</category>
 		<description>Disney's Aladdin in Nasira's Revenge (UK) (Covermount)</description>
-		<disk name="Disney's Aladdin in Nasira's Revenge (UK) (Covermount).chd" sha1="73ad01bd1965f898015db3402d54d33b1f910203" />
+		<disk name="Disney's Aladdin in Nasira's Revenge (UK) (Covermount).delta.chd" sha1="73ad01bd1965f898015db3402d54d33b1f910203" />
 	</machine>
 	<machine name="Disney's Aladdin in Nasira's Revenge (USA)" id="65839">
 		<category>Games</category>
@@ -70087,10 +70087,10 @@
 		<description>Earth 2140 &amp; Bundesliga Manager '97 Gold Edition (Germany)</description>
 		<disk name="Earth 2140 &amp; Bundesliga Manager '97 Gold Edition (Germany).chd" sha1="adf53b357233d51a96fa72ecc620c30293fc6718" />
 	</machine>
-	<machine name="Earth 2140 (Europe)" id="58995">
+	<machine name="Earth 2140 (Europe)" id="58995" cloneof="Earth 2140 (USA)">
 		<category>Games</category>
 		<description>Earth 2140 (Europe)</description>
-		<disk name="Earth 2140 (Europe).chd" sha1="f67c9377c7d4da5795bcc9d437e53177f0125c35" />
+		<disk name="Earth 2140 (Europe).delta.chd" sha1="f67c9377c7d4da5795bcc9d437e53177f0125c35" />
 	</machine>
 	<machine name="Earth 2140 (France) (Rerelease)" id="68519">
 		<category>Games</category>
@@ -70102,10 +70102,10 @@
 		<description>Earth 2140 (Germany) (Rerelease)</description>
 		<disk name="Earth 2140 (Germany) (Rerelease).chd" sha1="adb461929fb07b1c2f9a94157da629ebdf98fd50" />
 	</machine>
-	<machine name="Earth 2140 (Italy) (Covermount)" id="108883">
+	<machine name="Earth 2140 (Italy) (Covermount)" id="108883" cloneof="Earth 2140 (Taiwan)">
 		<category>Games</category>
 		<description>Earth 2140 (Italy) (Covermount)</description>
-		<disk name="Earth 2140 (Italy) (Covermount).chd" sha1="2a51637cb91af8bd31310c91da7bddcece322625" />
+		<disk name="Earth 2140 (Italy) (Covermount).delta.chd" sha1="2a51637cb91af8bd31310c91da7bddcece322625" />
 	</machine>
 	<machine name="Earth 2140 (Spain)" id="29381">
 		<category>Games</category>
@@ -73594,10 +73594,10 @@
 		<description>Enemy Engaged: Apache/Havoc (Europe) (Rerelease)</description>
 		<disk name="Enemy Engaged - Apache-Havoc (Europe) (Rerelease).chd" sha1="9debe2d855a35280ca84c9c977e925a5152db520" />
 	</machine>
-	<machine name="Enemy Engaged - Apache-Havoc (Europe) (Rerelease) (Alt)" id="37796">
+	<machine name="Enemy Engaged - Apache-Havoc (Europe) (Rerelease) (Alt)" id="37796" cloneof="Enemy Engaged - Apache-Havoc (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>Enemy Engaged: Apache/Havoc (Europe) (Rerelease) (Alt)</description>
-		<disk name="Enemy Engaged - Apache-Havoc (Europe) (Rerelease) (Alt).chd" sha1="5acb008ab9ae9c0dfa520ace910151d5fad3ddfe" />
+		<disk name="Enemy Engaged - Apache-Havoc (Europe) (Rerelease) (Alt).delta.chd" sha1="5acb008ab9ae9c0dfa520ace910151d5fad3ddfe" />
 	</machine>
 	<machine name="Enemy Engaged - Apache-Havoc (Germany)" id="47863">
 		<category>Games</category>
@@ -80439,10 +80439,10 @@
 		<description>FIFA Football 2002 (Europe) (En,De,Es,Nl,Pt,Sv)</description>
 		<disk name="FIFA Football 2002 (Europe) (En,De,Es,Nl,Pt,Sv).chd" sha1="2fe82f5c4c9eb6111033153bf048acc349408015" />
 	</machine>
-	<machine name="FIFA Football 2002 (Germany)" id="56696">
+	<machine name="FIFA Football 2002 (Germany)" id="56696" cloneof="FIFA Football 2002 (Europe) (En,De,Es,Nl,Pt,Sv)">
 		<category>Games</category>
 		<description>FIFA Football 2002 (Germany)</description>
-		<disk name="FIFA Football 2002 (Germany).chd" sha1="d02d45e2f6cdd90a0fd026ce69698462ced4a13d" />
+		<disk name="FIFA Football 2002 (Germany).delta.chd" sha1="d02d45e2f6cdd90a0fd026ce69698462ced4a13d" />
 	</machine>
 	<machine name="FIFA Football 2002 (Greece)" id="82849">
 		<category>Games</category>
@@ -80464,10 +80464,10 @@
 		<description>FIFA Football 2002 (Italy)</description>
 		<disk name="FIFA Football 2002 (Italy).chd" sha1="df1bb7783178bc60abc1bd2f2420ce950bf2845b" />
 	</machine>
-	<machine name="FIFA Football 2002 (Portugal)" id="95310">
+	<machine name="FIFA Football 2002 (Portugal)" id="95310" cloneof="FIFA Football 2002 (Europe) (En,De,Es,Nl,Pt,Sv)">
 		<category>Games</category>
 		<description>FIFA Football 2002 (Portugal)</description>
-		<disk name="FIFA Football 2002 (Portugal).chd" sha1="df5e63b34e7fdafe80de7247d8f896675334179c" />
+		<disk name="FIFA Football 2002 (Portugal).delta.chd" sha1="df5e63b34e7fdafe80de7247d8f896675334179c" />
 	</machine>
 	<machine name="FIFA Football 2002 (Scandinavia) (En,De,Es,Nl,Pt,Sv)" id="126604">
 		<category>Games</category>
@@ -80709,10 +80709,10 @@
 		<description>FIFA Soccer 08 (USA)</description>
 		<disk name="FIFA Soccer 08 (USA).chd" sha1="7830db9aee00c2cae734150c66d65b78c68246f6" />
 	</machine>
-	<machine name="FIFA Soccer 2002 (USA) (En,De,Es,Nl,Pt,Sv)" id="76220">
+	<machine name="FIFA Soccer 2002 (USA) (En,De,Es,Nl,Pt,Sv)" id="76220" cloneof="FIFA Football 2002 (Europe) (En,De,Es,Nl,Pt,Sv)">
 		<category>Games</category>
 		<description>FIFA Soccer 2002 (USA) (En,De,Es,Nl,Pt,Sv)</description>
-		<disk name="FIFA Soccer 2002 (USA) (En,De,Es,Nl,Pt,Sv).chd" sha1="ece2b473019a9477138ecb8ac087fed5ac2a3c3c" />
+		<disk name="FIFA Soccer 2002 (USA) (En,De,Es,Nl,Pt,Sv).delta.chd" sha1="ece2b473019a9477138ecb8ac087fed5ac2a3c3c" />
 	</machine>
 	<machine name="FIFA Soccer 2003 (USA) (Disc 1)" id="76522">
 		<category>Games</category>
@@ -83543,10 +83543,10 @@
 		<description>Ford Racing (Europe) (En,Fr,De,It)</description>
 		<disk name="Ford Racing (Europe) (En,Fr,De,It).chd" sha1="5be4e1e66849a82b0661915eea77b0127d77eaa4" />
 	</machine>
-	<machine name="Ford Racing (Europe) (En,Fr,De,It) (Alt)" id="55690">
+	<machine name="Ford Racing (Europe) (En,Fr,De,It) (Alt)" id="55690" cloneof="Ford Racing (Europe) (En,Fr,De,It)">
 		<category>Games</category>
 		<description>Ford Racing (Europe) (En,Fr,De,It) (Alt)</description>
-		<disk name="Ford Racing (Europe) (En,Fr,De,It) (Alt).chd" sha1="5bfa91697449cc578e651e2abc3c6acbf0856e55" />
+		<disk name="Ford Racing (Europe) (En,Fr,De,It) (Alt).delta.chd" sha1="5bfa91697449cc578e651e2abc3c6acbf0856e55" />
 	</machine>
 	<machine name="Ford Racing (USA)" id="70064">
 		<category>Games</category>
@@ -129394,10 +129394,10 @@
 		<description>LEGO BrickMaster: From the LEGO Vaults, Volume Two (USA) (LEGO Star Wars II Video Game Demo / LEGO BrickMaster Builder Bots Game Demo)</description>
 		<disk name="LEGO BrickMaster - From the LEGO Vaults, Volume Two (USA) (LEGO Star Wars II Video Game Demo &amp; LEGO BrickMaster Builder Bots Game Demo).chd" sha1="4156051a8cb8febcecdf36abf4a2de43b5d5d767" />
 	</machine>
-	<machine name="LEGO Chess (Brazil)" id="83582">
+	<machine name="LEGO Chess (Brazil)" id="83582" cloneof="LEGO Schach (Germany)">
 		<category>Games</category>
 		<description>LEGO Chess (Brazil)</description>
-		<disk name="LEGO Chess (Brazil).chd" sha1="6d37e1c85109e0e16b7cbf66dc2d5c72e84b75a4" />
+		<disk name="LEGO Chess (Brazil).delta.chd" sha1="6d37e1c85109e0e16b7cbf66dc2d5c72e84b75a4" />
 	</machine>
 	<machine name="LEGO Chess (UK) (Rerelease) (2003-07-17)" id="52360">
 		<category>Games</category>
@@ -129409,10 +129409,10 @@
 		<description>LEGO Chess (USA)</description>
 		<disk name="LEGO Chess (USA).chd" sha1="c1c459c571c315ca2f0a6b95efb84639d218f8cf" />
 	</machine>
-	<machine name="LEGO Chess (USA) (Rerelease) (1999-02-12)" id="117820">
+	<machine name="LEGO Chess (USA) (Rerelease) (1999-02-12)" id="117820" cloneof="LEGO Schach (Germany)">
 		<category>Games</category>
 		<description>LEGO Chess (USA) (Rerelease) (1999-02-12)</description>
-		<disk name="LEGO Chess (USA) (Rerelease) (1999-02-12).chd" sha1="b9772bfa165c8efe59bc858b27ceb1dd5fff259b" />
+		<disk name="LEGO Chess (USA) (Rerelease) (1999-02-12).delta.chd" sha1="b9772bfa165c8efe59bc858b27ceb1dd5fff259b" />
 	</machine>
 	<machine name="LEGO Chess (USA) (Rerelease) (2002-02-19)" id="100880">
 		<category>Games</category>
@@ -129791,10 +129791,10 @@
 		<description>LEGO Island (USA) (Rerelease) (1998-07-21)</description>
 		<disk name="LEGO Island (USA) (Rerelease) (1998-07-21).chd" sha1="f43b9686133994a98878f0c14f857b1ea169d617" />
 	</machine>
-	<machine name="LEGO Island (USA) (Rerelease) (1998-07-21) (Alt)" id="32466">
+	<machine name="LEGO Island (USA) (Rerelease) (1998-07-21) (Alt)" id="32466" cloneof="LEGO Island (USA) (Rerelease) (1998-07-21)">
 		<category>Games</category>
 		<description>LEGO Island (USA) (Rerelease) (1998-07-21) (Alt)</description>
-		<disk name="LEGO Island (USA) (Rerelease) (1998-07-21) (Alt).chd" sha1="f34dc028865a47fad5762c3934f9b96d452c7e7b" />
+		<disk name="LEGO Island (USA) (Rerelease) (1998-07-21) (Alt).delta.chd" sha1="f34dc028865a47fad5762c3934f9b96d452c7e7b" />
 	</machine>
 	<machine name="LEGO Island (USA) (Rerelease) (2000-09-04)" id="115804">
 		<category>Games</category>
@@ -129806,10 +129806,10 @@
 		<description>LEGO Island (USA) (Rerelease) (2007-07-16)</description>
 		<disk name="LEGO Island (USA) (Rerelease) (2007-07-16).chd" sha1="87410e7ff8b92e7af9fbc28a59639cc4b4fa3745" />
 	</machine>
-	<machine name="LEGO Island (USA) (Rerelease) (2007-07-16) (Alt)" id="30051">
+	<machine name="LEGO Island (USA) (Rerelease) (2007-07-16) (Alt)" id="30051" cloneof="LEGO Island (USA) (Rerelease) (2007-07-16)">
 		<category>Games</category>
 		<description>LEGO Island (USA) (Rerelease) (2007-07-16) (Alt)</description>
-		<disk name="LEGO Island (USA) (Rerelease) (2007-07-16) (Alt).chd" sha1="b0af076d57ad569fc08c68bcf18a40f524a59d7e" />
+		<disk name="LEGO Island (USA) (Rerelease) (2007-07-16) (Alt).delta.chd" sha1="b0af076d57ad569fc08c68bcf18a40f524a59d7e" />
 	</machine>
 	<machine name="LEGO Island 2 - The Brickster's Revenge (Australia)" id="102752">
 		<category>Games</category>
@@ -130891,30 +130891,30 @@
 		<description>Lemmings (USA)</description>
 		<disk name="Lemmings (USA).chd" sha1="fc1a457426321b69d53e345fe306704c0f67c256" />
 	</machine>
-	<machine name="Lemmings 3D (Japan)" id="73032">
+	<machine name="Lemmings 3D (Japan)" id="73032" cloneof="3D Lemmings (Europe)">
 		<category>Games</category>
 		<description>Lemmings 3D (Japan)</description>
-		<disk name="Lemmings 3D (Japan).chd" sha1="ce1634aaf5c90e3d40e26ebe8df72012085de5d8" />
+		<disk name="Lemmings 3D (Japan).delta.chd" sha1="ce1634aaf5c90e3d40e26ebe8df72012085de5d8" />
 	</machine>
 	<machine name="Lemmings Chronicles, The (Europe) (Rerelease)" id="11491">
 		<category>Games</category>
 		<description>Lemmings Chronicles, The (Europe) (Rerelease)</description>
 		<disk name="Lemmings Chronicles, The (Europe) (Rerelease).chd" sha1="3608a226438b3d81a0d9caaf0d5b83d75c6d05a2" />
 	</machine>
-	<machine name="Lemmings Chronicles, The (Europe) (Rerelease) (Alt)" id="73149">
+	<machine name="Lemmings Chronicles, The (Europe) (Rerelease) (Alt)" id="73149" cloneof="Lemmings Chronicles, The (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>Lemmings Chronicles, The (Europe) (Rerelease) (Alt)</description>
-		<disk name="Lemmings Chronicles, The (Europe) (Rerelease) (Alt).chd" sha1="aebf2af136fcc035b91a4d4a29b158e193bdb830" />
+		<disk name="Lemmings Chronicles, The (Europe) (Rerelease) (Alt).delta.chd" sha1="aebf2af136fcc035b91a4d4a29b158e193bdb830" />
 	</machine>
-	<machine name="Lemmings Chronicles, The (USA)" id="107567">
+	<machine name="Lemmings Chronicles, The (USA)" id="107567" cloneof="Lemmings Chronicles, The (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>Lemmings Chronicles, The (USA)</description>
-		<disk name="Lemmings Chronicles, The (USA).chd" sha1="e0828c1af91744e232b31e32a3403838ee1cd9f6" />
+		<disk name="Lemmings Chronicles, The (USA).delta.chd" sha1="e0828c1af91744e232b31e32a3403838ee1cd9f6" />
 	</machine>
-	<machine name="Lemmings Chronicles, The (USA) (OEM)" id="82359">
+	<machine name="Lemmings Chronicles, The (USA) (OEM)" id="82359" cloneof="Lemmings Chronicles, The (Europe) (Rerelease)">
 		<category>Games</category>
 		<description>Lemmings Chronicles, The (USA) (OEM)</description>
-		<disk name="Lemmings Chronicles, The (USA) (OEM).chd" sha1="7417964a1a804f9c92be15d538aa814cdaf9a45e" />
+		<disk name="Lemmings Chronicles, The (USA) (OEM).delta.chd" sha1="7417964a1a804f9c92be15d538aa814cdaf9a45e" />
 	</machine>
 	<machine name="Lemmings Chronicles, The (USA) (Rerelease)" id="79674">
 		<category>Games</category>
@@ -145039,30 +145039,30 @@
 		<description>Mega 7 Super Add-Ons (USA)</description>
 		<disk name="Mega 7 Super Add-Ons (USA).chd" sha1="0fdf3f9c69800efe01a18c7d239a2b5029d2807f" />
 	</machine>
-	<machine name="Mega Airport Barcelona X (Europe) (En,Fr,De,Es)" id="125313">
+	<machine name="Mega Airport Barcelona X (Europe) (En,Fr,De,Es)" id="125313" cloneof="Austria Professional X (Europe) (En,De)">
 		<category>Add-Ons</category>
 		<description>Mega Airport Barcelona X (Europe) (En,Fr,De,Es)</description>
-		<disk name="Mega Airport Barcelona X (Europe) (En,Fr,De,Es).chd" sha1="74b41120582c438b2df504fbc1df6f5c897d62af" />
+		<disk name="Mega Airport Barcelona X (Europe) (En,Fr,De,Es).delta.chd" sha1="74b41120582c438b2df504fbc1df6f5c897d62af" />
 	</machine>
 	<machine name="Mega Airport Brussels (Europe) (En,Fr,De,Es)" id="125314">
 		<category>Add-Ons</category>
 		<description>Mega Airport Brussels (Europe) (En,Fr,De,Es)</description>
 		<disk name="Mega Airport Brussels (Europe) (En,Fr,De,Es).chd" sha1="7591585df110ae769c15f9c3fc3c5b9e09c48375" />
 	</machine>
-	<machine name="Mega Airport Lisbon (Europe) (En,Fr,De,Es)" id="125328">
+	<machine name="Mega Airport Lisbon (Europe) (En,Fr,De,Es)" id="125328" cloneof="Austria Professional X (Europe) (En,De)">
 		<category>Add-Ons</category>
 		<description>Mega Airport Lisbon (Europe) (En,Fr,De,Es)</description>
-		<disk name="Mega Airport Lisbon (Europe) (En,Fr,De,Es).chd" sha1="f9417a9bc724f51b5ffc72ec2f481fd51272c598" />
+		<disk name="Mega Airport Lisbon (Europe) (En,Fr,De,Es).delta.chd" sha1="f9417a9bc724f51b5ffc72ec2f481fd51272c598" />
 	</machine>
 	<machine name="Mega Airport London Heathrow (Europe) (En,Fr,De,Es)" id="125321">
 		<category>Add-Ons</category>
 		<description>Mega Airport London Heathrow (Europe) (En,Fr,De,Es)</description>
 		<disk name="Mega Airport London Heathrow (Europe) (En,Fr,De,Es).chd" sha1="97e899c690a2a1dae4ae2eea001216507ca2a909" />
 	</machine>
-	<machine name="Mega Airport Paris CDG (Europe) (En,Fr,De,Es)" id="125392">
+	<machine name="Mega Airport Paris CDG (Europe) (En,Fr,De,Es)" id="125392" cloneof="Austria Professional X (Europe) (En,De)">
 		<category>Add-Ons</category>
 		<description>Mega Airport Paris CDG (Europe) (En,Fr,De,Es)</description>
-		<disk name="Mega Airport Paris CDG (Europe) (En,Fr,De,Es).chd" sha1="fb9070aa20d680d46e36f2d19175dcabade5c742" />
+		<disk name="Mega Airport Paris CDG (Europe) (En,Fr,De,Es).delta.chd" sha1="fb9070aa20d680d46e36f2d19175dcabade5c742" />
 	</machine>
 	<machine name="Mega Babies (Canada)" id="90239">
 		<category>Games</category>
@@ -169317,10 +169317,10 @@
 		<description>PBA Bowling (USA) (Rerelease)</description>
 		<disk name="PBA Bowling (USA) (Rerelease).chd" sha1="e83fe06c6457b707d84db22b208adbc8386467b4" />
 	</machine>
-	<machine name="PBY Catalina X (Germany) (En,Fr,De,Es)" id="115962">
+	<machine name="PBY Catalina X (Germany) (En,Fr,De,Es)" id="115962" cloneof="Austria Professional X (Europe) (En,De)">
 		<category>Add-Ons</category>
 		<description>PBY Catalina X (Germany) (En,Fr,De,Es)</description>
-		<disk name="PBY Catalina X (Germany) (En,Fr,De,Es).chd" sha1="84513aa32f1e10b14f9253651fd1e164eea3e1a4" />
+		<disk name="PBY Catalina X (Germany) (En,Fr,De,Es).delta.chd" sha1="84513aa32f1e10b14f9253651fd1e164eea3e1a4" />
 	</machine>
 	<machine name="PC &amp; Go 1-2004 (Poland)" id="55667">
 		<category>Coverdiscs</category>
@@ -192899,10 +192899,10 @@
 		<description>Rage of Mages II: Necromancer (Italy) (Covermount)</description>
 		<disk name="Rage of Mages II - Necromancer (Italy) (Covermount).chd" sha1="6a1e2c3efcdd07bf05fe8eb7f4fd6154a6cfe06d" />
 	</machine>
-	<machine name="Rage of Mages II - Necromancer (Portugal)" id="9823">
+	<machine name="Rage of Mages II - Necromancer (Portugal)" id="9823" cloneof="Rage of Mages II - Necromancer (Europe)">
 		<category>Games</category>
 		<description>Rage of Mages II: Necromancer (Portugal)</description>
-		<disk name="Rage of Mages II - Necromancer (Portugal).chd" sha1="c4b925a1b3dd1952df41d62f15189e3da81406b2" />
+		<disk name="Rage of Mages II - Necromancer (Portugal).delta.chd" sha1="c4b925a1b3dd1952df41d62f15189e3da81406b2" />
 	</machine>
 	<machine name="Rage of Mages II - Necromancer (USA)" id="21791">
 		<category>Games</category>
@@ -206034,10 +206034,10 @@
 		<description>Schleichfahrt (Germany) (Rerelease) (2000-03-08)</description>
 		<disk name="Schleichfahrt (Germany) (Rerelease) (2000-03-08).chd" sha1="63f590549052d4c13a79030662c4d02ba2e056e6" />
 	</machine>
-	<machine name="Schleichfahrt (Germany) (Rev 1)" id="35614">
+	<machine name="Schleichfahrt (Germany) (Rev 1)" id="35614" cloneof="Archimedean Dynasty (USA)">
 		<category>Games</category>
 		<description>Schleichfahrt (Germany) (Rev 1)</description>
-		<disk name="Schleichfahrt (Germany) (Rev 1).chd" sha1="7d47d11bc26c70c9f818e528477dcc92099834be" />
+		<disk name="Schleichfahrt (Germany) (Rev 1).delta.chd" sha1="7d47d11bc26c70c9f818e528477dcc92099834be" />
 	</machine>
 	<machine name="Schlumpfe, Die - Farben und Formen (Germany)" id="86874">
 		<category>Games</category>
@@ -209761,10 +209761,10 @@
 		<description>Seven Kingdoms: The Fryhtan Wars / Shadow Company: Left for Dead (USA)</description>
 		<disk name="Seven Kingdoms - The Fryhtan Wars &amp; Shadow Company - Left for Dead (USA).chd" sha1="d4462f56448500ba3005e6db670a2ac2a77c7c86" />
 	</machine>
-	<machine name="Seven Kingdoms (Argentina)" id="89711">
+	<machine name="Seven Kingdoms (Argentina)" id="89711" cloneof="Seven Kingdoms (Argentina) (Covermount)">
 		<category>Games</category>
 		<description>Seven Kingdoms (Argentina)</description>
-		<disk name="Seven Kingdoms (Argentina).chd" sha1="d0784d820ad5cdef89b32b5256894b386e38d600" />
+		<disk name="Seven Kingdoms (Argentina).delta.chd" sha1="d0784d820ad5cdef89b32b5256894b386e38d600" />
 	</machine>
 	<machine name="Seven Kingdoms (Argentina) (Covermount)" id="124560">
 		<category>Games</category>
@@ -223957,10 +223957,10 @@
 		<description>Spy Fox in "Dry Cereal" (USA)</description>
 		<disk name="Spy Fox in Dry Cereal (USA).chd" sha1="08e9962aeece3673d311b258474c2a905ca38e2b" />
 	</machine>
-	<machine name="Spy Fox in Dry Cereal (USA) (Alt)" id="84967">
+	<machine name="Spy Fox in Dry Cereal (USA) (Alt)" id="84967" cloneof="Spy Fox in Dry Cereal (USA)">
 		<category>Games</category>
 		<description>Spy Fox in "Dry Cereal" (USA) (Alt)</description>
-		<disk name="Spy Fox in Dry Cereal (USA) (Alt).chd" sha1="53a8cac1c9f56f80dd2cec7273c75b1749c758da" />
+		<disk name="Spy Fox in Dry Cereal (USA) (Alt).delta.chd" sha1="53a8cac1c9f56f80dd2cec7273c75b1749c758da" />
 	</machine>
 	<machine name="Spy Fox in Dry Cereal (USA) (Demo)" id="106700">
 		<category>Demos</category>
@@ -223972,10 +223972,10 @@
 		<description>Spy Fox in "Dry Cereal" (USA) (Rerelease) (2002-07-11)</description>
 		<disk name="Spy Fox in Dry Cereal (USA) (Rerelease) (2002-07-11).chd" sha1="dafa1d33ead804042b7e5a89b06189373a8dcd68" />
 	</machine>
-	<machine name="Spy Fox in Dry Cereal (USA, Australia) (Rerelease)" id="126549">
+	<machine name="Spy Fox in Dry Cereal (USA, Australia) (Rerelease)" id="126549" cloneof="Spy Fox in Dry Cereal (USA) (Rerelease) (2002-07-11)">
 		<category>Games</category>
 		<description>Spy Fox in "Dry Cereal" (USA, Australia) (Rerelease)</description>
-		<disk name="Spy Fox in Dry Cereal (USA, Australia) (Rerelease).chd" sha1="4190f6a837656879d2b5a33203e48c68eae3044f" />
+		<disk name="Spy Fox in Dry Cereal (USA, Australia) (Rerelease).delta.chd" sha1="4190f6a837656879d2b5a33203e48c68eae3044f" />
 	</machine>
 	<machine name="Spy Fox in Dry Cereal (USA, UK) (Rerelease) (2001-04-24)" id="120683">
 		<category>Games</category>
@@ -245322,10 +245322,10 @@
 		<description>Traffic Manager (Europe)</description>
 		<disk name="Traffic Manager (Europe).chd" sha1="8caef06e22744da10fd0029fb90fbec219377316" />
 	</machine>
-	<machine name="Traffic X (USA) (En,Fr,De)" id="128103">
+	<machine name="Traffic X (USA) (En,Fr,De)" id="128103" cloneof="A400 Airlifter (UK)">
 		<category>Add-Ons</category>
 		<description>Traffic X (USA) (En,Fr,De)</description>
-		<disk name="Traffic X (USA) (En,Fr,De).chd" sha1="61f5355cff446ef33cfddcff1676cdeccf16171a" />
+		<disk name="Traffic X (USA) (En,Fr,De).delta.chd" sha1="61f5355cff446ef33cfddcff1676cdeccf16171a" />
 	</machine>
 	<machine name="Trafikskolan teo 2010 Bil och MC (Sweden) (En,Sv)" id="119827">
 		<category>Educational</category>
