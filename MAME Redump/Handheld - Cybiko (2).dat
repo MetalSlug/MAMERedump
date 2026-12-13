@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Handheld - Cybiko</name>
+		<description>MAME Redump - Handheld - Cybiko - Datfile (2) (2026-11-20 10-38-33)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Cybiko Game CD - Volume I (USA)" id="116854">
+		<category>Games</category>
+		<description>Cybiko Game CD: Volume I (USA)</description>
+		<disk name="Cybiko Game CD - Volume I (USA).chd" sha1="78aa49cade93a0191c653a7636a27b1d5aa1329c" />
+	</machine>
+	<machine name="Cybiko Xtreme Installation CD (USA)" id="102337">
+		<category>Applications</category>
+		<description>Cybiko Xtreme Installation CD (USA)</description>
+		<disk name="Cybiko Xtreme Installation CD (USA).chd" sha1="cae38539d5b80bba05196ffb0a6f32bb7d055672" />
+	</machine>
+</datafile>

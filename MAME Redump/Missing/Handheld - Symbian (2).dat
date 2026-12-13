@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Handheld - Symbian</name>
+		<description>MAME Redump - Handheld - Symbian - Datfile (3) (2026-11-20 10-38-34)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="N-Gage (Europe)" id="136809">
+		<category>Applications</category>
+		<description>N-Gage (Europe)</description>
+		<rom name="N-Gage (Europe).cue" size="81" crc="e256f0d9" md5="cc5976442bc5ab4f394a3242bb8387de" sha1="e250343ddb29a52ed06859e599afd87223a72c2c"/>
+		<rom name="N-Gage (Europe).bin" size="603873648" crc="e25d60dc" md5="bfca5e4323d2be9d4624f497a861a2bd" sha1="f2eaee165f5a5d59e783a95e33d27d750e06cfa4"/>
+	</game>
+	<game name="N-Gage QD (Europe)" id="137375">
+		<category>Applications</category>
+		<description>N-Gage QD (Europe)</description>
+		<rom name="N-Gage QD (Europe).cue" size="84" crc="7f4763b7" md5="6654a68758d41f303dbe8b83fba1d85a" sha1="331e21d0163574cacb50a1504ee9660e65539881"/>
+		<rom name="N-Gage QD (Europe).bin" size="546270816" crc="63bb3ffa" md5="a15447e330842b5c706c239772c89e7d" sha1="9a5643fd15800e77e41232ac9e247f1d6f7bcae8"/>
+	</game>
+</datafile>

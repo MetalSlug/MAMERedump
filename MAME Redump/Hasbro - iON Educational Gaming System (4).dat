@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Hasbro - iON Educational Gaming System</name>
+		<description>MAME Redump - Hasbro - iON Educational Gaming System - Datfile (4) (2026-10-23 10-16-51)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="Batman - Shadows of Gotham City (USA)" id="135090">
+		<category>Educational</category>
+		<description>Batman: Shadows of Gotham City (USA)</description>
+		<disk name="Batman - Shadows of Gotham City (USA).chd" sha1="1b35c58fc776778507a063bb41e553152f039d96" />
+	</machine>
+	<machine name="Best of Nickelodeon (USA)" id="135979">
+		<category>Educational</category>
+		<description>Best of Nickelodeon (USA)</description>
+		<disk name="Best of Nickelodeon (USA).chd" sha1="ef21ea02b85e6d627f055646e480d512ce030183" />
+	</machine>
+	<machine name="Nick Jr. Blue's Room - Birthday Party Surprise (USA)" id="134569">
+		<category>Educational</category>
+		<description>Nick Jr. Blue's Room: Birthday Party Surprise (USA)</description>
+		<disk name="Nick Jr. Blue's Room - Birthday Party Surprise (USA).chd" sha1="21945e14c3911de46cbf20444d3a533d6a8ed2c0" />
+	</machine>
+	<machine name="Nick Jr. Dora the Explorer - The Great Soccer Ball Adventure (USA)" id="134570">
+		<category>Educational</category>
+		<description>Nick Jr. Dora the Explorer: The Great Soccer Ball Adventure (USA)</description>
+		<disk name="Nick Jr. Dora the Explorer - The Great Soccer Ball Adventure (USA).chd" sha1="bf12971ba95bf735d88598f0452c457e84acf2fb" />
+	</machine>
+</datafile>

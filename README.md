@@ -99,16 +99,15 @@ Apple - Macintosh|2026-11-26|1346|190|1,03 TB|742 GB|713 GB (31)
 **Apple - Pippin**|2026-11-26|34|0|16 GB|6 GB|
 Arcade|2026-10-23|461|169|1 TB|865 GB|840 GB (35)
 Atari - Jaguar CD Interactive Multimedia System|2026-10-23|35|5|10 GB|6 GB|6 GB (6)
-*Audio CD*|2026-11-27|758|7184|376 GB|217 GB|
+*Audio CD*|2026-11-27|1556|6386|754 GB|432 GB|
 Bandai - Playdia Quick Interactive System|2026-10-23|37|1|24 GB|18 GB|
 **Commodore - Amiga CD**|2026-11-24|605|0|348 GB|210 GB|209 GB (3)
 **Commodore - Amiga CD32**|2026-10-23|208|0|47 GB|24 GB|24 GB (5)
 **Commodore - Amiga CDTV**|2026-10-23|65|0|18 GB|10 GB|10 GB (2)
 **Datel - PlayStation Cheat Device Updates**|2026-10-23|34|0|8 GB|579 MB|
 Fujitsu - FM Towns series|2026-11-15|947|2|300 GB|136 GB|136 GB (2)
-**Handheld - Mattel - Fisher-Price iXL**|2026-10-23|26|0|3 GB|2 GB|2 GB (2)
-Handheld - Microsoft - Pocket PC|2026-11-24|80|2|15 GB|12 GB|
-Handheld - Palm OS|2026-11-15|159|3|19 GB|14 GB|
+Handheld|2026-11-20|271|16|38 GB|28 GB|28 GB (2)
+Hasbro|2026-10-23|143|9|71 GB|32 GB|
 IBM - PC compatible|2026-11-27|53491|8984|64,27 TB|56,11 TB|55,95 TB (327)
 **Mattel - HyperScan**|2026-11-20|8|0|1 GB|505 MB|294 MB (3)
 **Memorex - Visual Information System**|2026-10-23|72|0|17 GB|8 GB|8 GB (1)
@@ -136,7 +135,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||99831|27288|126,99 TB|90,37 TB|82,87 TB (7724)
+Total||100778|26510|127,43 TB|90,61 TB|83,11 TB (7724)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|
