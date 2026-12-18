@@ -99,7 +99,7 @@ Apple - Macintosh|2026-11-26|1346|190|1,03 TB|742 GB|713 GB (31)
 **Apple - Pippin**|2026-11-26|34|0|16 GB|6 GB|
 Arcade|2026-10-23|461|169|1 TB|865 GB|840 GB (35)
 Atari - Jaguar CD Interactive Multimedia System|2026-10-23|35|5|10 GB|6 GB|6 GB (6)
-*Audio CD*|2026-11-27|1556|6386|754 GB|432 GB|
+Audio CD|2026-11-27|6826|1116|3,37 TB|1,95 TB|
 Bandai - Playdia Quick Interactive System|2026-10-23|37|1|24 GB|18 GB|
 **Commodore - Amiga CD**|2026-11-24|605|0|348 GB|210 GB|209 GB (3)
 **Commodore - Amiga CD32**|2026-10-23|208|0|47 GB|24 GB|24 GB (5)
@@ -135,7 +135,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||100778|26510|127,43 TB|90,61 TB|83,11 TB (7724)
+Total||106048|21240|130,06 TB|92,14 TB|84,64 TB (7724)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|

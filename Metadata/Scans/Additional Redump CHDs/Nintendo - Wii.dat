@@ -9,67 +9,49 @@
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-	<game name="Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl)" id="49606">
-        <category>Games</category>
-        <description>Game ID: SQIP4Q, Disc CRC: 7E505B7F</description>
-        <serial>RVL-SQIP-EUR-E0</serial>
-        <version/>
-        <rom name="Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl).rvz" size="7296863940" crc="247c5a60" md5="355610ea21ebd519e42f42b2c14a5a1c" sha1="9142fb3ffbfa9812c1e7d171b0385f9a7f59198e"/>
-    </game>
-	<game name="Guilty Party - Mystery Fun for Everyone! (USA)" id="15607">
-        <category>Games</category>
-        <description>Game ID: SGUE4Q, Disc CRC: 4C4D4DE4</description>
-        <serial>RVL-SGUE-USA-B0</serial>
-        <version/>
-        <rom name="Guilty Party - Mystery Fun for Everyone! (USA).rvz" size="2246171364" crc="9d7ed572" md5="a2c115186c96cf12eb82fa7bf94ecc3a" sha1="1e78251c44f8f17e67cc35aba34492824108adf8"/>
-    </game>
-	<game name="Dood's Big Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl)" id="44125">
-        <category>Games</category>
-        <description>Game ID: SDLP78, Disc CRC: D9FC370E</description>
-        <serial>RVL-SDLP-EUR-B1</serial>
-        <version/>
-        <rom name="Dood's Big Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl).rvz" size="1296411088" crc="e87c7a69" md5="d16b202669dd01d4b2aaa62e77af2a2e" sha1="be90848bf1882f7c5c673885e5d2de61b3e95a2f"/>
-    </game>
-	 <game name="Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan)" id="46879">
-        <category>Games</category>
-        <description>Game ID: S25JGD, Disc CRC: 4FF701B5</description>
-        <serial>RVL-S25J-JPN-B0</serial>
-        <version/>
-        <rom name="Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan).rvz" size="668486572" crc="d9eff07e" md5="336124fff11aaf064171355776552d88" sha1="4fffd89bdafa6f8d20a8b03178d091072840b1bb"/>
-    </game>
-    <game name="Hoshi no Kirby - 20-shuunen Special Collection (Japan)" id="29037">
-        <category>Games</category>
-        <description>Game ID: S72J01, Disc CRC: FFF04CB2</description>
-        <serial>RVL-S72J-JPN-B0</serial>
-        <version/>
-        <rom name="Hoshi no Kirby - 20-shuunen Special Collection (Japan).rvz" size="1948614436" crc="306543e2" md5="76744273f8e1dcba952274d83cc8a11c" sha1="880436693d03fdb2496b5efcccd282b56858147e"/>
-    </game>
-	<game name="Smarty Pants (USA)" id="8292">
-        <category>Games</category>
-        <description>Game ID: RP2E69, Disc CRC: F54477AC</description>
-        <serial>RVL-RP2E-USA</serial>
-        <version/>
-        <rom name="Smarty Pants (USA).rvz" size="100582644" crc="7903b1f4" md5="7aa153200b1bb6bda445b5ebe53d98c7" sha1="b4fa19b136a26a95fa473dfe5b8c816ae7f491df"/>
-    </game>
-	 <game name="Smurfs, The - Dance Party (USA, Canada) (SDUX)" id="47934">
-        <category>Games</category>
-        <description>Game ID: SDUX41, Disc CRC: 97693EB5</description>
-        <serial>RVL-SDUX-USA-B0</serial>
-        <version/>
-        <rom name="Smurfs, The - Dance Party (USA, Canada) (SDUX).rvz" size="3200500464" crc="284a5066" md5="ce56ddad1f63d144ae9a3ec31359206b" sha1="0219a28b4422f8ff843bc0cd0980f581d68e3cbf"/>
-    </game>
-	<game name="Just Dance 2 (USA) (En,Fr,Es) (Best Buy)" id="55561">
-        <category>Games</category>
-        <description>Game ID: SD2Y41, Disc CRC: DFA4166B</description>
-        <serial>RVL-SD2Y-USA-B0</serial>
-        <version/>
-        <rom name="Just Dance 2 (USA) (En,Fr,Es) (Best Buy).rvz" size="3137231036" crc="82ec7556" md5="07471f0eb7a502cfe75a6e0c374441ce" sha1="8d446918fa288dc226ce937ecf972c5d8f605686"/>
-    </game>
-    <game name="New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 2)" id="20088">
-        <category>Games</category>
-        <description>Game ID: SMNP01, Disc CRC: 2A9344FB</description>
-        <serial>RVL-SMNP-EUR-B0</serial>
-        <version>Rev 2</version>
-        <rom name="New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 2).rvz" size="443297352" crc="d4f82a63" md5="83ddc9c16a28b112bf65295ca5fea990" sha1="0207b5381e38c62b6d5d7da9da23c3ba7ccb6771"/>
-    </game>	
+	<game name="Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl)</description>
+		<rom name="Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl).rvz" size="7296863940" crc="247c5a60" md5="355610ea21ebd519e42f42b2c14a5a1c" sha1="9142fb3ffbfa9812c1e7d171b0385f9a7f59198e"/>
+	</game>
+	<game name="Dood's Big Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Dood's Big Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl)</description>
+		<rom name="Dood's Big Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl).rvz" size="1296411088" crc="e87c7a69" md5="d16b202669dd01d4b2aaa62e77af2a2e" sha1="be90848bf1882f7c5c673885e5d2de61b3e95a2f"/>
+	</game>
+	<game name="Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan)</description>
+		<rom name="Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan).rvz" size="668486572" crc="d9eff07e" md5="336124fff11aaf064171355776552d88" sha1="4fffd89bdafa6f8d20a8b03178d091072840b1bb"/>
+	</game>
+	<game name="Guilty Party - Mystery Fun for Everyone! (USA)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Guilty Party - Mystery Fun for Everyone! (USA)</description>
+		<rom name="Guilty Party - Mystery Fun for Everyone! (USA).rvz" size="2246171364" crc="9d7ed572" md5="a2c115186c96cf12eb82fa7bf94ecc3a" sha1="1e78251c44f8f17e67cc35aba34492824108adf8"/>
+	</game>
+	<game name="Hoshi no Kirby - 20-shuunen Special Collection (Japan)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Hoshi no Kirby - 20-shuunen Special Collection (Japan)</description>
+		<rom name="Hoshi no Kirby - 20-shuunen Special Collection (Japan).rvz" size="1948614436" crc="306543e2" md5="76744273f8e1dcba952274d83cc8a11c" sha1="880436693d03fdb2496b5efcccd282b56858147e"/>
+	</game>
+	<game name="Just Dance 2 (USA) (En,Fr,Es) (Best Buy)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Just Dance 2 (USA) (En,Fr,Es) (Best Buy)</description>
+		<rom name="Just Dance 2 (USA) (En,Fr,Es) (Best Buy).rvz" size="3137231036" crc="82ec7556" md5="07471f0eb7a502cfe75a6e0c374441ce" sha1="8d446918fa288dc226ce937ecf972c5d8f605686"/>
+	</game>
+	<game name="New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 2)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 2)</description>
+		<rom name="New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 2).rvz" size="443297352" crc="d4f82a63" md5="83ddc9c16a28b112bf65295ca5fea990" sha1="0207b5381e38c62b6d5d7da9da23c3ba7ccb6771"/>
+	</game>
+	<game name="Smarty Pants (USA)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Smarty Pants (USA)</description>
+		<rom name="Smarty Pants (USA).rvz" size="100582644" crc="7903b1f4" md5="7aa153200b1bb6bda445b5ebe53d98c7" sha1="b4fa19b136a26a95fa473dfe5b8c816ae7f491df"/>
+	</game>
+	<game name="Smurfs, The - Dance Party (USA, Canada) (SDUX)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Smurfs, The - Dance Party (USA, Canada) (SDUX)</description>
+		<rom name="Smurfs, The - Dance Party (USA, Canada) (SDUX).rvz" size="3200500464" crc="284a5066" md5="ce56ddad1f63d144ae9a3ec31359206b" sha1="0219a28b4422f8ff843bc0cd0980f581d68e3cbf"/>
+	</game>
 </datafile>

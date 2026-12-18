@@ -2,8 +2,8 @@
 <!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
 <datafile>
 	<header>
-		<name>Pocket PC</name>
-		<description>Pocket PC</description>
+		<name>Handheld - Microsoft - Pocket PC</name>
+		<description>Handheld - Microsoft - Pocket PC</description>
 		<version>0.281</version>
 		<date>2024-03-22</date>
 		<author>MAME Redump</author>
@@ -72,7 +72,7 @@
 	<game name="Getting Started CD for the HP iPAQ hx2000 Pocket PC Series with Windows Mobile Software (USA)" type="cd" sha1="e1f0ab91b951f62693851293338f141de88005b9" size="250649617" crc="80b0c95e" fullsha1="aa044fe8505aeaee970d9eca720f984d33d1540d" datasha1="c689e4e60d8ae7d64f807f0884bc78303c844450" rawdatasha1="84e4d27181c44924da085c7a2e1de5f5884af18c" rawdatasize="296427264">
 		<category>Games</category>
 		<description>Getting Started CD for the HP iPAQ hx2000 Pocket PC Series with Windows Mobile Software (USA)</description>
-		<rom name="Getting Started CD for the HP iPAQ hx2000 Pocket PC Series with Windows Mobile Software (USA) (Track 01).bin" size="296427264" crc="8230720a" md5="43201def7f39e695231b1f6d52cf9a95" sha1="84e4d27181c44924da085c7a2e1de5f5884af18c" datasha1="b8582e68c530413df9593885356a28fb704ed938"/>
+		<rom name="Getting Started CD for the HP iPAQ hx2000 Pocket PC Series with Windows Mobile Software (USA) (Track 01).bin" size="296427264" crc="8230720a" md5="43201def7f39e695231b1f6d52cf9a95" sha1="84e4d27181c44924da085c7a2e1de5f5884af18c" datasha1="b8582e68c530413df9593885356a28fb704ed938" datasize=""/>
 	</game>
 	<game name="Getting Started Disc for Windows Mobile 5.0 Upgrade - HP iPAQ hx2000 Pocket PC Series (USA)" type="cd" sha1="f148b7c12ae92c8b5f1d3518283034987d998325" size="335516010" crc="c1b9d937" fullsha1="2107021776fba4a31648647baa4d94a2ac607665" datasha1="7b57b72f63ab5d51e5f61f37a1a86e91d8c5a008" rawdatasha1="9f20c00c4d2ea0bf48e770f4042d6e4e66022e4c" rawdatasize="395905104">
 		<category>Games</category>
@@ -377,7 +377,7 @@
 	<game name="Trivial Pursuit - Windows CE Edition (USA)" type="cd" sha1="253b9437c188221d745da957895d0272a054ed32" size="5548338" crc="a7712fbc" fullsha1="80c36f73b73789689f91a1868c841c035557d4e6" datasha1="9df1bf039abf6697112b0cb4d669705a54353570" rawdatasha1="fd130d140795d2c4ce6efa292c7643a40ca6a91a" rawdatasize="20789328">
 		<category>Games</category>
 		<description>Trivial Pursuit - Windows CE Edition (USA)</description>
-		<rom name="Trivial Pursuit - Windows CE Edition (USA) (Track 01).bin" size="20789328" crc="c33adde5" md5="8bcfe614418bad644c34d5264e0ec300" sha1="fd130d140795d2c4ce6efa292c7643a40ca6a91a" datasha1="dfb123356dee899104a291e8fce8b880d2cd6a73"/>
+		<rom name="Trivial Pursuit - Windows CE Edition (USA) (Track 01).bin" size="20789328" crc="c33adde5" md5="8bcfe614418bad644c34d5264e0ec300" sha1="fd130d140795d2c4ce6efa292c7643a40ca6a91a" datasha1="dfb123356dee899104a291e8fce8b880d2cd6a73" datasize=""/>
 	</game>
 	<game name="Ultima Underworld - The Stygian Abyss (USA)" type="cd" sha1="36b20799d4834f92c228665e01a91667d360bdf9" size="13349642" crc="d6b10265" fullsha1="38f1cbeed130b1fefffbfcd950b024bf9c59e474" datasha1="e4f9a7a97071b0231e043ee9c24f476fe2c986d4">
 		<category>Games</category>

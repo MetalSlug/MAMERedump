@@ -9,43 +9,34 @@
 		<author>MAME Redump</author>
 		<url>https://github.com/MetalSlug/MAMERedump</url>
 	</header>
-    <game name="Action Replay Max - Evo Edition (Europe) (En,Fr,De,Es,It,Pt) (Unl) (v1.15)">
-	<description>Action Replay Max - Evo Edition (Europe) (En,Fr,De,Es,It,Pt) (Unl) (v1.15)</description>
-	<rom name="Action Replay Max - Evo Edition (Europe) (En,Fr,De,Es,It,Pt) (Unl) (v1.15).rvz" size="1906192" crc="bf64e63d" md5="c408d7deb7940e34a56e939ba97350a8" sha1="87c2b19ed33f20d331fa4f21606306fa6fe6ee38"/>
-    </game>
-    <game name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 1)" id="4734">
-        <category>Games</category>
-        <description>Game ID: GU2D78, Disc CRC: 30127B72</description>
-        <serial>DL-DOL-GU2D-0-NOE</serial>
-        <version/>
-        <rom name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 1).rvz" size="894760200" crc="9a73d481" md5="db9453333f8b3a4b9eba78cec97963ee" sha1="787133fdd8f9488ec8f28aa8fbca925410ba8241"/>
-    </game>
-	<game name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 2)" id="4735">
-        <category>Games</category>
-        <description>Game ID: GU2D78, Disc CRC: E5D67D74</description>
-        <serial>DL-DOL-GU2D-1-NOE</serial>
-        <version/>
-        <rom name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 2).rvz" size="691053716" crc="1562ac76" md5="80f131ef613d73a3cceed87c890fbbf9" sha1="fed00be5846eaf524a09e512ec0fc8acfd929102"/>
-    </game>
-	<game name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 1) (Les Indestructibles)" id="24105">
-        <category>Games</category>
-        <description>Game ID: GU2F78, Disc CRC: 6A6E66EE</description>
-        <serial>DL-DOL-GU2F-0-FRA</serial>
-        <version/>
-        <rom name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 1) (Les Indestructibles).rvz" size="888017156" crc="20ccac99" md5="c29626ef0adaf4885c84c19a73da48e8" sha1="8887a2abc881d5877b8fbbd23e11e52b16989054"/>
-    </game>
-	<game name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 2) (Le Monde de Nemo)" id="24106">
-        <category>Games</category>
-        <description>Game ID: GU2F78, Disc CRC: F957EE96</description>
-        <serial>DL-DOL-GU2F-1-FRA</serial>
-        <version/>
-        <rom name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 2) (Le Monde de Nemo).rvz" size="729443940" crc="0febf829" md5="53c692789a54c62ca75e0dbba77b188c" sha1="80a5ec39800c5c432401832b85722827ef40a426"/>
-    </game>
-	<game name="Max Drive (USA, Europe) (Unl)" id="71240">
-        <category>Applications</category>
-        <description>Game ID: GNHE5d, Disc CRC: F09DCE69</description>
-        <serial/>
-        <version/>
-        <rom name="Max Drive (USA, Europe) (Unl).rvz" size="594452" crc="0017c722" md5="ae1c6a447dbc4e189f0a1b68ca1b95df" sha1="a25c463340ad1a76d0ba54648591d135f6c82c59"/>
-    </game>
+	<game name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 1)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 1)</description>
+		<rom name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 1).rvz" size="894760200" crc="9a73d481" md5="db9453333f8b3a4b9eba78cec97963ee" sha1="787133fdd8f9488ec8f28aa8fbca925410ba8241"/>
+	</game>
+	<game name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 2)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 2)</description>
+		<rom name="2 Games in 1 - Die Unglaublichen + Findet Nemo (Germany) (Disc 2).rvz" size="691053716" crc="1562ac76" md5="80f131ef613d73a3cceed87c890fbbf9" sha1="fed00be5846eaf524a09e512ec0fc8acfd929102"/>
+	</game>
+	<game name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 1) (Les Indestructibles)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 1) (Les Indestructibles)</description>
+		<rom name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 1) (Les Indestructibles).rvz" size="888017156" crc="20ccac99" md5="c29626ef0adaf4885c84c19a73da48e8" sha1="8887a2abc881d5877b8fbbd23e11e52b16989054"/>
+	</game>
+	<game name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 2) (Le Monde de Nemo)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 2) (Le Monde de Nemo)</description>
+		<rom name="2 Games in 1 - Les Indestructibles + Le Monde de Nemo (France) (Disc 2) (Le Monde de Nemo).rvz" size="729443940" crc="0febf829" md5="53c692789a54c62ca75e0dbba77b188c" sha1="80a5ec39800c5c432401832b85722827ef40a426"/>
+	</game>
+	<game name="Action Replay Max - Evo Edition (Europe) (En,Fr,De,Es,It,Pt) (Unl) (v1.15)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Action Replay Max - Evo Edition (Europe) (En,Fr,De,Es,It,Pt) (Unl) (v1.15)</description>
+		<rom name="Action Replay Max - Evo Edition (Europe) (En,Fr,De,Es,It,Pt) (Unl) (v1.15).rvz" size="1906192" crc="bf64e63d" md5="c408d7deb7940e34a56e939ba97350a8" sha1="87c2b19ed33f20d331fa4f21606306fa6fe6ee38"/>
+	</game>
+	<game name="Max Drive (USA, Europe) (Unl)" type="cd" sha1="" size="" crc="" fullsha1="" datasha1="">
+		<category>Games</category>
+		<description>Max Drive (USA, Europe) (Unl)</description>
+		<rom name="Max Drive (USA, Europe) (Unl).rvz" size="594452" crc="0017c722" md5="ae1c6a447dbc4e189f0a1b68ca1b95df" sha1="a25c463340ad1a76d0ba54648591d135f6c82c59"/>
+	</game>
 </datafile>
