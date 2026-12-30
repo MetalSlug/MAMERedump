@@ -2881,10 +2881,10 @@
 		<description>747-400 Professional (Europe) (En,Fr,De)</description>
 		<disk name="747-400 Professional (Europe) (En,Fr,De).chd" sha1="e2d10794df3ae3b237111e56674bccdf7b0cd49b" />
 	</machine>
-	<machine name="747-400X - Queen of the Skies (Europe)" id="139908">
+	<machine name="747-400X - Queen of the Skies (Europe)" id="139908" cloneof="A400 Airlifter (UK)">
 		<category>Add-Ons</category>
 		<description>747-400X: Queen of the Skies (Europe)</description>
-		<disk name="747-400X - Queen of the Skies (Europe).chd" sha1="4fbb6cc9ab8d04d1f0fe129960c63c254ab78f66" />
+		<disk name="747-400X - Queen of the Skies (Europe).delta.chd" sha1="4fbb6cc9ab8d04d1f0fe129960c63c254ab78f66" />
 	</machine>
 	<machine name="7554 (USA) (En,Fr,De)" id="90965">
 		<category>Games</category>
@@ -4226,15 +4226,15 @@
 		<description>Action Soccer (Germany) (Rerelease) (Alt)</description>
 		<disk name="Action Soccer (Germany) (Rerelease) (Alt).chd" sha1="d7e9747d79e4947daf07be2306faba694aedd182" />
 	</machine>
-	<machine name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)" id="135419">
+	<machine name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)" id="135419" cloneof="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)">
 		<category>Games</category>
 		<description>Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest: Phantom Ops / Grand Ages: Rome Gold Edition)</description>
-		<disk name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition).chd" sha1="3ba5e6ad5c7109786392118752812f0d73207de7" />
+		<disk name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition).delta.chd" sha1="3ba5e6ad5c7109786392118752812f0d73207de7" />
 	</machine>
-	<machine name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)" id="135420">
+	<machine name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)" id="135420" cloneof="S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)">
 		<category>Games</category>
 		<description>Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R.: Call of Pripyat / Storm: Frontline Nation)</description>
-		<disk name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation).chd" sha1="1b24b96facf5528cf736dabf50cf74fe4717475f" />
+		<disk name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation).delta.chd" sha1="1b24b96facf5528cf736dabf50cf74fe4717475f" />
 	</machine>
 	<machine name="Action Ware 11 - Extra Levels for Descent 1 &amp; 2 (Netherlands)" id="134406">
 		<category>Add-Ons</category>
@@ -6740,10 +6740,10 @@
 		<description>Age of Mythology: Gold Edition (Europe) (De,It) (Disc 2) (Titans Play Disc) (Alt)</description>
 		<disk name="Age of Mythology - Gold Edition (Europe) (De,It) (Disc 2) (Titans Play Disc) (Alt).delta.chd" sha1="7d706c5ac11af41ea33474b6d35c2e15a8e66655" />
 	</machine>
-	<machine name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)" id="131997">
+	<machine name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)" id="131997" cloneof="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)">
 		<category>Games</category>
 		<description>Age of Mythology: Gold Edition (Europe) (En,Fr,De,Es,It)</description>
-		<disk name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It).chd" sha1="ac3d5797a3534302f6fe92a6ad25024f6568269a" />
+		<disk name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It).delta.chd" sha1="ac3d5797a3534302f6fe92a6ad25024f6568269a" />
 	</machine>
 	<machine name="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)" id="18614">
 		<category>Games</category>
@@ -7507,10 +7507,10 @@
 		<description>Air Conflicts: Secret Wars (Poland)</description>
 		<disk name="Air Conflicts - Secret Wars (Poland).chd" sha1="10c9f27b6aa0793df9c26960cafc8938efae3c1e" />
 	</machine>
-	<machine name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)" id="131704">
+	<machine name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)" id="131704" cloneof="Air Conflicts - Secret Wars (Poland)">
 		<category>Games</category>
 		<description>Air Conflicts: Secret Wars (USA) (En,Fr,De,Es,It)</description>
-		<disk name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It).chd" sha1="aa7ba13146d91bfb8c5c594bf071df97bc7006c8" />
+		<disk name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It).delta.chd" sha1="aa7ba13146d91bfb8c5c594bf071df97bc7006c8" />
 	</machine>
 	<machine name="Air Drop (Europe) (En,Fr,De,Es,It,Pt,Sv,No,Da,Fi,Zh,Pl,Ru,El,Hr,Cs,Hu,Sk,Sl,Th,Tr,He,Ro,Mk,Ms,Id,Lt,Sr,Et,Lv,Sq,Bg)" id="45508">
 		<category>Games</category>
@@ -7654,10 +7654,10 @@
 		<description>Airbus 2000 (Europe) (En,Fr,De,Es,It)</description>
 		<disk name="Airbus 2000 (Europe) (En,Fr,De,Es,It).chd" sha1="ebb9a2d3d980693e986dbf5497f9903ce7dc3835" />
 	</machine>
-	<machine name="Airbus Collection (Europe) (En,Fr,De)" id="117952">
+	<machine name="Airbus Collection (Europe) (En,Fr,De)" id="117952" cloneof="Airbus Series Volume 1 (USA) (En,Fr,De)">
 		<category>Add-Ons</category>
 		<description>Airbus Collection (Europe) (En,Fr,De)</description>
-		<disk name="Airbus Collection (Europe) (En,Fr,De).chd" sha1="32c983cb959e4b20e8197f938731670923bfff19" />
+		<disk name="Airbus Collection (Europe) (En,Fr,De).delta.chd" sha1="32c983cb959e4b20e8197f938731670923bfff19" />
 	</machine>
 	<machine name="Airbus Series Volume 1 (USA) (En,Fr,De)" id="137546">
 		<category>Add-Ons</category>
@@ -8273,10 +8273,10 @@
 		<description>Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It) (Rerelease)</description>
 		<disk name="Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It) (Rerelease).chd" sha1="2783973009814576d04647b596f14c7a82c52d90" />
 	</machine>
-	<machine name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)" id="139439">
+	<machine name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)" id="139439" cloneof="Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)">
 		<category>Games</category>
 		<description>Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)</description>
-		<disk name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu).chd" sha1="bfed19878983e697546e363bc53c914e49962b57" />
+		<disk name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu).delta.chd" sha1="bfed19878983e697546e363bc53c914e49962b57" />
 	</machine>
 	<machine name="Alarm for Cobra 11 - Nitro (Poland)" id="23702">
 		<category>Games</category>
@@ -8678,15 +8678,15 @@
 		<description>Alien: Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)</description>
 		<disk name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2).chd" sha1="20f5ad47ac281b9a6e8fcb6ab929f8658a60710c" />
 	</machine>
-	<machine name="Alien - Isolation (Russia) (Disc 1)" id="91303">
+	<machine name="Alien - Isolation (Russia) (Disc 1)" id="91303" cloneof="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)">
 		<category>Games</category>
 		<description>Alien: Isolation (Russia) (Disc 1)</description>
-		<disk name="Alien - Isolation (Russia) (Disc 1).chd" sha1="dbd696840e196bafc9906f2afa9ff1c76893136b" />
+		<disk name="Alien - Isolation (Russia) (Disc 1).delta.chd" sha1="dbd696840e196bafc9906f2afa9ff1c76893136b" />
 	</machine>
-	<machine name="Alien - Isolation (Russia) (Disc 2)" id="91304">
+	<machine name="Alien - Isolation (Russia) (Disc 2)" id="91304" cloneof="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)">
 		<category>Games</category>
 		<description>Alien: Isolation (Russia) (Disc 2)</description>
-		<disk name="Alien - Isolation (Russia) (Disc 2).chd" sha1="7473834efe15d8d8324dd1a93d9cb6dae6a95632" />
+		<disk name="Alien - Isolation (Russia) (Disc 2).delta.chd" sha1="7473834efe15d8d8324dd1a93d9cb6dae6a95632" />
 	</machine>
 	<machine name="Alien Anarchy (Europe)" id="38109">
 		<category>Games</category>
@@ -9232,15 +9232,15 @@
 		<description>Aliens Versus Predator 2 (USA, Asia) (Disc 2)</description>
 		<disk name="Aliens Versus Predator 2 (USA, Asia) (Disc 2).chd" sha1="20771d635ead508553b02de3a6ebbc2bc0fa3b81" />
 	</machine>
-	<machine name="Aliens vs. Predator (Australia) (Disc 1)" id="131008">
+	<machine name="Aliens vs. Predator (Australia) (Disc 1)" id="131008" cloneof="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)">
 		<category>Games</category>
 		<description>Aliens vs. Predator (Australia) (Disc 1)</description>
-		<disk name="Aliens vs. Predator (Australia) (Disc 1).chd" sha1="7c18172368d2489d35d0829b04e0d082734a3d39" />
+		<disk name="Aliens vs. Predator (Australia) (Disc 1).delta.chd" sha1="7c18172368d2489d35d0829b04e0d082734a3d39" />
 	</machine>
-	<machine name="Aliens vs. Predator (Australia) (Disc 2)" id="131009">
+	<machine name="Aliens vs. Predator (Australia) (Disc 2)" id="131009" cloneof="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)">
 		<category>Games</category>
 		<description>Aliens vs. Predator (Australia) (Disc 2)</description>
-		<disk name="Aliens vs. Predator (Australia) (Disc 2).chd" sha1="5d865d498243359e72e323a51bf1fe2d9148259a" />
+		<disk name="Aliens vs. Predator (Australia) (Disc 2).delta.chd" sha1="5d865d498243359e72e323a51bf1fe2d9148259a" />
 	</machine>
 	<machine name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)" id="66601">
 		<category>Games</category>
@@ -9627,10 +9627,10 @@
 		<description>Alone in the Dark: The New Nightmare (Germany) (Disc 3)</description>
 		<disk name="Alone in the Dark - The New Nightmare (Germany) (Disc 3).chd" sha1="0757a0d700737db5d7c3e589934447cf26d0ed21" />
 	</machine>
-	<machine name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)" id="131454">
+	<machine name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)" id="131454" cloneof="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)">
 		<category>Games</category>
 		<description>Alone in the Dark: The New Nightmare (Germany) (Rerelease) (2005-01-28)</description>
-		<disk name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28).chd" sha1="afc8cf24527d8a0aee2a72a0cdb044a8b0a133a0" />
+		<disk name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28).delta.chd" sha1="afc8cf24527d8a0aee2a72a0cdb044a8b0a133a0" />
 	</machine>
 	<machine name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)" id="53565">
 		<category>Games</category>
@@ -12046,10 +12046,10 @@
 		<description>Anno 1404: Venedig (Germany)</description>
 		<disk name="Anno 1404 - Venedig (Germany).chd" sha1="047f336733f5d865a4f8b2164403834bf36a439b" />
 	</machine>
-	<machine name="Anno 1404 - Wenecja (Poland)" id="133003">
+	<machine name="Anno 1404 - Wenecja (Poland)" id="133003" cloneof="Anno 1404 - Venedig (Germany)">
 		<category>Add-Ons</category>
 		<description>Anno 1404: Wenecja (Poland)</description>
-		<disk name="Anno 1404 - Wenecja (Poland).chd" sha1="24362173ce7fa46552483ef81a8f3b0b840fad6c" />
+		<disk name="Anno 1404 - Wenecja (Poland).delta.chd" sha1="24362173ce7fa46552483ef81a8f3b0b840fad6c" />
 	</machine>
 	<machine name="Anno 1404 (Europe) (En,Fr,Es,It)" id="99249">
 		<category>Games</category>
@@ -12251,10 +12251,10 @@
 		<description>Anno 1701 (Europe)</description>
 		<disk name="Anno 1701 (Europe).chd" sha1="3f1ea926af52e11bc9caaafa6ef728073564b03f" />
 	</machine>
-	<machine name="Anno 1701 (Germany)" id="18083">
+	<machine name="Anno 1701 (Germany)" id="18083" cloneof="Anno 1701 (Europe)">
 		<category>Games</category>
 		<description>Anno 1701 (Germany)</description>
-		<disk name="Anno 1701 (Germany).chd" sha1="a2a119012ae5744569aec73e53d131c0718970f3" />
+		<disk name="Anno 1701 (Germany).delta.chd" sha1="a2a119012ae5744569aec73e53d131c0718970f3" />
 	</machine>
 	<machine name="Anno 1701 (Russia)" id="75120">
 		<category>Games</category>
@@ -14189,15 +14189,15 @@
 		<description>Arma: Queen's Gambit (Europe)</description>
 		<disk name="Arma - Queen's Gambit (Europe).chd" sha1="0be93a8e79666c7b0bfb08d8e4cd45d7f641dfee" />
 	</machine>
-	<machine name="Arma - Queen's Gambit (Japan)" id="136169">
+	<machine name="Arma - Queen's Gambit (Japan)" id="136169" cloneof="Arma - Queen's Gambit (Europe)">
 		<category>Games</category>
 		<description>Arma: Queen's Gambit (Japan)</description>
-		<disk name="Arma - Queen's Gambit (Japan).chd" sha1="8bcf4daf552680e83271360e3b70c8bb18ac5ca1" />
+		<disk name="Arma - Queen's Gambit (Japan).delta.chd" sha1="8bcf4daf552680e83271360e3b70c8bb18ac5ca1" />
 	</machine>
-	<machine name="Arma II - Black Edition (Germany)" id="68140">
+	<machine name="Arma II - Black Edition (Germany)" id="68140" cloneof="Arma II (USA) (Rerelease)">
 		<category>Games</category>
 		<description>Arma II: Black Edition (Germany)</description>
-		<disk name="Arma II - Black Edition (Germany).chd" sha1="0a9ca2514ff1c9718d0206b02b9548e134cc6a37" />
+		<disk name="Arma II - Black Edition (Germany).delta.chd" sha1="0a9ca2514ff1c9718d0206b02b9548e134cc6a37" />
 	</machine>
 	<machine name="Arma II - Operation Arrowhead (Australia)" id="128984" cloneof="Arma II - Reinforcements (Europe) (En,Fr,Es,It,Cs)">
 		<category>Games</category>
@@ -100482,30 +100482,30 @@
 		<description>Grana Embrace Chapter 1: Guranveruditto no Kodomotachi (Japan)</description>
 		<disk name="Grana Embrace Chapter 1 - Guranveruditto no Kodomotachi (Japan).chd" sha1="89b5b02685266309a93ff67a688a8c013fe79a18" />
 	</machine>
-	<machine name="Grand Ages - Rome - Gold Edition (Germany)" id="68139">
+	<machine name="Grand Ages - Rome - Gold Edition (Germany)" id="68139" cloneof="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)">
 		<category>Games</category>
 		<description>Grand Ages: Rome: Gold Edition (Germany)</description>
-		<disk name="Grand Ages - Rome - Gold Edition (Germany).chd" sha1="3d0fec20509a506a76389360a57ae2756becdcf9" />
+		<disk name="Grand Ages - Rome - Gold Edition (Germany).delta.chd" sha1="3d0fec20509a506a76389360a57ae2756becdcf9" />
 	</machine>
 	<machine name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)" id="125820">
 		<category>Games</category>
 		<description>Grand Ages: Rome: Gold Edition (USA) (En,Fr,De)</description>
 		<disk name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De).chd" sha1="64af11954213d457b03f6c73292c29563ec83ccf" />
 	</machine>
-	<machine name="Grand Ages - Rome (Europe) (En,Fr,De)" id="114455">
+	<machine name="Grand Ages - Rome (Europe) (En,Fr,De)" id="114455" cloneof="Grand Ages - Rome (USA)">
 		<category>Games</category>
 		<description>Grand Ages: Rome (Europe) (En,Fr,De)</description>
-		<disk name="Grand Ages - Rome (Europe) (En,Fr,De).chd" sha1="bd9c9c41b25c3b6444e14724d673da45f5e401bb" />
+		<disk name="Grand Ages - Rome (Europe) (En,Fr,De).delta.chd" sha1="bd9c9c41b25c3b6444e14724d673da45f5e401bb" />
 	</machine>
 	<machine name="Grand Ages - Rome (USA)" id="89413">
 		<category>Games</category>
 		<description>Grand Ages: Rome (USA)</description>
 		<disk name="Grand Ages - Rome (USA).chd" sha1="8d4e3f7b25e29d67041a4659d1a7c362800de19b" />
 	</machine>
-	<machine name="Grand Ages - Rome (USA) (Rerelease)" id="58627">
+	<machine name="Grand Ages - Rome (USA) (Rerelease)" id="58627" cloneof="Grand Ages - Rome (USA)">
 		<category>Games</category>
 		<description>Grand Ages: Rome (USA) (Rerelease)</description>
-		<disk name="Grand Ages - Rome (USA) (Rerelease).chd" sha1="8939dc51cabfc6f5139efee941db62bfa4b95546" />
+		<disk name="Grand Ages - Rome (USA) (Rerelease).delta.chd" sha1="8939dc51cabfc6f5139efee941db62bfa4b95546" />
 	</machine>
 	<machine name="Grand Livre - Microsoft Windows 98 (France)" id="98929">
 		<category>Multimedia</category>
@@ -205341,10 +205341,10 @@
 		<description>S.S.D.S.: Setsuna no Akogare (Japan)</description>
 		<disk name="S.S.D.S. - Setsuna no Akogare (Japan).chd" sha1="3b8602690989dbe9f0b208a27b464f19d2de647b" />
 	</machine>
-	<machine name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)" id="51980">
+	<machine name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)" id="51980" cloneof="S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)">
 		<category>Games</category>
 		<description>S.T.A.L.K.E.R.: Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
-		<disk name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease).chd" sha1="3c85902aab4630c2ff1ce949def14c70c8bcec52" />
+		<disk name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease).delta.chd" sha1="3c85902aab4630c2ff1ce949def14c70c8bcec52" />
 	</machine>
 	<machine name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (Soundtrack CD)" id="71432">
 		<category>Multimedia</category>

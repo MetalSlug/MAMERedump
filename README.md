@@ -108,7 +108,7 @@ Bandai - Playdia Quick Interactive System|2026-10-23|37|1|24 GB|18 GB|
 Fujitsu - FM Towns series|2026-11-15|947|2|300 GB|136 GB|136 GB (2)
 Handheld|2026-11-20|271|16|38 GB|28 GB|28 GB (2)
 Hasbro|2026-10-23|143|9|71 GB|32 GB|
-IBM - PC compatible|2026-11-27|53917|8558|64,81 TB|56,59 TB|56,43 TB (332)
+IBM - PC compatible|2026-11-27|53917|8558|64,81 TB|56,59 TB|56,37 TB (352)
 **Mattel - HyperScan**|2026-11-20|8|0|1 GB|505 MB|294 MB (3)
 **Memorex - Visual Information System**|2026-10-23|72|0|17 GB|8 GB|8 GB (1)
 ~~Microsoft - Xbox 360~~|2026-11-26|0|3747|||
@@ -135,7 +135,7 @@ Sony - PlayStation|2026-11-27|10975|11|4,61 TB|2,57 TB|
 VM Labs - NUON|2026-10-23|9|2|12 GB|8 GB|
 **VTech - V.Flash & V.Smile Pro**|2026-11-12|51|0|23 GB|9 GB|
 **ZAPiT Games - Game Wave Family Entertainment System**|2026-10-30|17|0|53 GB|50 GB|
-Total||106474|20814|130,60 TB|92,62 TB|85,12 TB (7729)
+Total||106474|20814|130,60 TB|92,62 TB|85,05 TB (7749)
 
 
 |MAME|Exclusive|Matched|Exclusive Size|Matched Size|

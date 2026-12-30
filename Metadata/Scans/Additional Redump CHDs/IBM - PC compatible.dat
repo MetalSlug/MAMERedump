@@ -3513,7 +3513,7 @@
 		<description>747-400 Professional (Europe) (En,Fr,De)</description>
 		<rom name="747-400 Professional (Europe) (En,Fr,De) (Track 01).bin" size="274814736" crc="874fb96c" md5="b8986345e9a0317133949fbd5a5a6e0c" sha1="b319ecd22c27f344b14ae3457e89f2c58770f08b"/>
 	</game>
-	<game name="747-400X - Queen of the Skies (Europe)" type="dvd" sha1="7e090681e7a19cb9696ba313d9f370316e38733b" size="2236883296" crc="0c61c173" fullsha1="4fbb6cc9ab8d04d1f0fe129960c63c254ab78f66" datasha1="a992c4cb008c3eeb50c695d69989175ba85a6042">
+	<game name="747-400X - Queen of the Skies (Europe)" type="dvd" sha1="7e090681e7a19cb9696ba313d9f370316e38733b" size="2236883296" crc="0c61c173" fullsha1="4fbb6cc9ab8d04d1f0fe129960c63c254ab78f66" datasha1="a992c4cb008c3eeb50c695d69989175ba85a6042" parentsha1="589ef321bc5274fd88a333a3e2f80b004ab5e22b" childsize="1453370711">
 		<category>Games</category>
 		<description>747-400X - Queen of the Skies (Europe)</description>
 		<rom name="747-400X - Queen of the Skies (Europe).bin" size="2324692992" crc="12910a27" md5="94bdbb5e4b4e7fff3149524dd1cca6a2" sha1="a992c4cb008c3eeb50c695d69989175ba85a6042"/>
@@ -4309,16 +4309,6 @@
 	<game name="A400 Airlifter (UK)" type="dvd" sha1="c9750dda3c7193a050785eb5bd4760178d9d9c9e" size="3054089679" crc="312f10e5" fullsha1="589ef321bc5274fd88a333a3e2f80b004ab5e22b" datasha1="1ec040387a3abe451a40d9313112fb4cf5af1fe3">
 		<category>Games</category>
 		<description>A400 Airlifter (UK)</description>
-		<rom name="A400 Airlifter (UK).bin" size="3124199424" crc="5ca5ac23" md5="74d6b438da000cd35cf763b3e4b2ea05" sha1="1ec040387a3abe451a40d9313112fb4cf5af1fe3"/>
-	</game>
-	<game name="A400 Airlifter (UK)\747-400X - Queen of the Skies (Europe)-delta" type="dvd" sha1="" size="" crc="" fullsha1="4fbb6cc9ab8d04d1f0fe129960c63c254ab78f66" datasha1="a992c4cb008c3eeb50c695d69989175ba85a6042" parentsha1="589ef321bc5274fd88a333a3e2f80b004ab5e22b" childsize="1453370711">
-		<category>Games</category>
-		<description>A400 Airlifter (UK)\747-400X - Queen of the Skies (Europe)-delta</description>
-		<rom name="747-400X - Queen of the Skies (Europe)-delta.bin" size="2324692992" crc="12910a27" md5="94bdbb5e4b4e7fff3149524dd1cca6a2" sha1="a992c4cb008c3eeb50c695d69989175ba85a6042"/>
-	</game>
-	<game name="A400 Airlifter (UK)\A400 Airlifter (UK)" type="dvd" sha1="c9750dda3c7193a050785eb5bd4760178d9d9c9e" size="3054089679" crc="312f10e5" fullsha1="589ef321bc5274fd88a333a3e2f80b004ab5e22b" datasha1="1ec040387a3abe451a40d9313112fb4cf5af1fe3">
-		<category>Games</category>
-		<description>A400 Airlifter (UK)\A400 Airlifter (UK)</description>
 		<rom name="A400 Airlifter (UK).bin" size="3124199424" crc="5ca5ac23" md5="74d6b438da000cd35cf763b3e4b2ea05" sha1="1ec040387a3abe451a40d9313112fb4cf5af1fe3"/>
 	</game>
 	<game name="A5 - A Ressha de Ikou 5 (Japan)" type="cd" sha1="4eeb8834ca4a1f84f1dec343a2f3a2e9c4bbca2b" size="285095225" crc="f13287ae" fullsha1="6c8358a9ab48c3ff31f09eaa7f63c6c9d8ce506a" datasha1="51035e684f235841bd18e2cc27677873a8839cf8" rawdatasha1="2f89886a54006a763462a8d7e96781e89aba7bb1" rawdatasize="501963840">
@@ -5903,12 +5893,12 @@
 		<rom name="Action Soccer (Germany) (Rerelease) (Alt) (Track 15).bin" size="6634992" crc="a786e208" md5="8010e28192e12e022078567b02d36ba3" sha1="c412a888d2b4d40f76051ff0bbe883c34351be1c"/>
 		<rom name="Action Soccer (Germany) (Rerelease) (Alt) (Track 16).bin" size="6564432" crc="60ddc6f4" md5="a57fa39e87b242ed0c9491b2f04a5bf3" sha1="6dc8ba0e9f23bf7bca62b82fb51a9a2900a39f06"/>
 	</game>
-	<game name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)" type="dvd" sha1="d2192cfa3581a5fd34ddcc369dee687224aad424" size="7253240820" crc="4a1ffd1b" fullsha1="3ba5e6ad5c7109786392118752812f0d73207de7" datasha1="b5c07de4c95559c799130d327112b5d35b26b09b">
+	<game name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)" type="dvd" sha1="d2192cfa3581a5fd34ddcc369dee687224aad424" size="7253240820" crc="4a1ffd1b" fullsha1="3ba5e6ad5c7109786392118752812f0d73207de7" datasha1="b5c07de4c95559c799130d327112b5d35b26b09b" parentsha1="64af11954213d457b03f6c73292c29563ec83ccf" childsize="4368838704">
 		<category>Games</category>
 		<description>Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)</description>
 		<rom name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition).bin" size="7473594368" crc="8fcada8d" md5="ce8733aea9b1181445534c43a6cc43c4" sha1="b5c07de4c95559c799130d327112b5d35b26b09b"/>
 	</game>
-	<game name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)" type="dvd" sha1="23365ee769c4e35f9ca6e4a356f9e0495524e42d" size="6560083780" crc="4f7b8c71" fullsha1="1b24b96facf5528cf736dabf50cf74fe4717475f" datasha1="1b7f9c56358909e97e0649024f3bdc2fbd6854c6">
+	<game name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)" type="dvd" sha1="23365ee769c4e35f9ca6e4a356f9e0495524e42d" size="6560083780" crc="4f7b8c71" fullsha1="1b24b96facf5528cf736dabf50cf74fe4717475f" datasha1="1b7f9c56358909e97e0649024f3bdc2fbd6854c6" parentsha1="6a57383397096811ec212d423beeef6ac04ae482" childsize="2209911704">
 		<category>Games</category>
 		<description>Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)</description>
 		<rom name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation).bin" size="6876954624" crc="8d5c82ee" md5="ae332a1e8dd81241634139530301c3c2" sha1="1b7f9c56358909e97e0649024f3bdc2fbd6854c6"/>
@@ -9612,7 +9602,7 @@
 		<description>Age of Mythology - Gold Edition (Europe) (De,It) (Disc 2) (Titans Play Disc) (Alt)</description>
 		<rom name="Age of Mythology - Gold Edition (Europe) (De,It) (Disc 2) (Titans Play Disc) (Alt) (Track 01).bin" size="703363248" crc="5f3bad16" md5="bba1b7de3d739428696651bf0b995639" sha1="09528d6dcd97cd2d00ce86eff0e11469e5d9bc66" datasha1="3a0a450bda55680879a4d5e378c3a9697bce3d99" datasize="612452352"/>
 	</game>
-	<game name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)" type="dvd" sha1="eb6b62bca5af09014db0582a6a2b2adf1b7b1607" size="2566557078" crc="487be892" fullsha1="ac3d5797a3534302f6fe92a6ad25024f6568269a" datasha1="09af4a40b281c80aebe29ae93557399b891611d3">
+	<game name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)" type="dvd" sha1="eb6b62bca5af09014db0582a6a2b2adf1b7b1607" size="2566557078" crc="487be892" fullsha1="ac3d5797a3534302f6fe92a6ad25024f6568269a" datasha1="09af4a40b281c80aebe29ae93557399b891611d3" parentsha1="5e4b50c0ad8de150692177f07e535daa2313ad75" childsize="36048">
 		<category>Games</category>
 		<description>Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It).bin" size="7622492160" crc="356ecad4" md5="d3d7a56b9a9710e8530efdba25849ed5" sha1="09af4a40b281c80aebe29ae93557399b891611d3"/>
@@ -9620,16 +9610,6 @@
 	<game name="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)" type="dvd" sha1="c4ca7a43ce739224548c09f7a4a0bd35ae39f074" size="2566584638" crc="1ff58e35" fullsha1="5e4b50c0ad8de150692177f07e535daa2313ad75" datasha1="6c4df9b659c6301a659eafe745fda48ae18cc3ca">
 		<category>Games</category>
 		<description>Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)</description>
-		<rom name="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It).bin" size="7622787072" crc="d9df3c7f" md5="557a53feda7c9abddfe08cc6dc88bb83" sha1="6c4df9b659c6301a659eafe745fda48ae18cc3ca"/>
-	</game>
-	<game name="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)\Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)-delta" type="dvd" sha1="" size="" crc="" fullsha1="ac3d5797a3534302f6fe92a6ad25024f6568269a" datasha1="09af4a40b281c80aebe29ae93557399b891611d3" parentsha1="5e4b50c0ad8de150692177f07e535daa2313ad75" childsize="36048">
-		<category>Games</category>
-		<description>Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)\Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)-delta</description>
-		<rom name="Age of Mythology - Gold Edition (Europe) (En,Fr,De,Es,It)-delta.bin" size="7622492160" crc="356ecad4" md5="d3d7a56b9a9710e8530efdba25849ed5" sha1="09af4a40b281c80aebe29ae93557399b891611d3"/>
-	</game>
-	<game name="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)\Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)" type="dvd" sha1="c4ca7a43ce739224548c09f7a4a0bd35ae39f074" size="2566584638" crc="1ff58e35" fullsha1="5e4b50c0ad8de150692177f07e535daa2313ad75" datasha1="6c4df9b659c6301a659eafe745fda48ae18cc3ca">
-		<category>Games</category>
-		<description>Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)\Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It)</description>
 		<rom name="Age of Mythology - Gold Edition (Europe, Australia) (En,Fr,De,Es,It).bin" size="7622787072" crc="d9df3c7f" md5="557a53feda7c9abddfe08cc6dc88bb83" sha1="6c4df9b659c6301a659eafe745fda48ae18cc3ca"/>
 	</game>
 	<game name="Age of Mythology - Gold Edition (Germany) (Disc 1) (Installations-CD)" type="cd" sha1="1937ec976081a76372261b2edbdf3d56489c82b6" size="502843198" crc="508d4830" fullsha1="809cd10988be993bec86489e6ab7c771c07e014c" datasha1="5d26014fa76cdc0c4bc588db58378e129ca37cac" rawdatasha1="f91763317be06c207060c49cbc4b57982116fcd8" rawdatasize="636126624">
@@ -10319,17 +10299,7 @@
 		<description>Air Conflicts - Secret Wars (Poland)</description>
 		<rom name="Air Conflicts - Secret Wars (Poland).bin" size="1342668800" crc="2f49b7ea" md5="b2d33d575d95e9e300539bae52001379" sha1="a3464c4a56a1c82a86dd8cd9ccfa6a304fe4acc6"/>
 	</game>
-	<game name="Air Conflicts - Secret Wars (Poland)\Air Conflicts - Secret Wars (Poland)" type="dvd" sha1="d5b01b0feb5d48eeef0841a1faafab3102960b7f" size="1338467188" crc="75a77332" fullsha1="10c9f27b6aa0793df9c26960cafc8938efae3c1e" datasha1="a3464c4a56a1c82a86dd8cd9ccfa6a304fe4acc6">
-		<category>Games</category>
-		<description>Air Conflicts - Secret Wars (Poland)\Air Conflicts - Secret Wars (Poland)</description>
-		<rom name="Air Conflicts - Secret Wars (Poland).bin" size="1342668800" crc="2f49b7ea" md5="b2d33d575d95e9e300539bae52001379" sha1="a3464c4a56a1c82a86dd8cd9ccfa6a304fe4acc6"/>
-	</game>
-	<game name="Air Conflicts - Secret Wars (Poland)\Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)-delta" type="dvd" sha1="" size="" crc="" fullsha1="aa7ba13146d91bfb8c5c594bf071df97bc7006c8" datasha1="e6a3464a8a29bc1395fc725295d878fd08572184" parentsha1="10c9f27b6aa0793df9c26960cafc8938efae3c1e" childsize="740322186">
-		<category>Games</category>
-		<description>Air Conflicts - Secret Wars (Poland)\Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)-delta</description>
-		<rom name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)-delta.bin" size="1723858944" crc="a12e25af" md5="74dd5a0a10bec095cd44afe7f4a03d0f" sha1="e6a3464a8a29bc1395fc725295d878fd08572184"/>
-	</game>
-	<game name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)" type="dvd" sha1="8da383b339c127c5d60390170bd0687bdbf575a2" size="1719014148" crc="f854cbf6" fullsha1="aa7ba13146d91bfb8c5c594bf071df97bc7006c8" datasha1="e6a3464a8a29bc1395fc725295d878fd08572184">
+	<game name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)" type="dvd" sha1="8da383b339c127c5d60390170bd0687bdbf575a2" size="1719014148" crc="f854cbf6" fullsha1="aa7ba13146d91bfb8c5c594bf071df97bc7006c8" datasha1="e6a3464a8a29bc1395fc725295d878fd08572184" parentsha1="10c9f27b6aa0793df9c26960cafc8938efae3c1e" childsize="740322186">
 		<category>Games</category>
 		<description>Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)</description>
 		<rom name="Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It).bin" size="1723858944" crc="a12e25af" md5="74dd5a0a10bec095cd44afe7f4a03d0f" sha1="e6a3464a8a29bc1395fc725295d878fd08572184"/>
@@ -10575,7 +10545,7 @@
 		<description>Airbus 2000 (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Airbus 2000 (Europe) (En,Fr,De,Es,It) (Track 01).bin" size="64538880" crc="02d3a6a9" md5="f04a71807c36bf3bba0839d3356490b8" sha1="4c48320aaacb4b7c7af106877a9926454f027085"/>
 	</game>
-	<game name="Airbus Collection (Europe) (En,Fr,De)" type="dvd" sha1="9f663905c14131aac73e7025b02c28d6400394ec" size="3713487012" crc="b5c540fe" fullsha1="32c983cb959e4b20e8197f938731670923bfff19" datasha1="f3744aeee50d982338970089e14768bdf4620c57">
+	<game name="Airbus Collection (Europe) (En,Fr,De)" type="dvd" sha1="9f663905c14131aac73e7025b02c28d6400394ec" size="3713487012" crc="b5c540fe" fullsha1="32c983cb959e4b20e8197f938731670923bfff19" datasha1="f3744aeee50d982338970089e14768bdf4620c57" parentsha1="27a5ecfd52556bc9a8f55ffa6cfaa91c69549959" childsize="2959372371">
 		<category>Games</category>
 		<description>Airbus Collection (Europe) (En,Fr,De)</description>
 		<rom name="Airbus Collection (Europe) (En,Fr,De).bin" size="3822944256" crc="d177c3ed" md5="99544f03158ea4e38dfc58685ccda8eb" sha1="f3744aeee50d982338970089e14768bdf4620c57"/>
@@ -10583,16 +10553,6 @@
 	<game name="Airbus Series Volume 1 (USA) (En,Fr,De)" type="dvd" sha1="829fc9ff17bde81f08ce5f0a2caa266cee7e7061" size="2846964680" crc="e00ae830" fullsha1="27a5ecfd52556bc9a8f55ffa6cfaa91c69549959" datasha1="19627a10b80903598eae022998b02824bdfa447e">
 		<category>Games</category>
 		<description>Airbus Series Volume 1 (USA) (En,Fr,De)</description>
-		<rom name="Airbus Series Volume 1 (USA) (En,Fr,De).bin" size="2865201152" crc="fde5c6fd" md5="fae5df2ebb20e208c7b54c4c33dec8f4" sha1="19627a10b80903598eae022998b02824bdfa447e"/>
-	</game>
-	<game name="Airbus Series Volume 1 (USA) (En,Fr,De)\Airbus Collection (Europe) (En,Fr,De)-delta" type="dvd" sha1="" size="" crc="" fullsha1="32c983cb959e4b20e8197f938731670923bfff19" datasha1="f3744aeee50d982338970089e14768bdf4620c57" parentsha1="27a5ecfd52556bc9a8f55ffa6cfaa91c69549959" childsize="2959372371">
-		<category>Games</category>
-		<description>Airbus Series Volume 1 (USA) (En,Fr,De)\Airbus Collection (Europe) (En,Fr,De)-delta</description>
-		<rom name="Airbus Collection (Europe) (En,Fr,De)-delta.bin" size="3822944256" crc="d177c3ed" md5="99544f03158ea4e38dfc58685ccda8eb" sha1="f3744aeee50d982338970089e14768bdf4620c57"/>
-	</game>
-	<game name="Airbus Series Volume 1 (USA) (En,Fr,De)\Airbus Series Volume 1 (USA) (En,Fr,De)" type="dvd" sha1="829fc9ff17bde81f08ce5f0a2caa266cee7e7061" size="2846964680" crc="e00ae830" fullsha1="27a5ecfd52556bc9a8f55ffa6cfaa91c69549959" datasha1="19627a10b80903598eae022998b02824bdfa447e">
-		<category>Games</category>
-		<description>Airbus Series Volume 1 (USA) (En,Fr,De)\Airbus Series Volume 1 (USA) (En,Fr,De)</description>
 		<rom name="Airbus Series Volume 1 (USA) (En,Fr,De).bin" size="2865201152" crc="fde5c6fd" md5="fae5df2ebb20e208c7b54c4c33dec8f4" sha1="19627a10b80903598eae022998b02824bdfa447e"/>
 	</game>
 	<game name="Airbus Series Volume 2 (Europe)" type="cd" sha1="645c4d2fb138ad7dd57bc404af5fa496aec063e6" size="737134794" crc="d11651de" fullsha1="8341dadb14342ca9d8f6b3576f962aa57a93a190" datasha1="cc4ed204d5b8ea7fce2d9f3477cac1764d8f9add" rawdatasha1="8b6c3afda008b52687b7f87ff4919673e77c363c" rawdatasize="842611056">
@@ -11361,17 +11321,7 @@
 		<description>Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It) (Rerelease)</description>
 		<rom name="Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It) (Rerelease).bin" size="2173468672" crc="f2eaf5aa" md5="a26d21467188cd9e30f772280952fdba" sha1="1e9d0cd61b48d104e2c7cdcabbca13b945503dc6"/>
 	</game>
-	<game name="Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)\Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)" type="dvd" sha1="b25ba5a6307fdab6102cc375595b938fc3b5c52b" size="2103313037" crc="143bfc54" fullsha1="6dd06b124d911cc8e3e0e05b0f73dd7c284505b2" datasha1="8db194f16f49e004539bb7ad289cf3d6b2964f3a">
-		<category>Games</category>
-		<description>Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)\Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)</description>
-		<rom name="Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It).bin" size="2172866560" crc="e4eb9f32" md5="d0714494644aa074c76e08f73508757b" sha1="8db194f16f49e004539bb7ad289cf3d6b2964f3a"/>
-	</game>
-	<game name="Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)\Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)-delta" type="dvd" sha1="" size="" crc="" fullsha1="bfed19878983e697546e363bc53c914e49962b57" datasha1="42c58d33f2e9813fea25bc731146c870793f8d74" parentsha1="6dd06b124d911cc8e3e0e05b0f73dd7c284505b2" childsize="1563">
-		<category>Games</category>
-		<description>Alan Wake's American Nightmare (Europe) (En,Ja,Fr,De,Es,It)\Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)-delta</description>
-		<rom name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)-delta.bin" size="2172878848" crc="7011d0ed" md5="ac827f987718ec283088c795d173d6ae" sha1="42c58d33f2e9813fea25bc731146c870793f8d74"/>
-	</game>
-	<game name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)" type="dvd" sha1="ba31a0f71ec5d95e6329efbda12ee8628721511e" size="2103312421" crc="b28bc22d" fullsha1="bfed19878983e697546e363bc53c914e49962b57" datasha1="42c58d33f2e9813fea25bc731146c870793f8d74">
+	<game name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)" type="dvd" sha1="ba31a0f71ec5d95e6329efbda12ee8628721511e" size="2103312421" crc="b28bc22d" fullsha1="bfed19878983e697546e363bc53c914e49962b57" datasha1="42c58d33f2e9813fea25bc731146c870793f8d74" parentsha1="6dd06b124d911cc8e3e0e05b0f73dd7c284505b2" childsize="1563">
 		<category>Games</category>
 		<description>Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu)</description>
 		<rom name="Alan Wake's American Nightmare (Poland) (En,Ja,Fr,De,Es,It,Pl,Ru,Cs,Hu).bin" size="2172878848" crc="7011d0ed" md5="ac827f987718ec283088c795d173d6ae" sha1="42c58d33f2e9813fea25bc731146c870793f8d74"/>
@@ -11801,37 +11751,17 @@
 		<description>Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)</description>
 		<rom name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1).bin" size="8189050880" crc="e305979e" md5="a547d1f5be99a96fca75d573dfd1023d" sha1="f06bfd91fd83832bf6a8551b22483a75d305c2c8"/>
 	</game>
-	<game name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)\Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)" type="dvd" sha1="fb36aec548b017f6fb47a9481b82d642271f0568" size="8188907162" crc="6104562f" fullsha1="eb20d5429c0be163c936bf889964ebfe2d450e70" datasha1="f06bfd91fd83832bf6a8551b22483a75d305c2c8">
-		<category>Games</category>
-		<description>Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)\Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)</description>
-		<rom name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1).bin" size="8189050880" crc="e305979e" md5="a547d1f5be99a96fca75d573dfd1023d" sha1="f06bfd91fd83832bf6a8551b22483a75d305c2c8"/>
-	</game>
-	<game name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)\Alien - Isolation (Russia) (Disc 1)-delta" type="dvd" sha1="" size="" crc="" fullsha1="dbd696840e196bafc9906f2afa9ff1c76893136b" datasha1="10833ffbeb044119daa7ee13fc127609f7580226" parentsha1="eb20d5429c0be163c936bf889964ebfe2d450e70" childsize="10503">
-		<category>Games</category>
-		<description>Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1)\Alien - Isolation (Russia) (Disc 1)-delta</description>
-		<rom name="Alien - Isolation (Russia) (Disc 1)-delta.bin" size="8189018112" crc="49c9e6d6" md5="1c2136ea8749b4058ab904c5d45685fe" sha1="10833ffbeb044119daa7ee13fc127609f7580226"/>
-	</game>
 	<game name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)" type="dvd" sha1="9494ed5ef06cef3f42c811fc29a64b447c98c07d" size="7010417431" crc="3058ac61" fullsha1="20f5ad47ac281b9a6e8fcb6ab929f8658a60710c" datasha1="263209e9217a826c26e1116cfc36342a370de43e">
 		<category>Games</category>
 		<description>Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)</description>
 		<rom name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2).bin" size="7007698944" crc="b7b73e7f" md5="c71e470a29cf3ab0977fc91a9aacef5c" sha1="263209e9217a826c26e1116cfc36342a370de43e"/>
 	</game>
-	<game name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)\Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)" type="dvd" sha1="9494ed5ef06cef3f42c811fc29a64b447c98c07d" size="7010417431" crc="3058ac61" fullsha1="20f5ad47ac281b9a6e8fcb6ab929f8658a60710c" datasha1="263209e9217a826c26e1116cfc36342a370de43e">
-		<category>Games</category>
-		<description>Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)\Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)</description>
-		<rom name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2).bin" size="7007698944" crc="b7b73e7f" md5="c71e470a29cf3ab0977fc91a9aacef5c" sha1="263209e9217a826c26e1116cfc36342a370de43e"/>
-	</game>
-	<game name="Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)\Alien - Isolation (Russia) (Disc 2)-delta" type="dvd" sha1="" size="" crc="" fullsha1="7473834efe15d8d8324dd1a93d9cb6dae6a95632" datasha1="0909ba866589356ec4456294b7b3105e3cf77e73" parentsha1="20f5ad47ac281b9a6e8fcb6ab929f8658a60710c" childsize="8738">
-		<category>Games</category>
-		<description>Alien - Isolation (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2)\Alien - Isolation (Russia) (Disc 2)-delta</description>
-		<rom name="Alien - Isolation (Russia) (Disc 2)-delta.bin" size="7007666176" crc="b65fb7d9" md5="3047f05e4825f2862e64bd72173880c7" sha1="0909ba866589356ec4456294b7b3105e3cf77e73"/>
-	</game>
-	<game name="Alien - Isolation (Russia) (Disc 1)" type="dvd" sha1="c52120fa4b0ffe28f933e95e1ba7b425830c6666" size="8188904641" crc="2f0f56f9" fullsha1="dbd696840e196bafc9906f2afa9ff1c76893136b" datasha1="10833ffbeb044119daa7ee13fc127609f7580226">
+	<game name="Alien - Isolation (Russia) (Disc 1)" type="dvd" sha1="c52120fa4b0ffe28f933e95e1ba7b425830c6666" size="8188904641" crc="2f0f56f9" fullsha1="dbd696840e196bafc9906f2afa9ff1c76893136b" datasha1="10833ffbeb044119daa7ee13fc127609f7580226" parentsha1="eb20d5429c0be163c936bf889964ebfe2d450e70" childsize="10503">
 		<category>Games</category>
 		<description>Alien - Isolation (Russia) (Disc 1)</description>
 		<rom name="Alien - Isolation (Russia) (Disc 1).bin" size="8189018112" crc="49c9e6d6" md5="1c2136ea8749b4058ab904c5d45685fe" sha1="10833ffbeb044119daa7ee13fc127609f7580226"/>
 	</game>
-	<game name="Alien - Isolation (Russia) (Disc 2)" type="dvd" sha1="a00b599ca5bdad35c438bfcad1cca3944e6a511a" size="7010416020" crc="2e271173" fullsha1="7473834efe15d8d8324dd1a93d9cb6dae6a95632" datasha1="0909ba866589356ec4456294b7b3105e3cf77e73">
+	<game name="Alien - Isolation (Russia) (Disc 2)" type="dvd" sha1="a00b599ca5bdad35c438bfcad1cca3944e6a511a" size="7010416020" crc="2e271173" fullsha1="7473834efe15d8d8324dd1a93d9cb6dae6a95632" datasha1="0909ba866589356ec4456294b7b3105e3cf77e73" parentsha1="20f5ad47ac281b9a6e8fcb6ab929f8658a60710c" childsize="8738">
 		<category>Games</category>
 		<description>Alien - Isolation (Russia) (Disc 2)</description>
 		<rom name="Alien - Isolation (Russia) (Disc 2).bin" size="7007666176" crc="b65fb7d9" md5="3047f05e4825f2862e64bd72173880c7" sha1="0909ba866589356ec4456294b7b3105e3cf77e73"/>
@@ -12680,12 +12610,12 @@
 		<description>Aliens in the House (Germany)</description>
 		<rom name="Aliens in the House (Germany) (Track 01).bin" size="742954464" crc="12e2ea82" md5="b17b4a01c5e70d704a8101324769878e" sha1="80378dc7b7b101723345c49e729ad805c3a468b1"/>
 	</game>
-	<game name="Aliens vs. Predator (Australia) (Disc 1)" type="dvd" sha1="c6076ca88eae34ea70b76850235d176a60ec5dd4" size="8467412000" crc="acae1dc9" fullsha1="7c18172368d2489d35d0829b04e0d082734a3d39" datasha1="baf85476420c8b54a1d1b6aea5a21663435347d5">
+	<game name="Aliens vs. Predator (Australia) (Disc 1)" type="dvd" sha1="c6076ca88eae34ea70b76850235d176a60ec5dd4" size="8467412000" crc="acae1dc9" fullsha1="7c18172368d2489d35d0829b04e0d082734a3d39" datasha1="baf85476420c8b54a1d1b6aea5a21663435347d5" parentsha1="40ee51a7959118c167aab6160870c498625e451e" childsize="4263">
 		<category>Games</category>
 		<description>Aliens vs. Predator (Australia) (Disc 1)</description>
 		<rom name="Aliens vs. Predator (Australia) (Disc 1).bin" size="8499036160" crc="25f65a97" md5="fa1c80508eee14801392970cc3ecf991" sha1="baf85476420c8b54a1d1b6aea5a21663435347d5"/>
 	</game>
-	<game name="Aliens vs. Predator (Australia) (Disc 2)" type="dvd" sha1="9610c9c7da13f8d716885c32f790cc0266230c13" size="8442332609" crc="ef6c8e50" fullsha1="5d865d498243359e72e323a51bf1fe2d9148259a" datasha1="af86d668500f62fb965a1dd9d9bfc46e6cafdc6a">
+	<game name="Aliens vs. Predator (Australia) (Disc 2)" type="dvd" sha1="9610c9c7da13f8d716885c32f790cc0266230c13" size="8442332609" crc="ef6c8e50" fullsha1="5d865d498243359e72e323a51bf1fe2d9148259a" datasha1="af86d668500f62fb965a1dd9d9bfc46e6cafdc6a" parentsha1="7f335fbbd6e52cc3077145e351b9458c7506fbbc" childsize="3950">
 		<category>Games</category>
 		<description>Aliens vs. Predator (Australia) (Disc 2)</description>
 		<rom name="Aliens vs. Predator (Australia) (Disc 2).bin" size="8439136256" crc="62abe39c" md5="9b1d6e735855d22f204296605a4d6435" sha1="af86d668500f62fb965a1dd9d9bfc46e6cafdc6a"/>
@@ -12695,29 +12625,9 @@
 		<description>Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)</description>
 		<rom name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1).bin" size="8498708480" crc="4a0706e8" md5="7ccb5321baad5bbc5280f4bce1cb940a" sha1="72184348363a223deae1c812fdf14b827194cebd"/>
 	</game>
-	<game name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)\Aliens vs. Predator (Australia) (Disc 1)-delta" type="dvd" sha1="" size="" crc="" fullsha1="7c18172368d2489d35d0829b04e0d082734a3d39" datasha1="baf85476420c8b54a1d1b6aea5a21663435347d5" parentsha1="40ee51a7959118c167aab6160870c498625e451e" childsize="4263">
-		<category>Games</category>
-		<description>Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)\Aliens vs. Predator (Australia) (Disc 1)-delta</description>
-		<rom name="Aliens vs. Predator (Australia) (Disc 1)-delta.bin" size="8499036160" crc="25f65a97" md5="fa1c80508eee14801392970cc3ecf991" sha1="baf85476420c8b54a1d1b6aea5a21663435347d5"/>
-	</game>
-	<game name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)\Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)" type="dvd" sha1="d34ddd8b28040290ddc513894369ead642bdcea9" size="8467411997" crc="18033932" fullsha1="40ee51a7959118c167aab6160870c498625e451e" datasha1="72184348363a223deae1c812fdf14b827194cebd">
-		<category>Games</category>
-		<description>Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)\Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1)</description>
-		<rom name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 1).bin" size="8498708480" crc="4a0706e8" md5="7ccb5321baad5bbc5280f4bce1cb940a" sha1="72184348363a223deae1c812fdf14b827194cebd"/>
-	</game>
 	<game name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)" type="dvd" sha1="c077d74bb2f7f2e75a84ca6d2271aa633ae1c0cd" size="8442332606" crc="3add74ac" fullsha1="7f335fbbd6e52cc3077145e351b9458c7506fbbc" datasha1="e408327a1fe427bedcf1d63831b8b25a672efc4a">
 		<category>Games</category>
 		<description>Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)</description>
-		<rom name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2).bin" size="8438808576" crc="54c23c60" md5="89949b2b9cfb9b5472603e68861af56c" sha1="e408327a1fe427bedcf1d63831b8b25a672efc4a"/>
-	</game>
-	<game name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)\Aliens vs. Predator (Australia) (Disc 2)-delta" type="dvd" sha1="" size="" crc="" fullsha1="5d865d498243359e72e323a51bf1fe2d9148259a" datasha1="af86d668500f62fb965a1dd9d9bfc46e6cafdc6a" parentsha1="7f335fbbd6e52cc3077145e351b9458c7506fbbc" childsize="3950">
-		<category>Games</category>
-		<description>Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)\Aliens vs. Predator (Australia) (Disc 2)-delta</description>
-		<rom name="Aliens vs. Predator (Australia) (Disc 2)-delta.bin" size="8439136256" crc="62abe39c" md5="9b1d6e735855d22f204296605a4d6435" sha1="af86d668500f62fb965a1dd9d9bfc46e6cafdc6a"/>
-	</game>
-	<game name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)\Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)" type="dvd" sha1="c077d74bb2f7f2e75a84ca6d2271aa633ae1c0cd" size="8442332606" crc="3add74ac" fullsha1="7f335fbbd6e52cc3077145e351b9458c7506fbbc" datasha1="e408327a1fe427bedcf1d63831b8b25a672efc4a">
-		<category>Games</category>
-		<description>Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)\Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2)</description>
 		<rom name="Aliens vs. Predator (USA) (En,Fr,De,Es,It) (Disc 2).bin" size="8438808576" crc="54c23c60" md5="89949b2b9cfb9b5472603e68861af56c" sha1="e408327a1fe427bedcf1d63831b8b25a672efc4a"/>
 	</game>
 	<game name="Alisa - V pogone za mechtoj (Russia) (Disc 1)" type="cd" sha1="dcbe91f5e265beb493004eb043caea3b1a4a8c2a" size="685499982" crc="50894440" fullsha1="a7ddda3ad9bd42d7c52007160c9933b897ffb813" datasha1="6ca3d1eb615832b5229ff2cc094dc3bff1802ec1">
@@ -13730,20 +13640,10 @@
 		<description>Alone in the Dark - The New Nightmare (Germany) (Rerelease)</description>
 		<rom name="Alone in the Dark - The New Nightmare (Germany) (Rerelease).bin" size="1666711552" crc="cd51467c" md5="66edba56f158dc41e55c87428ca3a3a6" sha1="68d5fbab231d8e5e2dd5208a1a699900b5c71dbf"/>
 	</game>
-	<game name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)" type="dvd" sha1="9f5ccce7f695d0cd51733a5b2a26e0856d467b67" size="1538298857" crc="18c19266" fullsha1="afc8cf24527d8a0aee2a72a0cdb044a8b0a133a0" datasha1="47e4b7b643e8f39a3348b1fe0f3da8473511ca14">
+	<game name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)" type="dvd" sha1="9f5ccce7f695d0cd51733a5b2a26e0856d467b67" size="1538298857" crc="18c19266" fullsha1="afc8cf24527d8a0aee2a72a0cdb044a8b0a133a0" datasha1="47e4b7b643e8f39a3348b1fe0f3da8473511ca14" parentsha1="51dbe39ac8facc86b25a23c754834a313fb4c424" childsize="2477930">
 		<category>Games</category>
 		<description>Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)</description>
 		<rom name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28).bin" size="1670053888" crc="2055e77c" md5="dc772aa8ef0eeeabcf0279dc7e22c1f7" sha1="47e4b7b643e8f39a3348b1fe0f3da8473511ca14"/>
-	</game>
-	<game name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)\Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)-delta" type="dvd" sha1="" size="" crc="" fullsha1="afc8cf24527d8a0aee2a72a0cdb044a8b0a133a0" datasha1="47e4b7b643e8f39a3348b1fe0f3da8473511ca14" parentsha1="51dbe39ac8facc86b25a23c754834a313fb4c424" childsize="2477930">
-		<category>Games</category>
-		<description>Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)\Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)-delta</description>
-		<rom name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2005-01-28)-delta.bin" size="1670053888" crc="2055e77c" md5="dc772aa8ef0eeeabcf0279dc7e22c1f7" sha1="47e4b7b643e8f39a3348b1fe0f3da8473511ca14"/>
-	</game>
-	<game name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)\Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)" type="dvd" sha1="5e966d08bdcdbb0b893a8b9f7e981f9fcce071a5" size="1538595110" crc="60cf53fe" fullsha1="51dbe39ac8facc86b25a23c754834a313fb4c424" datasha1="68d5fbab231d8e5e2dd5208a1a699900b5c71dbf">
-		<category>Games</category>
-		<description>Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)\Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02)</description>
-		<rom name="Alone in the Dark - The New Nightmare (Germany) (Rerelease) (2006-03-02).bin" size="1666711552" crc="cd51467c" md5="66edba56f158dc41e55c87428ca3a3a6" sha1="68d5fbab231d8e5e2dd5208a1a699900b5c71dbf"/>
 	</game>
 	<game name="Alone in the Dark - The New Nightmare (Greece) (Covermount)" type="dvd" sha1="2fe5ef3c6322f612782e00dd0ab5a4eeed135681" size="1561458132" crc="9d6925e3" fullsha1="e59ef85bcc4d7c3ed04c365cd172a8bd309e3e8f" datasha1="31249f36141322070d0d4e0bbda61d8415be90b9">
 		<category>Games</category>
@@ -17665,17 +17565,7 @@
 		<description>Anno 1404 - Venedig (Germany)</description>
 		<rom name="Anno 1404 - Venedig (Germany).bin" size="829587456" crc="24f4cb5c" md5="375ae2157ab10e2972554c9e4605c02a" sha1="4a63b7ac90036d02fc0c0c793a3b18507a650cd7"/>
 	</game>
-	<game name="Anno 1404 - Venedig (Germany)\Anno 1404 - Venedig (Germany)" type="dvd" sha1="23308f6c9a270fbec3b7ecfbe4ae683ff433d111" size="803120846" crc="b6429b5f" fullsha1="047f336733f5d865a4f8b2164403834bf36a439b" datasha1="4a63b7ac90036d02fc0c0c793a3b18507a650cd7">
-		<category>Games</category>
-		<description>Anno 1404 - Venedig (Germany)\Anno 1404 - Venedig (Germany)</description>
-		<rom name="Anno 1404 - Venedig (Germany).bin" size="829587456" crc="24f4cb5c" md5="375ae2157ab10e2972554c9e4605c02a" sha1="4a63b7ac90036d02fc0c0c793a3b18507a650cd7"/>
-	</game>
-	<game name="Anno 1404 - Venedig (Germany)\Anno 1404 - Wenecja (Poland)-delta" type="dvd" sha1="" size="" crc="" fullsha1="24362173ce7fa46552483ef81a8f3b0b840fad6c" datasha1="f1a4648f1279573cfc7c2e2a13d30f4329ce2d9e" parentsha1="047f336733f5d865a4f8b2164403834bf36a439b" childsize="468052122">
-		<category>Games</category>
-		<description>Anno 1404 - Venedig (Germany)\Anno 1404 - Wenecja (Poland)-delta</description>
-		<rom name="Anno 1404 - Wenecja (Poland)-delta.bin" size="931397632" crc="fdc1423f" md5="c6decbe1ecccb718fd8c8dc096c73590" sha1="f1a4648f1279573cfc7c2e2a13d30f4329ce2d9e"/>
-	</game>
-	<game name="Anno 1404 - Wenecja (Poland)" type="dvd" sha1="79aa7d4d06ec84590fdcd077a7bd10108af7bcd6" size="901332961" crc="87d65b65" fullsha1="24362173ce7fa46552483ef81a8f3b0b840fad6c" datasha1="f1a4648f1279573cfc7c2e2a13d30f4329ce2d9e">
+	<game name="Anno 1404 - Wenecja (Poland)" type="dvd" sha1="79aa7d4d06ec84590fdcd077a7bd10108af7bcd6" size="901332961" crc="87d65b65" fullsha1="24362173ce7fa46552483ef81a8f3b0b840fad6c" datasha1="f1a4648f1279573cfc7c2e2a13d30f4329ce2d9e" parentsha1="047f336733f5d865a4f8b2164403834bf36a439b" childsize="468052122">
 		<category>Games</category>
 		<description>Anno 1404 - Wenecja (Poland)</description>
 		<rom name="Anno 1404 - Wenecja (Poland).bin" size="931397632" crc="fdc1423f" md5="c6decbe1ecccb718fd8c8dc096c73590" sha1="f1a4648f1279573cfc7c2e2a13d30f4329ce2d9e"/>
@@ -17856,17 +17746,7 @@
 		<description>Anno 1701 (Europe)</description>
 		<rom name="Anno 1701 (Europe).bin" size="4697497600" crc="d228c701" md5="8e1cb9d0334bfb4266953a3e0051d210" sha1="53b0aae28775c588fd2133adf6775060864e604e"/>
 	</game>
-	<game name="Anno 1701 (Europe)\Anno 1701 (Europe)" type="dvd" sha1="11283e7a35955cd9da2209293446f4047e63bdba" size="4638376719" crc="b30da243" fullsha1="3f1ea926af52e11bc9caaafa6ef728073564b03f" datasha1="53b0aae28775c588fd2133adf6775060864e604e">
-		<category>Games</category>
-		<description>Anno 1701 (Europe)\Anno 1701 (Europe)</description>
-		<rom name="Anno 1701 (Europe).bin" size="4697497600" crc="d228c701" md5="8e1cb9d0334bfb4266953a3e0051d210" sha1="53b0aae28775c588fd2133adf6775060864e604e"/>
-	</game>
-	<game name="Anno 1701 (Europe)\Anno 1701 (Germany)-delta" type="dvd" sha1="" size="" crc="" fullsha1="a2a119012ae5744569aec73e53d131c0718970f3" datasha1="b67484116366fd96378e2ae52a93b4a8f33bd6ee" parentsha1="3f1ea926af52e11bc9caaafa6ef728073564b03f" childsize="819307050">
-		<category>Games</category>
-		<description>Anno 1701 (Europe)\Anno 1701 (Germany)-delta</description>
-		<rom name="Anno 1701 (Germany)-delta.bin" size="4697497600" crc="4e5fac78" md5="9b82ca0db9125e8243b77120626c4476" sha1="b67484116366fd96378e2ae52a93b4a8f33bd6ee"/>
-	</game>
-	<game name="Anno 1701 (Germany)" type="dvd" sha1="93dec8d0e4702de2f82d48786d9b88c219ffb945" size="4650067868" crc="80734aa6" fullsha1="a2a119012ae5744569aec73e53d131c0718970f3" datasha1="b67484116366fd96378e2ae52a93b4a8f33bd6ee">
+	<game name="Anno 1701 (Germany)" type="dvd" sha1="93dec8d0e4702de2f82d48786d9b88c219ffb945" size="4650067868" crc="80734aa6" fullsha1="a2a119012ae5744569aec73e53d131c0718970f3" datasha1="b67484116366fd96378e2ae52a93b4a8f33bd6ee" parentsha1="3f1ea926af52e11bc9caaafa6ef728073564b03f" childsize="819307050">
 		<category>Games</category>
 		<description>Anno 1701 (Germany)</description>
 		<rom name="Anno 1701 (Germany).bin" size="4697497600" crc="4e5fac78" md5="9b82ca0db9125e8243b77120626c4476" sha1="b67484116366fd96378e2ae52a93b4a8f33bd6ee"/>
@@ -20129,7 +20009,7 @@
 		<description>ArmA II (USA)</description>
 		<rom name="ArmA II (USA).bin" size="8251801600" crc="a0bc3285" md5="184ea3c69456971ce8d1eaceb845aade" sha1="d346ba8ab3f659b7c5442738820e2a5ec973f03d"/>
 	</game>
-	<game name="ArmA II - Black Edition (Germany)" type="dvd" sha1="bc3e0fca57bb7644615e35af0ce4fdd8dd373009" size="8501610321" crc="32524dff" fullsha1="0a9ca2514ff1c9718d0206b02b9548e134cc6a37" datasha1="ffd54bfe0f41e830cf44278121a5ccb9ba6b095d">
+	<game name="ArmA II - Black Edition (Germany)" type="dvd" sha1="bc3e0fca57bb7644615e35af0ce4fdd8dd373009" size="8501610321" crc="32524dff" fullsha1="0a9ca2514ff1c9718d0206b02b9548e134cc6a37" datasha1="ffd54bfe0f41e830cf44278121a5ccb9ba6b095d" parentsha1="4bc1ecfb00a31fca11baf918ecc3bd6ff12f4094" childsize="5152019862">
 		<category>Games</category>
 		<description>ArmA II - Black Edition (Germany)</description>
 		<rom name="ArmA II - Black Edition (Germany).bin" size="8536358912" crc="007a814f" md5="09bd99286e44881f9a5e29ea18d5289f" sha1="ffd54bfe0f41e830cf44278121a5ccb9ba6b095d"/>
@@ -20149,17 +20029,7 @@
 		<description>Arma - Combat Operations (USA)</description>
 		<rom name="Arma - Combat Operations (USA).bin" size="3048421376" crc="16d08e4d" md5="d7d5edc3ab970016ac2a75ef99aacf2c" sha1="f776104f2d3ccb186b940c4ac43d3b14cf69f7da"/>
 	</game>
-	<game name="Arma - Queen's Gambit (Europe)\Arma - Queen's Gambit (Europe)" type="dvd" sha1="e9120f3850b1cf5a0e8becff3184b0fff6b944cc" size="2194858444" crc="6f61edd6" fullsha1="0be93a8e79666c7b0bfb08d8e4cd45d7f641dfee" datasha1="c03458f0266bcf41573c69112266ea6d6da74c94">
-		<category>Games</category>
-		<description>Arma - Queen's Gambit (Europe)\Arma - Queen's Gambit (Europe)</description>
-		<rom name="Arma - Queen's Gambit (Europe).bin" size="2203142144" crc="a9b15833" md5="29cb6467b243c91a5c4d7e8b6deb0a10" sha1="c03458f0266bcf41573c69112266ea6d6da74c94"/>
-	</game>
-	<game name="Arma - Queen's Gambit (Europe)\Arma - Queen's Gambit (Japan)-delta" type="dvd" sha1="" size="" crc="" fullsha1="8bcf4daf552680e83271360e3b70c8bb18ac5ca1" datasha1="586e06552732edeb147b023fe98fc9c63b0e1263" parentsha1="0be93a8e79666c7b0bfb08d8e4cd45d7f641dfee" childsize="357870">
-		<category>Games</category>
-		<description>Arma - Queen's Gambit (Europe)\Arma - Queen's Gambit (Japan)-delta</description>
-		<rom name="Arma - Queen's Gambit (Japan)-delta.bin" size="2202796032" crc="6ee2e7ad" md5="5aa94f5e4913dc6494f887769e9ca167" sha1="586e06552732edeb147b023fe98fc9c63b0e1263"/>
-	</game>
-	<game name="Arma - Queen's Gambit (Japan)" type="dvd" sha1="c5d2778d19e0187d035426e24b85e1c94158adb7" size="2194845025" crc="2d66a5a4" fullsha1="8bcf4daf552680e83271360e3b70c8bb18ac5ca1" datasha1="586e06552732edeb147b023fe98fc9c63b0e1263">
+	<game name="Arma - Queen's Gambit (Japan)" type="dvd" sha1="c5d2778d19e0187d035426e24b85e1c94158adb7" size="2194845025" crc="2d66a5a4" fullsha1="8bcf4daf552680e83271360e3b70c8bb18ac5ca1" datasha1="586e06552732edeb147b023fe98fc9c63b0e1263" parentsha1="0be93a8e79666c7b0bfb08d8e4cd45d7f641dfee" childsize="357870">
 		<category>Games</category>
 		<description>Arma - Queen's Gambit (Japan)</description>
 		<rom name="Arma - Queen's Gambit (Japan).bin" size="2202796032" crc="6ee2e7ad" md5="5aa94f5e4913dc6494f887769e9ca167" sha1="586e06552732edeb147b023fe98fc9c63b0e1263"/>
@@ -20173,16 +20043,6 @@
 		<category>Games</category>
 		<description>Arma II (USA) (Rerelease)</description>
 		<rom name="Arma II (USA) (Rerelease).bin" size="8318681088" crc="d913b339" md5="a193ab2df701e880c1bea00d726b6290" sha1="e625c3dce20989ddc8e5e428e07c4658f9856e72"/>
-	</game>
-	<game name="Arma II (USA) (Rerelease)\Arma II (USA) (Rerelease)" type="dvd" sha1="b6cefe1b4e9dcaa66d9eb36000a15659f6b59d98" size="8289944556" crc="bde783c2" fullsha1="4bc1ecfb00a31fca11baf918ecc3bd6ff12f4094" datasha1="e625c3dce20989ddc8e5e428e07c4658f9856e72">
-		<category>Games</category>
-		<description>Arma II (USA) (Rerelease)\Arma II (USA) (Rerelease)</description>
-		<rom name="Arma II (USA) (Rerelease).bin" size="8318681088" crc="d913b339" md5="a193ab2df701e880c1bea00d726b6290" sha1="e625c3dce20989ddc8e5e428e07c4658f9856e72"/>
-	</game>
-	<game name="Arma II (USA) (Rerelease)\Arma II - Black Edition (Germany)-delta" type="dvd" sha1="" size="" crc="" fullsha1="0a9ca2514ff1c9718d0206b02b9548e134cc6a37" datasha1="ffd54bfe0f41e830cf44278121a5ccb9ba6b095d" parentsha1="4bc1ecfb00a31fca11baf918ecc3bd6ff12f4094" childsize="5152019862">
-		<category>Games</category>
-		<description>Arma II (USA) (Rerelease)\Arma II - Black Edition (Germany)-delta</description>
-		<rom name="Arma II - Black Edition (Germany)-delta.bin" size="8536358912" crc="007a814f" md5="09bd99286e44881f9a5e29ea18d5289f" sha1="ffd54bfe0f41e830cf44278121a5ccb9ba6b095d"/>
 	</game>
 	<game name="Arma II - Operation Arrowhead (Australia)" type="dvd" sha1="3057d5c6bfe75094cc11b5a37a1734bc8bf6f507" size="6613387902" crc="a085503b" fullsha1="7b0775ea751938b6faa8c8b2c15b4ff053779272" datasha1="860eb52d349bbd8b92862c5188c1546ed9f9404e" parentsha1="039e50e67dc14b5c044292097948d3e28a464ff5" childsize="1562291786">
 		<category>Games</category>
@@ -126648,7 +126508,7 @@
 		<description>Grana Embrace Chapter 1 - Guranveruditto no Kodomo-tachi (Japan)</description>
 		<rom name="Grana Embrace Chapter 1 - Guranveruditto no Kodomo-tachi (Japan) (Track 01).bin" size="241157616" crc="c4467bda" md5="9953c975923038c07d9a5578ad4d74d6" sha1="ef17e7b86637403572fec8a3adaf3b5d6a35eea3"/>
 	</game>
-	<game name="Grand Ages - Rome (Europe) (En,Fr,De)" type="dvd" sha1="2a1f48288f8c77d4467d648136cdfd0805ff3976" size="2383820592" crc="8526178f" fullsha1="bd9c9c41b25c3b6444e14724d673da45f5e401bb" datasha1="a814b2af9ad60b1894a7c7618d449de4507b8572">
+	<game name="Grand Ages - Rome (Europe) (En,Fr,De)" type="dvd" sha1="2a1f48288f8c77d4467d648136cdfd0805ff3976" size="2383820592" crc="8526178f" fullsha1="bd9c9c41b25c3b6444e14724d673da45f5e401bb" datasha1="a814b2af9ad60b1894a7c7618d449de4507b8572" parentsha1="8d4e3f7b25e29d67041a4659d1a7c362800de19b" childsize="154167880">
 		<category>Games</category>
 		<description>Grand Ages - Rome (Europe) (En,Fr,De)</description>
 		<rom name="Grand Ages - Rome (Europe) (En,Fr,De).bin" size="2608660480" crc="6801d932" md5="44259abd3f4e2d4d96f12801fec672e4" sha1="a814b2af9ad60b1894a7c7618d449de4507b8572"/>
@@ -126658,27 +126518,12 @@
 		<description>Grand Ages - Rome (USA)</description>
 		<rom name="Grand Ages - Rome (USA).bin" size="2455502848" crc="569ba8be" md5="10a156bf03e2f035e26f3b1f4e0369cf" sha1="b0b5845e134d744c53483316d221026fac395f93"/>
 	</game>
-	<game name="Grand Ages - Rome (USA) (Rerelease)" type="dvd" sha1="c2ff91ee7522768f17c1d8b7e06c58fdf0ee5e10" size="2232913694" crc="37ab48e3" fullsha1="8939dc51cabfc6f5139efee941db62bfa4b95546" datasha1="eda9c4afddfa5f08fb3817750e78eb8b9d4a468a">
+	<game name="Grand Ages - Rome (USA) (Rerelease)" type="dvd" sha1="c2ff91ee7522768f17c1d8b7e06c58fdf0ee5e10" size="2232913694" crc="37ab48e3" fullsha1="8939dc51cabfc6f5139efee941db62bfa4b95546" datasha1="eda9c4afddfa5f08fb3817750e78eb8b9d4a468a" parentsha1="8d4e3f7b25e29d67041a4659d1a7c362800de19b" childsize="1797573775">
 		<category>Games</category>
 		<description>Grand Ages - Rome (USA) (Rerelease)</description>
 		<rom name="Grand Ages - Rome (USA) (Rerelease).bin" size="2454323200" crc="5927a0f4" md5="eae023a8f3ba5f5dd215ddd983195fa5" sha1="eda9c4afddfa5f08fb3817750e78eb8b9d4a468a"/>
 	</game>
-	<game name="Grand Ages - Rome (USA)\Grand Ages - Rome (Europe) (En,Fr,De)-delta" type="dvd" sha1="" size="" crc="" fullsha1="bd9c9c41b25c3b6444e14724d673da45f5e401bb" datasha1="a814b2af9ad60b1894a7c7618d449de4507b8572" parentsha1="8d4e3f7b25e29d67041a4659d1a7c362800de19b" childsize="154167880">
-		<category>Games</category>
-		<description>Grand Ages - Rome (USA)\Grand Ages - Rome (Europe) (En,Fr,De)-delta</description>
-		<rom name="Grand Ages - Rome (Europe) (En,Fr,De)-delta.bin" size="2608660480" crc="6801d932" md5="44259abd3f4e2d4d96f12801fec672e4" sha1="a814b2af9ad60b1894a7c7618d449de4507b8572"/>
-	</game>
-	<game name="Grand Ages - Rome (USA)\Grand Ages - Rome (USA)" type="dvd" sha1="f57c6d4954258725224d1ad191e2b8278fecd0a5" size="2234590925" crc="2f134de6" fullsha1="8d4e3f7b25e29d67041a4659d1a7c362800de19b" datasha1="b0b5845e134d744c53483316d221026fac395f93">
-		<category>Games</category>
-		<description>Grand Ages - Rome (USA)\Grand Ages - Rome (USA)</description>
-		<rom name="Grand Ages - Rome (USA).bin" size="2455502848" crc="569ba8be" md5="10a156bf03e2f035e26f3b1f4e0369cf" sha1="b0b5845e134d744c53483316d221026fac395f93"/>
-	</game>
-	<game name="Grand Ages - Rome (USA)\Grand Ages - Rome (USA) (Rerelease)-delta" type="dvd" sha1="" size="" crc="" fullsha1="8939dc51cabfc6f5139efee941db62bfa4b95546" datasha1="eda9c4afddfa5f08fb3817750e78eb8b9d4a468a" parentsha1="8d4e3f7b25e29d67041a4659d1a7c362800de19b" childsize="1797573775">
-		<category>Games</category>
-		<description>Grand Ages - Rome (USA)\Grand Ages - Rome (USA) (Rerelease)-delta</description>
-		<rom name="Grand Ages - Rome (USA) (Rerelease)-delta.bin" size="2454323200" crc="5927a0f4" md5="eae023a8f3ba5f5dd215ddd983195fa5" sha1="eda9c4afddfa5f08fb3817750e78eb8b9d4a468a"/>
-	</game>
-	<game name="Grand Ages - Rome - Gold Edition (Germany)" type="dvd" sha1="9a1864058cfb30fc90ea9141e1ec19390db41eff" size="2884147902" crc="619ce6ce" fullsha1="3d0fec20509a506a76389360a57ae2756becdcf9" datasha1="52f08f50136dfc45939a949b7918394bdbe6ce5b">
+	<game name="Grand Ages - Rome - Gold Edition (Germany)" type="dvd" sha1="9a1864058cfb30fc90ea9141e1ec19390db41eff" size="2884147902" crc="619ce6ce" fullsha1="3d0fec20509a506a76389360a57ae2756becdcf9" datasha1="52f08f50136dfc45939a949b7918394bdbe6ce5b" parentsha1="64af11954213d457b03f6c73292c29563ec83ccf" childsize="14485489">
 		<category>Games</category>
 		<description>Grand Ages - Rome - Gold Edition (Germany)</description>
 		<rom name="Grand Ages - Rome - Gold Edition (Germany).bin" size="3096051712" crc="a022a77b" md5="ca93e25413d653a41d57d24470679a4d" sha1="52f08f50136dfc45939a949b7918394bdbe6ce5b"/>
@@ -126686,21 +126531,6 @@
 	<game name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)" type="dvd" sha1="9dd6da79af44bd01b5f25ffc5a66b68a8af3d5cf" size="2884465644" crc="32ab229f" fullsha1="64af11954213d457b03f6c73292c29563ec83ccf" datasha1="50ecdde45c2218b8d062f9b756f07e803e872b4a">
 		<category>Games</category>
 		<description>Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)</description>
-		<rom name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De).bin" size="3096510464" crc="4828c245" md5="599ee8cb007d6d4af96801f3315846f5" sha1="50ecdde45c2218b8d062f9b756f07e803e872b4a"/>
-	</game>
-	<game name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)\Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)-delta" type="dvd" sha1="" size="" crc="" fullsha1="3ba5e6ad5c7109786392118752812f0d73207de7" datasha1="b5c07de4c95559c799130d327112b5d35b26b09b" parentsha1="64af11954213d457b03f6c73292c29563ec83ccf" childsize="4368838704">
-		<category>Games</category>
-		<description>Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)\Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)-delta</description>
-		<rom name="Action Strategy 4 Pack (USA) (Disc 1) (Shadow Harvest - Phantom Ops &amp; Grand Ages - Rome Gold Edition)-delta.bin" size="7473594368" crc="8fcada8d" md5="ce8733aea9b1181445534c43a6cc43c4" sha1="b5c07de4c95559c799130d327112b5d35b26b09b"/>
-	</game>
-	<game name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)\Grand Ages - Rome - Gold Edition (Germany)-delta" type="dvd" sha1="" size="" crc="" fullsha1="3d0fec20509a506a76389360a57ae2756becdcf9" datasha1="52f08f50136dfc45939a949b7918394bdbe6ce5b" parentsha1="64af11954213d457b03f6c73292c29563ec83ccf" childsize="14485489">
-		<category>Games</category>
-		<description>Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)\Grand Ages - Rome - Gold Edition (Germany)-delta</description>
-		<rom name="Grand Ages - Rome - Gold Edition (Germany)-delta.bin" size="3096051712" crc="a022a77b" md5="ca93e25413d653a41d57d24470679a4d" sha1="52f08f50136dfc45939a949b7918394bdbe6ce5b"/>
-	</game>
-	<game name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)\Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)" type="dvd" sha1="9dd6da79af44bd01b5f25ffc5a66b68a8af3d5cf" size="2884465644" crc="32ab229f" fullsha1="64af11954213d457b03f6c73292c29563ec83ccf" datasha1="50ecdde45c2218b8d062f9b756f07e803e872b4a">
-		<category>Games</category>
-		<description>Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)\Grand Ages - Rome - Gold Edition (USA) (En,Fr,De)</description>
 		<rom name="Grand Ages - Rome - Gold Edition (USA) (En,Fr,De).bin" size="3096510464" crc="4828c245" md5="599ee8cb007d6d4af96801f3315846f5" sha1="50ecdde45c2218b8d062f9b756f07e803e872b4a"/>
 	</game>
 	<game name="Grand Livre - Microsoft Windows 98 (France)" type="cd" sha1="7291bc34433b07f50c3870d8d39d8df311e1defa" size="236583201" crc="0978162d" fullsha1="4931d347607c26ce553fea7c53a492b97609d3af" datasha1="b2d7426a805284065407a509e77e81ae1191464b">
@@ -260712,7 +260542,7 @@
 		<description>S.T.A.L.K.E.R. (Ukraine)</description>
 		<rom name="S.T.A.L.K.E.R. (Ukraine).bin" size="4613734400" crc="f7099dee" md5="f78c6aad46bc485d99adcc602de16840" sha1="ca55e8b28cfc0947ee6fae9beb5661844a57413f"/>
 	</game>
-	<game name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)" type="dvd" sha1="faa8ea014f86435a348d5850ade96ba7594b9559" size="4309993400" crc="77f4aa8b" fullsha1="3c85902aab4630c2ff1ce949def14c70c8bcec52" datasha1="15275e522d6736d405e00f9b40de51f55b877298">
+	<game name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)" type="dvd" sha1="faa8ea014f86435a348d5850ade96ba7594b9559" size="4309993400" crc="77f4aa8b" fullsha1="3c85902aab4630c2ff1ce949def14c70c8bcec52" datasha1="15275e522d6736d405e00f9b40de51f55b877298" parentsha1="d29c54ccf847431927bab2968f8dfffaecc6bc04" childsize="3244734">
 		<category>Games</category>
 		<description>S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
 		<rom name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease).bin" size="4312039424" crc="f6fa7f43" md5="b5509177f436472f7325f9f1b9975e0d" sha1="15275e522d6736d405e00f9b40de51f55b877298"/>
@@ -260727,29 +260557,9 @@
 		<description>S.T.A.L.K.E.R. - Call of Pripyat (Europe, Asia) (En,Fr,De,Es,It)</description>
 		<rom name="S.T.A.L.K.E.R. - Call of Pripyat (Europe, Asia) (En,Fr,De,Es,It).bin" size="4308434944" crc="2d490256" md5="0d36669ce1ced9f658e39672cf70660b" sha1="155a14f96284409c271753ec9cd30f179d9b5eb5"/>
 	</game>
-	<game name="S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)\S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)-delta" type="dvd" sha1="" size="" crc="" fullsha1="3c85902aab4630c2ff1ce949def14c70c8bcec52" datasha1="15275e522d6736d405e00f9b40de51f55b877298" parentsha1="d29c54ccf847431927bab2968f8dfffaecc6bc04" childsize="3244734">
-		<category>Games</category>
-		<description>S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)\S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)-delta</description>
-		<rom name="S.T.A.L.K.E.R. - Call of Pripyat (Europe) (En,Fr,De,Es,It) (Rerelease)-delta.bin" size="4312039424" crc="f6fa7f43" md5="b5509177f436472f7325f9f1b9975e0d" sha1="15275e522d6736d405e00f9b40de51f55b877298"/>
-	</game>
-	<game name="S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)\S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)" type="dvd" sha1="fcd83bfe799891d6317685fb6d400c7bf9c7de99" size="4306777760" crc="9b18e4b4" fullsha1="d29c54ccf847431927bab2968f8dfffaecc6bc04" datasha1="155a14f96284409c271753ec9cd30f179d9b5eb5">
-		<category>Games</category>
-		<description>S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)\S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It)</description>
-		<rom name="S.T.A.L.K.E.R. - Call of Pripyat (Europe, Taiwan) (En,Fr,De,Es,It).bin" size="4308434944" crc="2d490256" md5="0d36669ce1ced9f658e39672cf70660b" sha1="155a14f96284409c271753ec9cd30f179d9b5eb5"/>
-	</game>
 	<game name="S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)" type="dvd" sha1="bb9d4dce4d616eae33017c37663ad9ce58488ab7" size="4350216766" crc="4a58bb6d" fullsha1="6a57383397096811ec212d423beeef6ac04ae482" datasha1="d69c9105a775de0950ebbd5c2f9ce1da979e8453">
 		<category>Games</category>
 		<description>S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)</description>
-		<rom name="S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It).bin" size="4663574528" crc="0bd71229" md5="aece0ffaff42c14569767618bfbb38e0" sha1="d69c9105a775de0950ebbd5c2f9ce1da979e8453"/>
-	</game>
-	<game name="S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)\Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)-delta" type="dvd" sha1="" size="" crc="" fullsha1="1b24b96facf5528cf736dabf50cf74fe4717475f" datasha1="1b7f9c56358909e97e0649024f3bdc2fbd6854c6" parentsha1="6a57383397096811ec212d423beeef6ac04ae482" childsize="2209911704">
-		<category>Games</category>
-		<description>S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)\Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)-delta</description>
-		<rom name="Action Strategy 4 Pack (USA) (Disc 2) (S.T.A.L.K.E.R. - Call of Pripyat &amp; Storm - Frontline Nation)-delta.bin" size="6876954624" crc="8d5c82ee" md5="ae332a1e8dd81241634139530301c3c2" sha1="1b7f9c56358909e97e0649024f3bdc2fbd6854c6"/>
-	</game>
-	<game name="S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)\S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)" type="dvd" sha1="bb9d4dce4d616eae33017c37663ad9ce58488ab7" size="4350216766" crc="4a58bb6d" fullsha1="6a57383397096811ec212d423beeef6ac04ae482" datasha1="d69c9105a775de0950ebbd5c2f9ce1da979e8453">
-		<category>Games</category>
-		<description>S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)\S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It)</description>
 		<rom name="S.T.A.L.K.E.R. - Call of Pripyat (USA) (En,Fr,De,Es,It).bin" size="4663574528" crc="0bd71229" md5="aece0ffaff42c14569767618bfbb38e0" sha1="d69c9105a775de0950ebbd5c2f9ce1da979e8453"/>
 	</game>
 	<game name="S.T.A.L.K.E.R. - Clear Sky (Australia) (Assets)" type="cd" sha1="27fed8cdcca0000c053ce9f9e880861c06f55d6a" size="595869931" crc="281f0265" fullsha1="93c95f2c5db7bc08f05e18b42541dd3763f08d4b" datasha1="f936e74d0744306d9c53915867541afc2cb193e7">
